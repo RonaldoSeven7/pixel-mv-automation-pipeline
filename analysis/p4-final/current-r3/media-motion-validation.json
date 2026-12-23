@@ -1,0 +1,463 @@
+{
+  "scope": "Actual P4 media and native motion/source verification; not user artistic acceptance",
+  "all_pass": true,
+  "checks": {
+    "sample_media_decode_av_duration": true,
+    "sample_same_video_two_levels": true,
+    "sample_exact_original_source_slice": true,
+    "sample_linear_gain19_measured": true,
+    "sample_deterministic_native_frames": true,
+    "sample_no_long_unintended_freeze": true,
+    "opening_media_decode_av_duration": true,
+    "opening_same_video_two_levels": true,
+    "opening_exact_original_source_slice": true,
+    "opening_linear_gain19_measured": true,
+    "opening_deterministic_native_frames": true,
+    "opening_no_long_unintended_freeze": true,
+    "sample_same_foot_world_plants_below1": true,
+    "sample_hand_targets_exact": true,
+    "all28_action_videos_decode30fps": true,
+    "unit_action_minimums_and_plants": true,
+    "opening_title_and_credits_timing": true,
+    "opening_no_lyrics_no_extra_audio_prefix": true
+  },
+  "media": {
+    "sample": {
+      "variants": [
+        {
+          "path": "render/p4-r1/cache/62972c6dd26544a0/sample/sample-gain19.mp4",
+          "variant": "file",
+          "decoded": true,
+          "frames": 709,
+          "fps": "30/1",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "video_duration": 23.633333,
+          "audio_duration": 23.633333,
+          "av_duration_delta_s": 0.0,
+          "sample_rate": "44100",
+          "lufs": -15.1,
+          "true_peak_dbtp": -2.7,
+          "video_bitstream_hash": "SHA256=83a7e60bcbb19117b2699f85ee77450fe004c934b11a7572d8c51f707de3beb2"
+        },
+        {
+          "path": "render/p4-r1/cache/62972c6dd26544a0/sample/sample-original-level.mp4",
+          "variant": "original_file",
+          "decoded": true,
+          "frames": 709,
+          "fps": "30/1",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "video_duration": 23.633333,
+          "audio_duration": 23.633333,
+          "av_duration_delta_s": 0.0,
+          "sample_rate": "44100",
+          "lufs": -34.1,
+          "true_peak_dbtp": -21.7,
+          "video_bitstream_hash": "SHA256=83a7e60bcbb19117b2699f85ee77450fe004c934b11a7572d8c51f707de3beb2"
+        }
+      ],
+      "identical_encoded_video_streams": true,
+      "source_start_s": 134.3922,
+      "source_correlation_first4s": 0.9996447426311806,
+      "source_delay_samples_at16k": 0,
+      "source_delay_s": 0.0,
+      "measured_rms_gain_db_first4s": 18.978902066564057,
+      "gain_parameter_db": 19,
+      "metering_note": "AAC may change reconstructed peaks slightly; no compressor/limiter/EQ/tempo/pitch filter."
+    },
+    "opening": {
+      "variants": [
+        {
+          "path": "render/p4-r1/cache/89b73303f6e11d82/opening/opening-gain19.mp4",
+          "variant": "file",
+          "decoded": true,
+          "frames": 268,
+          "fps": "30/1",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "video_duration": 8.933333,
+          "audio_duration": 8.933333,
+          "av_duration_delta_s": 0.0,
+          "sample_rate": "44100",
+          "lufs": -23.3,
+          "true_peak_dbtp": -10.7,
+          "video_bitstream_hash": "SHA256=cff859ce9eae72756c7c234a1da7baad75d53c08c18e74b900c9a843183b3534"
+        },
+        {
+          "path": "render/p4-r1/cache/89b73303f6e11d82/opening/opening-original-level.mp4",
+          "variant": "original_file",
+          "decoded": true,
+          "frames": 268,
+          "fps": "30/1",
+          "dimensions": [
+            1920,
+            1080
+          ],
+          "video_duration": 8.933333,
+          "audio_duration": 8.933333,
+          "av_duration_delta_s": 0.0,
+          "sample_rate": "44100",
+          "lufs": -42.3,
+          "true_peak_dbtp": -29.7,
+          "video_bitstream_hash": "SHA256=cff859ce9eae72756c7c234a1da7baad75d53c08c18e74b900c9a843183b3534"
+        }
+      ],
+      "identical_encoded_video_streams": true,
+      "source_start_s": 0,
+      "source_correlation_first4s": 0.9999907961525182,
+      "source_delay_samples_at16k": 0,
+      "source_delay_s": 0.0,
+      "measured_rms_gain_db_first4s": 18.994755908375666,
+      "gain_parameter_db": 19,
+      "metering_note": "AAC may change reconstructed peaks slightly; no compressor/limiter/EQ/tempo/pitch filter."
+    }
+  },
+  "native": {
+    "sample": {
+      "frames": 709,
+      "max_same_foot_world_slip_px": 0.0,
+      "foot_slip_failures": [],
+      "max_hand_target_error_px": 0,
+      "max_identical_native_frame_run": 18,
+      "sampled_half_second_mean_abs_differences": [
+        0.0007422915153715808,
+        0.006110903080367949,
+        0.004531997019486807,
+        0.008272815298959091,
+        0.004038365281812313,
+        0.0019661742011619463,
+        0.0006237770313886872,
+        0.005437277470144436,
+        0.001981130350802872,
+        0.006498313059791818,
+        0.0038216350712095538,
+        0.005043484729282659,
+        0.0011596137940773016,
+        0.0067086289891471,
+        0.21901914765391753,
+        0.005091646998305496,
+        0.0023285732116920844,
+        0.0004855469065198096,
+        0.0026797669299201163,
+        0.004555116799806342,
+        0.0013377322379569112,
+        0.002684400341926894,
+        0.011131378348664569,
+        0.006662877985556362,
+        0.008119660544258856,
+        0.008155892565359476,
+        0.00814519159001049,
+        0.00783595073832002,
+        0.025725207778584686,
+        0.18586438980170256,
+        0.01869378441963205,
+        0.01641047365448237,
+        0.022885493575002018,
+        0.01994376550774631,
+        0.014718506036673929,
+        0.02035670653292181,
+        0.020440454666949083,
+        0.014051278947793108,
+        0.0180417813987735,
+        0.0032756962095537804,
+        0.00030265321149035746,
+        0.002359147426974905,
+        0.003337364716977326,
+        0.0033545272532881465,
+        0.009310305590857743,
+        0.0032241613209069635,
+        0.007076859164447672
+      ],
+      "selected_frames_deterministic": true
+    },
+    "opening": {
+      "frames": 268,
+      "max_same_foot_world_slip_px": 0,
+      "foot_slip_failures": [],
+      "max_hand_target_error_px": 0,
+      "max_identical_native_frame_run": 3,
+      "sampled_half_second_mean_abs_differences": [
+        0.0001991421568627451,
+        0.00018577775760509967,
+        0.0070620921336641655,
+        0.024620123255063343,
+        0.024956959700032276,
+        0.026320144184216895,
+        0.02351027924029694,
+        0.0019858583222383606,
+        0.0040555908577422735,
+        0.0015148893276446381,
+        0.0021769786875655613,
+        0.001840536240216251,
+        0.0012023861756636813,
+        0.00017285463568143307,
+        0.00014543240135560397,
+        0.00018117586540789153,
+        0.007784526169006697
+      ],
+      "selected_frames_deterministic": true
+    }
+  },
+  "action_videos": [
+    {
+      "who": "m",
+      "action": "idle",
+      "full_decode": true,
+      "frames": 240,
+      "expected_frames": 240,
+      "fps": "30/1",
+      "distinct_drawings": 5
+    },
+    {
+      "who": "m",
+      "action": "walk",
+      "full_decode": true,
+      "frames": 96,
+      "expected_frames": 96,
+      "fps": "30/1",
+      "distinct_drawings": 8
+    },
+    {
+      "who": "m",
+      "action": "stop",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 6
+    },
+    {
+      "who": "m",
+      "action": "turn",
+      "full_decode": true,
+      "frames": 40,
+      "expected_frames": 40,
+      "fps": "30/1",
+      "distinct_drawings": 5
+    },
+    {
+      "who": "m",
+      "action": "sit",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 8
+    },
+    {
+      "who": "m",
+      "action": "standup",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 8
+    },
+    {
+      "who": "m",
+      "action": "look_down",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 3
+    },
+    {
+      "who": "m",
+      "action": "look_up",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 3
+    },
+    {
+      "who": "m",
+      "action": "look_back",
+      "full_decode": true,
+      "frames": 40,
+      "expected_frames": 40,
+      "fps": "30/1",
+      "distinct_drawings": 5
+    },
+    {
+      "who": "m",
+      "action": "reach",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 8
+    },
+    {
+      "who": "m",
+      "action": "withdraw",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 8
+    },
+    {
+      "who": "m",
+      "action": "grip",
+      "full_decode": true,
+      "frames": 90,
+      "expected_frames": 90,
+      "fps": "30/1",
+      "distinct_drawings": 4
+    },
+    {
+      "who": "m",
+      "action": "tear",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 7
+    },
+    {
+      "who": "m",
+      "action": "step_up",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 8
+    },
+    {
+      "who": "f",
+      "action": "idle",
+      "full_decode": true,
+      "frames": 240,
+      "expected_frames": 240,
+      "fps": "30/1",
+      "distinct_drawings": 5
+    },
+    {
+      "who": "f",
+      "action": "walk",
+      "full_decode": true,
+      "frames": 96,
+      "expected_frames": 96,
+      "fps": "30/1",
+      "distinct_drawings": 8
+    },
+    {
+      "who": "f",
+      "action": "stop",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 6
+    },
+    {
+      "who": "f",
+      "action": "turn",
+      "full_decode": true,
+      "frames": 40,
+      "expected_frames": 40,
+      "fps": "30/1",
+      "distinct_drawings": 5
+    },
+    {
+      "who": "f",
+      "action": "sit",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 8
+    },
+    {
+      "who": "f",
+      "action": "standup",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 8
+    },
+    {
+      "who": "f",
+      "action": "look_down",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 3
+    },
+    {
+      "who": "f",
+      "action": "look_up",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 3
+    },
+    {
+      "who": "f",
+      "action": "look_back",
+      "full_decode": true,
+      "frames": 40,
+      "expected_frames": 40,
+      "fps": "30/1",
+      "distinct_drawings": 5
+    },
+    {
+      "who": "f",
+      "action": "reach",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 8
+    },
+    {
+      "who": "f",
+      "action": "withdraw",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 8
+    },
+    {
+      "who": "f",
+      "action": "grip",
+      "full_decode": true,
+      "frames": 90,
+      "expected_frames": 90,
+      "fps": "30/1",
+      "distinct_drawings": 4
+    },
+    {
+      "who": "f",
+      "action": "tear",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 7
+    },
+    {
+      "who": "f",
+      "action": "step_up",
+      "full_decode": true,
+      "frames": 48,
+      "expected_frames": 48,
+      "fps": "30/1",
+      "distinct_drawings": 8
+    }
+  ],
+  "gate2_approved": false
+}

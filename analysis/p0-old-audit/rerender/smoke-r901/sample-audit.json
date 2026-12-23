@@ -1,0 +1,849 @@
+{
+  "sourceHash": "cf584bcfe12abae5991faadd95829e66002d305227924524b1e6f73f5750e6e2",
+  "errors": [],
+  "frames": [
+    {
+      "time": 40.580000000000005,
+      "shotId": "S09",
+      "worlds": [
+        {
+          "kind": "bridge-old",
+          "phase": "warm",
+          "cx": 221,
+          "zoom": 1.5812000000000002
+        }
+      ],
+      "actors": [
+        {
+          "id": "boy",
+          "x": 204,
+          "y": 174,
+          "facing": "right",
+          "action": "reach",
+          "expression": "shy",
+          "u": 0.04210526315789534,
+          "t": 40.580000000000005,
+          "scale": 1,
+          "fromAction": "idle",
+          "fromU": 0,
+          "blend": 1,
+          "headFacing": "right",
+          "headNod": 0.28175000000001166,
+          "hands": {
+            "left": {
+              "x": 199,
+              "y": 151,
+              "angle": 1.4288992721907328
+            },
+            "right": {
+              "x": 209,
+              "y": 151,
+              "angle": 1.695151321341658
+            }
+          },
+          "pose": {
+            "root": {
+              "x": 204,
+              "y": 174
+            },
+            "action": "reach",
+            "bodyFacing": "right",
+            "headFacing": "right",
+            "headNod": 0,
+            "head": {
+              "x": 204,
+              "y": 121
+            },
+            "headTop": {
+              "x": 204,
+              "y": 110
+            },
+            "neck": {
+              "x": 204,
+              "y": 133
+            },
+            "torsoOffset": {
+              "x": 0,
+              "y": 1
+            },
+            "blink": false,
+            "shoulder": {
+              "left": {
+                "x": 200,
+                "y": 136
+              },
+              "right": {
+                "x": 208,
+                "y": 136
+              }
+            },
+            "elbow": {
+              "left": {
+                "x": 198,
+                "y": 144
+              },
+              "right": {
+                "x": 210,
+                "y": 143
+              }
+            },
+            "hip": {
+              "left": {
+                "x": 202,
+                "y": 152
+              },
+              "right": {
+                "x": 206,
+                "y": 152
+              }
+            },
+            "knee": {
+              "left": {
+                "x": 202,
+                "y": 163
+              },
+              "right": {
+                "x": 206,
+                "y": 163
+              }
+            },
+            "foot": {
+              "left": {
+                "x": 201,
+                "y": 174
+              },
+              "right": {
+                "x": 207,
+                "y": 174
+              }
+            },
+            "hand": {
+              "left": {
+                "x": 199,
+                "y": 151,
+                "angle": 1.4288992721907328
+              },
+              "right": {
+                "x": 209,
+                "y": 151,
+                "angle": 1.695151321341658
+              }
+            }
+          }
+        },
+        {
+          "id": "girl",
+          "x": 256,
+          "y": 174,
+          "facing": "left",
+          "action": "idle",
+          "expression": "shy",
+          "u": 0,
+          "t": 40.580000000000005,
+          "scale": 1,
+          "headFacing": "left",
+          "headNod": 0,
+          "hands": {
+            "left": {
+              "x": 261,
+              "y": 150,
+              "angle": 1.7126933813990606
+            },
+            "right": {
+              "x": 251,
+              "y": 150,
+              "angle": 1.4288992721907328
+            }
+          },
+          "pose": {
+            "root": {
+              "x": 256,
+              "y": 174
+            },
+            "action": "idle",
+            "bodyFacing": "left",
+            "headFacing": "left",
+            "headNod": 0,
+            "head": {
+              "x": 256,
+              "y": 120
+            },
+            "headTop": {
+              "x": 256,
+              "y": 110
+            },
+            "neck": {
+              "x": 256,
+              "y": 132
+            },
+            "torsoOffset": {
+              "x": 0,
+              "y": 0
+            },
+            "blink": false,
+            "shoulder": {
+              "left": {
+                "x": 260,
+                "y": 135
+              },
+              "right": {
+                "x": 252,
+                "y": 135
+              }
+            },
+            "elbow": {
+              "left": {
+                "x": 262,
+                "y": 143
+              },
+              "right": {
+                "x": 250,
+                "y": 143
+              }
+            },
+            "hip": {
+              "left": {
+                "x": 258,
+                "y": 151
+              },
+              "right": {
+                "x": 254,
+                "y": 151
+              }
+            },
+            "knee": {
+              "left": {
+                "x": 258,
+                "y": 163
+              },
+              "right": {
+                "x": 254,
+                "y": 163
+              }
+            },
+            "foot": {
+              "left": {
+                "x": 259,
+                "y": 174
+              },
+              "right": {
+                "x": 253,
+                "y": 174
+              }
+            },
+            "hand": {
+              "left": {
+                "x": 261,
+                "y": 150,
+                "angle": 1.7126933813990606
+              },
+              "right": {
+                "x": 251,
+                "y": 150,
+                "angle": 1.4288992721907328
+              }
+            }
+          }
+        }
+      ],
+      "projected": [
+        {
+          "id": "boy",
+          "action": "reach",
+          "x": 165.1196,
+          "faceY": 90.19639999999998,
+          "faceTop": 72.80319999999999,
+          "handY": 137.6324,
+          "feetY": 174,
+          "pane": [
+            0,
+            384
+          ],
+          "intentionalCrop": false
+        },
+        {
+          "id": "girl",
+          "action": "idle",
+          "x": 247.342,
+          "faceY": 88.61519999999999,
+          "faceTop": 72.80319999999999,
+          "handY": 136.0512,
+          "feetY": 174,
+          "pane": [
+            0,
+            384
+          ],
+          "intentionalCrop": false
+        }
+      ],
+      "props": [],
+      "transition": null,
+      "cueId": 6,
+      "subtitleWidth": 682,
+      "deterministic": true,
+      "file": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-old-audit\\rerender\\smoke-r901\\S09-0.png"
+    },
+    {
+      "time": 43.24,
+      "shotId": "S09",
+      "worlds": [
+        {
+          "kind": "bridge-old",
+          "phase": "warm",
+          "cx": 221,
+          "zoom": 1.775
+        }
+      ],
+      "actors": [
+        {
+          "id": "boy",
+          "x": 204,
+          "y": 174,
+          "facing": "right",
+          "action": "reach",
+          "expression": "shy",
+          "u": 0.5087719298245613,
+          "t": 43.24,
+          "scale": 1,
+          "fromAction": "idle",
+          "fromU": 0,
+          "blend": 1,
+          "headFacing": "right",
+          "headNod": 0,
+          "hands": {
+            "left": {
+              "x": 200,
+              "y": 148,
+              "angle": 1.373400766945016
+            },
+            "right": {
+              "x": 226,
+              "y": 142,
+              "angle": 0.11065722117389565
+            }
+          },
+          "pose": {
+            "root": {
+              "x": 204,
+              "y": 174
+            },
+            "action": "reach",
+            "bodyFacing": "right",
+            "headFacing": "right",
+            "headNod": 0,
+            "head": {
+              "x": 205,
+              "y": 120
+            },
+            "headTop": {
+              "x": 205,
+              "y": 109
+            },
+            "neck": {
+              "x": 205,
+              "y": 132
+            },
+            "torsoOffset": {
+              "x": 1,
+              "y": 0
+            },
+            "blink": false,
+            "shoulder": {
+              "left": {
+                "x": 201,
+                "y": 135
+              },
+              "right": {
+                "x": 209,
+                "y": 135
+              }
+            },
+            "elbow": {
+              "left": {
+                "x": 199,
+                "y": 143
+              },
+              "right": {
+                "x": 217,
+                "y": 141
+              }
+            },
+            "hip": {
+              "left": {
+                "x": 202,
+                "y": 151
+              },
+              "right": {
+                "x": 206,
+                "y": 151
+              }
+            },
+            "knee": {
+              "left": {
+                "x": 202,
+                "y": 163
+              },
+              "right": {
+                "x": 206,
+                "y": 163
+              }
+            },
+            "foot": {
+              "left": {
+                "x": 201,
+                "y": 174
+              },
+              "right": {
+                "x": 207,
+                "y": 174
+              }
+            },
+            "hand": {
+              "left": {
+                "x": 200,
+                "y": 148,
+                "angle": 1.373400766945016
+              },
+              "right": {
+                "x": 226,
+                "y": 142,
+                "angle": 0.11065722117389565
+              }
+            }
+          }
+        },
+        {
+          "id": "girl",
+          "x": 256,
+          "y": 174,
+          "facing": "left",
+          "action": "idle",
+          "expression": "shy",
+          "u": 0,
+          "t": 43.24,
+          "scale": 1,
+          "headFacing": "left",
+          "headNod": 0,
+          "hands": {
+            "left": {
+              "x": 261,
+              "y": 150,
+              "angle": 1.7126933813990606
+            },
+            "right": {
+              "x": 251,
+              "y": 150,
+              "angle": 1.4288992721907328
+            }
+          },
+          "pose": {
+            "root": {
+              "x": 256,
+              "y": 174
+            },
+            "action": "idle",
+            "bodyFacing": "left",
+            "headFacing": "left",
+            "headNod": 0,
+            "head": {
+              "x": 256,
+              "y": 120
+            },
+            "headTop": {
+              "x": 256,
+              "y": 110
+            },
+            "neck": {
+              "x": 256,
+              "y": 132
+            },
+            "torsoOffset": {
+              "x": 0,
+              "y": 0
+            },
+            "blink": false,
+            "shoulder": {
+              "left": {
+                "x": 260,
+                "y": 135
+              },
+              "right": {
+                "x": 252,
+                "y": 135
+              }
+            },
+            "elbow": {
+              "left": {
+                "x": 262,
+                "y": 143
+              },
+              "right": {
+                "x": 250,
+                "y": 143
+              }
+            },
+            "hip": {
+              "left": {
+                "x": 258,
+                "y": 151
+              },
+              "right": {
+                "x": 254,
+                "y": 151
+              }
+            },
+            "knee": {
+              "left": {
+                "x": 258,
+                "y": 163
+              },
+              "right": {
+                "x": 254,
+                "y": 163
+              }
+            },
+            "foot": {
+              "left": {
+                "x": 259,
+                "y": 174
+              },
+              "right": {
+                "x": 253,
+                "y": 174
+              }
+            },
+            "hand": {
+              "left": {
+                "x": 261,
+                "y": 150,
+                "angle": 1.7126933813990606
+              },
+              "right": {
+                "x": 251,
+                "y": 150,
+                "angle": 1.4288992721907328
+              }
+            }
+          }
+        }
+      ],
+      "projected": [
+        {
+          "id": "boy",
+          "action": "reach",
+          "x": 161.82500000000002,
+          "faceY": 78.15,
+          "faceTop": 58.62500000000001,
+          "handY": 127.85,
+          "feetY": 174,
+          "pane": [
+            0,
+            384
+          ],
+          "intentionalCrop": false
+        },
+        {
+          "id": "girl",
+          "action": "idle",
+          "x": 254.12500000000003,
+          "faceY": 78.15,
+          "faceTop": 60.400000000000006,
+          "handY": 131.4,
+          "feetY": 174,
+          "pane": [
+            0,
+            384
+          ],
+          "intentionalCrop": false
+        }
+      ],
+      "props": [],
+      "transition": null,
+      "cueId": 6,
+      "subtitleWidth": 682,
+      "deterministic": true,
+      "file": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-old-audit\\rerender\\smoke-r901\\S09-1.png"
+    },
+    {
+      "time": 45.900000000000006,
+      "shotId": "S09",
+      "worlds": [
+        {
+          "kind": "bridge-old",
+          "phase": "warm",
+          "cx": 221,
+          "zoom": 1.9688
+        }
+      ],
+      "actors": [
+        {
+          "id": "boy",
+          "x": 204,
+          "y": 174,
+          "facing": "right",
+          "action": "reach",
+          "expression": "shy",
+          "u": 0.9754385964912288,
+          "t": 45.900000000000006,
+          "scale": 1,
+          "fromAction": "idle",
+          "fromU": 0,
+          "blend": 1,
+          "headFacing": "right",
+          "headNod": 0,
+          "hands": {
+            "left": {
+              "x": 199,
+              "y": 149,
+              "angle": 1.4288992721907328
+            },
+            "right": {
+              "x": 209,
+              "y": 149,
+              "angle": 1.695151321341658
+            }
+          },
+          "pose": {
+            "root": {
+              "x": 204,
+              "y": 174
+            },
+            "action": "reach",
+            "bodyFacing": "right",
+            "headFacing": "right",
+            "headNod": 0,
+            "head": {
+              "x": 204,
+              "y": 119
+            },
+            "headTop": {
+              "x": 204,
+              "y": 108
+            },
+            "neck": {
+              "x": 204,
+              "y": 131
+            },
+            "torsoOffset": {
+              "x": 0,
+              "y": -1
+            },
+            "blink": false,
+            "shoulder": {
+              "left": {
+                "x": 200,
+                "y": 134
+              },
+              "right": {
+                "x": 208,
+                "y": 134
+              }
+            },
+            "elbow": {
+              "left": {
+                "x": 198,
+                "y": 142
+              },
+              "right": {
+                "x": 210,
+                "y": 141
+              }
+            },
+            "hip": {
+              "left": {
+                "x": 202,
+                "y": 150
+              },
+              "right": {
+                "x": 206,
+                "y": 150
+              }
+            },
+            "knee": {
+              "left": {
+                "x": 202,
+                "y": 163
+              },
+              "right": {
+                "x": 206,
+                "y": 163
+              }
+            },
+            "foot": {
+              "left": {
+                "x": 201,
+                "y": 174
+              },
+              "right": {
+                "x": 207,
+                "y": 174
+              }
+            },
+            "hand": {
+              "left": {
+                "x": 199,
+                "y": 149,
+                "angle": 1.4288992721907328
+              },
+              "right": {
+                "x": 209,
+                "y": 149,
+                "angle": 1.695151321341658
+              }
+            }
+          }
+        },
+        {
+          "id": "girl",
+          "x": 256,
+          "y": 174,
+          "facing": "left",
+          "action": "idle",
+          "expression": "shy",
+          "u": 0,
+          "t": 45.900000000000006,
+          "scale": 1,
+          "headFacing": "left",
+          "headNod": 0,
+          "hands": {
+            "left": {
+              "x": 261,
+              "y": 150,
+              "angle": 1.7126933813990606
+            },
+            "right": {
+              "x": 251,
+              "y": 150,
+              "angle": 1.4288992721907328
+            }
+          },
+          "pose": {
+            "root": {
+              "x": 256,
+              "y": 174
+            },
+            "action": "idle",
+            "bodyFacing": "left",
+            "headFacing": "left",
+            "headNod": 0,
+            "head": {
+              "x": 256,
+              "y": 120
+            },
+            "headTop": {
+              "x": 256,
+              "y": 110
+            },
+            "neck": {
+              "x": 256,
+              "y": 132
+            },
+            "torsoOffset": {
+              "x": 0,
+              "y": 0
+            },
+            "blink": false,
+            "shoulder": {
+              "left": {
+                "x": 260,
+                "y": 135
+              },
+              "right": {
+                "x": 252,
+                "y": 135
+              }
+            },
+            "elbow": {
+              "left": {
+                "x": 262,
+                "y": 143
+              },
+              "right": {
+                "x": 250,
+                "y": 143
+              }
+            },
+            "hip": {
+              "left": {
+                "x": 258,
+                "y": 151
+              },
+              "right": {
+                "x": 254,
+                "y": 151
+              }
+            },
+            "knee": {
+              "left": {
+                "x": 258,
+                "y": 163
+              },
+              "right": {
+                "x": 254,
+                "y": 163
+              }
+            },
+            "foot": {
+              "left": {
+                "x": 259,
+                "y": 174
+              },
+              "right": {
+                "x": 253,
+                "y": 174
+              }
+            },
+            "hand": {
+              "left": {
+                "x": 261,
+                "y": 150,
+                "angle": 1.7126933813990606
+              },
+              "right": {
+                "x": 251,
+                "y": 150,
+                "angle": 1.4288992721907328
+              }
+            }
+          }
+        }
+      ],
+      "projected": [
+        {
+          "id": "boy",
+          "action": "reach",
+          "x": 158.53040000000001,
+          "faceY": 65.71599999999998,
+          "faceTop": 44.05919999999998,
+          "handY": 124.77999999999999,
+          "feetY": 174,
+          "pane": [
+            0,
+            384
+          ],
+          "intentionalCrop": false
+        },
+        {
+          "id": "girl",
+          "action": "idle",
+          "x": 260.908,
+          "faceY": 67.68479999999998,
+          "faceTop": 47.996799999999986,
+          "handY": 126.74879999999999,
+          "feetY": 174,
+          "pane": [
+            0,
+            384
+          ],
+          "intentionalCrop": false
+        }
+      ],
+      "props": [],
+      "transition": null,
+      "cueId": null,
+      "subtitleWidth": 0,
+      "deterministic": true,
+      "file": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-old-audit\\rerender\\smoke-r901\\S09-2.png"
+    }
+  ]
+}

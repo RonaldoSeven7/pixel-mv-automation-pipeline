@@ -1,0 +1,20 @@
+{
+  "task": "smoke",
+  "command": [
+    "D:\\codex\\runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+    "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\scripts\\p0_old_render.mjs",
+    "--revision",
+    "r901",
+    "--mode",
+    "smoke",
+    "--from",
+    "9",
+    "--to",
+    "9"
+  ],
+  "cwd": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版",
+  "exit_code": 0,
+  "seconds": 1.797,
+  "stdout": "{\"smoke\":\"S09\"}\n{\"finished\":true,\"smoke\":true,\"folder\":\"D:\\\\桌面文件\\\\新建文件夹 (2)\\\\泪桥_像素MV_重制版\\\\analysis\\\\p0-old-audit\\\\rerender\\\\smoke-r901\",\"sourceHash\":\"cf584bcfe12abae5991faadd95829e66002d305227924524b1e6f73f5750e6e2\"}\n",
+  "stderr": ""
+}

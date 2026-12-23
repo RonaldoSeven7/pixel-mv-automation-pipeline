@@ -1,0 +1,27 @@
+{
+  "stage": "P4",
+  "status": "awaiting_artifacts",
+  "gate2_approved": false,
+  "authority": "docs/leiqiao-master-prompt-v3.md",
+  "source_sections": ["10", "11", "12", "13", "15", "17"],
+  "checks": [
+    {"id":"Q01","topic":"Formal storyboard","required":"28 contiguous shot plans, real keyframes and contact sheet; whole approved story, 5 distinct shot sizes"},
+    {"id":"Q02","topic":"Per-action deliverables","required":"PNG strip and 30fps video for each action and each protagonist before preview integration"},
+    {"id":"Q03","topic":"Idle and blink","required":"4-6 distinct idle poses; seamless cycle; irregular 3-5s blink intervals"},
+    {"id":"Q04","topic":"Walking","required":"At least 8 distinct gait poses and less than 1 logical pixel drift of each planted foot in world space"},
+    {"id":"Q05","topic":"Weight and turns","required":"3-4 turn/stop transition poses; 6 or more sit-down and stand-up poses; preparation and recovery"},
+    {"id":"Q06","topic":"Expression and secondary motion","required":"Readable gaze/head/body order, reach/retract/grip/tear, 1-2px hair/clothing lag"},
+    {"id":"Q07","topic":"Actor identity and pixel grid","required":"Approved silhouettes, clothing, 384x216 grid, integer5x; no fractional scaling/rotation or new palette blending"},
+    {"id":"Q08","topic":"Representative sample","required":"15-30s with actual causal actions, environment, music, natural transition and approved subtitle design"},
+    {"id":"Q09","topic":"Opening","required":"Selected A, 0s audio/video origin, 1.4s audible onset, 5.30s title formation, transition before8.936s, no added music"},
+    {"id":"Q10","topic":"Prop continuity","required":"Three photo identities distinct; fixed left watermark; old frame/photo stay in shop after S20; new rooftop prints unmarked"},
+    {"id":"Q11","topic":"Temporal reading","required":"Past paper-border marker, present without border, later golden rooftop; no unexplained spatial teleport"},
+    {"id":"Q12","topic":"Caption and song preservation","required":"Read approved TXT and timing; no lyric-text copies in metadata; no wordless captions; no face/action occlusion; source song unchanged"},
+    {"id":"Q13","topic":"Per-frame QA","required":"Frame metadata, actual pose pixel changes, foot/hand anchors, non-cut jumps, camera step rhythm and clip seam checks"},
+    {"id":"Q14","topic":"Media integrity","required":"Actual ffprobe and complete decode,30fps1920x1080,44.1kHz, A/V duration within one frame, only declared linear gain"},
+    {"id":"Q15","topic":"Determinism and caching","required":"Repeated time produces same frame hash; cache requires existing decodable media and correct content hash"},
+    {"id":"Q16","topic":"Acceptance limits","required":"Differentiate measured/visual/unmeasured/user acceptance; no P5 full render before explicit GATE-2 approval"}
+  ],
+  "required_evidence": ["action strips", "per-action media", "per-frame actor/camera metadata", "28 keyframes", "full storyboard contact sheet", "15-30s music animation", "independent opening preview", "ffprobe and complete decode", "source preservation digests"],
+  "not_yet_checked": "All P4 artifacts; checklist creation only"
+}

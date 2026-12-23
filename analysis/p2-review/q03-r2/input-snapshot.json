@@ -1,0 +1,44 @@
+{
+  "lyrics_sha256": "c0e8304098318e6d348bf6da31ebcb8ce1651bf9593b999d57e2cf148b08a69c",
+  "user_review": {
+    "saved_utc": "2026-11-03T12:08:04.825552+00:00",
+    "checked_lines": [
+      "L01",
+      "L02",
+      "L03",
+      "L04",
+      "L05",
+      "L06",
+      "L07",
+      "L08",
+      "L09",
+      "L10",
+      "L11",
+      "L12",
+      "L13",
+      "L14",
+      "L15",
+      "L16",
+      "L17",
+      "L18",
+      "L19",
+      "L20",
+      "L21",
+      "L22",
+      "L23",
+      "L24",
+      "L25"
+    ],
+    "changed_lines": [
+      "L07"
+    ],
+    "text_storage": "analysis/lyrics.txt USER_PROPOSED_LINES / USER_REVIEW_NOTES",
+    "lyrics_sha256": "c0e8304098318e6d348bf6da31ebcb8ce1651bf9593b999d57e2cf148b08a69c",
+    "gate_approved": false
+  },
+  "canonical_L07_chars": 11,
+  "proposed_L07_chars": 13,
+  "canonical_L17_chars": 13,
+  "text_storage": "lyrics.txt only",
+  "gate_approved": false
+}

@@ -1,0 +1,2256 @@
+{
+  "status": "unreviewed_acoustic_alignment",
+  "method": "faster-whisper 1.2.1 installed WhisperModel.find_alignment -> CTranslate2 attention alignment / DTW; supplied score text, line crops seeded from fresh ASR.",
+  "text_source": "analysis/lyrics.txt LINES",
+  "analysis_gain_db": 19,
+  "sample_rate": 16000,
+  "time_resolution_s": 0.02,
+  "lines": [
+    {
+      "line_id": "L01",
+      "crop": [
+        7.340000000000001,
+        15.260000000000002
+      ],
+      "expected_chars": 11,
+      "aligned_chars": 11,
+      "chars": [
+        {
+          "line_id": "L01",
+          "char_index": 0,
+          "start": 7.34,
+          "end": 9.18,
+          "probability": 0.0006841393187642097,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L01",
+          "char_index": 1,
+          "start": 9.18,
+          "end": 9.64,
+          "probability": 0.4201502501964569,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L01",
+          "char_index": 2,
+          "start": 9.64,
+          "end": 10.04,
+          "probability": 0.6977440118789673,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L01",
+          "char_index": 3,
+          "start": 10.04,
+          "end": 10.6,
+          "probability": 0.9390072226524353,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L01",
+          "char_index": 4,
+          "start": 10.6,
+          "end": 10.9,
+          "probability": 0.5263025164604187,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L01",
+          "char_index": 5,
+          "start": 10.9,
+          "end": 11.2,
+          "probability": 0.5263025164604187,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L01",
+          "char_index": 6,
+          "start": 11.2,
+          "end": 11.8,
+          "probability": 0.6470139026641846,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L01",
+          "char_index": 7,
+          "start": 11.8,
+          "end": 12.34,
+          "probability": 0.9015705585479736,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L01",
+          "char_index": 8,
+          "start": 12.34,
+          "end": 12.87,
+          "probability": 0.8797674179077148,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L01",
+          "char_index": 9,
+          "start": 12.87,
+          "end": 13.4,
+          "probability": 0.8797674179077148,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L01",
+          "char_index": 10,
+          "start": 13.4,
+          "end": 14.22,
+          "probability": 0.5257780719548464,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 1
+    },
+    {
+      "line_id": "L02",
+      "crop": [
+        15.139999999999999,
+        19.54
+      ],
+      "expected_chars": 6,
+      "aligned_chars": 6,
+      "chars": [
+        {
+          "line_id": "L02",
+          "char_index": 0,
+          "start": 15.14,
+          "end": 16.38,
+          "probability": 0.16564714373089373,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L02",
+          "char_index": 1,
+          "start": 16.38,
+          "end": 16.86,
+          "probability": 0.8962285816669464,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L02",
+          "char_index": 2,
+          "start": 16.86,
+          "end": 17.3,
+          "probability": 0.49661093950271606,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L02",
+          "char_index": 3,
+          "start": 17.3,
+          "end": 17.74,
+          "probability": 0.49661093950271606,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L02",
+          "char_index": 4,
+          "start": 17.74,
+          "end": 18.24,
+          "probability": 0.6971089392900467,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L02",
+          "char_index": 5,
+          "start": 18.24,
+          "end": 18.9,
+          "probability": 0.969347208738327,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 1
+    },
+    {
+      "line_id": "L03",
+      "crop": [
+        17.939999999999998,
+        22.94
+      ],
+      "expected_chars": 7,
+      "aligned_chars": 7,
+      "chars": [
+        {
+          "line_id": "L03",
+          "char_index": 0,
+          "start": 17.94,
+          "end": 18.22,
+          "probability": 6.280649540713057e-05,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L03",
+          "char_index": 1,
+          "start": 18.22,
+          "end": 19.76,
+          "probability": 0.9771275520324707,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L03",
+          "char_index": 2,
+          "start": 19.76,
+          "end": 20.22,
+          "probability": 0.9637814164161682,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L03",
+          "char_index": 3,
+          "start": 20.22,
+          "end": 20.98,
+          "probability": 0.6832910180091858,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L03",
+          "char_index": 4,
+          "start": 20.98,
+          "end": 21.38,
+          "probability": 0.6248442530632019,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L03",
+          "char_index": 5,
+          "start": 21.38,
+          "end": 21.73,
+          "probability": 0.998382568359375,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L03",
+          "char_index": 6,
+          "start": 21.73,
+          "end": 22.08,
+          "probability": 0.998382568359375,
+          "subdivided_word": true
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 1
+    },
+    {
+      "line_id": "L04",
+      "crop": [
+        22.52,
+        31.42
+      ],
+      "expected_chars": 14,
+      "aligned_chars": 14,
+      "chars": [
+        {
+          "line_id": "L04",
+          "char_index": 0,
+          "start": 22.52,
+          "end": 23.44,
+          "probability": 0.36278480291366577,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L04",
+          "char_index": 1,
+          "start": 23.44,
+          "end": 24.36,
+          "probability": 0.36278480291366577,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L04",
+          "char_index": 2,
+          "start": 24.36,
+          "end": 24.81,
+          "probability": 0.9962956309318542,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L04",
+          "char_index": 3,
+          "start": 24.81,
+          "end": 25.26,
+          "probability": 0.9962956309318542,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L04",
+          "char_index": 4,
+          "start": 25.26,
+          "end": 26.36,
+          "probability": 0.6321675777435303,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L04",
+          "char_index": 5,
+          "start": 26.36,
+          "end": 26.86,
+          "probability": 0.9775787591934204,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L04",
+          "char_index": 6,
+          "start": 26.86,
+          "end": 27.36,
+          "probability": 0.8056275248527527,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L04",
+          "char_index": 7,
+          "start": 27.36,
+          "end": 27.86,
+          "probability": 0.8101584911346436,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L04",
+          "char_index": 8,
+          "start": 27.86,
+          "end": 28.3,
+          "probability": 0.9493046998977661,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L04",
+          "char_index": 9,
+          "start": 28.3,
+          "end": 28.56,
+          "probability": 0.9922921061515808,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L04",
+          "char_index": 10,
+          "start": 28.56,
+          "end": 29.1,
+          "probability": 0.9763449430465698,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L04",
+          "char_index": 11,
+          "start": 29.1,
+          "end": 29.32,
+          "probability": 0.9959372282028198,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L04",
+          "char_index": 12,
+          "start": 29.32,
+          "end": 29.76,
+          "probability": 0.9930826425552368,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L04",
+          "char_index": 13,
+          "start": 29.76,
+          "end": 30.58,
+          "probability": 0.9915651082992554,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 0
+    },
+    {
+      "line_id": "L05",
+      "crop": [
+        29.82,
+        37.199999999999996
+      ],
+      "expected_chars": 11,
+      "aligned_chars": 11,
+      "chars": [
+        {
+          "line_id": "L05",
+          "char_index": 0,
+          "start": 29.82,
+          "end": 30.22,
+          "probability": 0.006722339923726395,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L05",
+          "char_index": 1,
+          "start": 30.22,
+          "end": 31.32,
+          "probability": 0.05408528074622154,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L05",
+          "char_index": 2,
+          "start": 31.32,
+          "end": 31.82,
+          "probability": 0.73539799451828,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L05",
+          "char_index": 3,
+          "start": 31.82,
+          "end": 32.32,
+          "probability": 0.73539799451828,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L05",
+          "char_index": 4,
+          "start": 32.32,
+          "end": 32.74,
+          "probability": 0.871281623840332,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L05",
+          "char_index": 5,
+          "start": 32.74,
+          "end": 33.62,
+          "probability": 0.9971847534179688,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L05",
+          "char_index": 6,
+          "start": 33.62,
+          "end": 34.06,
+          "probability": 0.6204793453216553,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L05",
+          "char_index": 7,
+          "start": 34.06,
+          "end": 34.3,
+          "probability": 0.48881539702415466,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L05",
+          "char_index": 8,
+          "start": 34.3,
+          "end": 34.54,
+          "probability": 0.48881539702415466,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L05",
+          "char_index": 9,
+          "start": 34.54,
+          "end": 35.48,
+          "probability": 0.9898814558982849,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L05",
+          "char_index": 10,
+          "start": 35.48,
+          "end": 36.4,
+          "probability": 0.9996650516986847,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 2
+    },
+    {
+      "line_id": "L06",
+      "crop": [
+        38.7,
+        46.58
+      ],
+      "expected_chars": 11,
+      "aligned_chars": 11,
+      "chars": [
+        {
+          "line_id": "L06",
+          "char_index": 0,
+          "start": 38.7,
+          "end": 39.47,
+          "probability": 0.06656002253293991,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L06",
+          "char_index": 1,
+          "start": 39.47,
+          "end": 40.24,
+          "probability": 0.06656002253293991,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L06",
+          "char_index": 2,
+          "start": 40.24,
+          "end": 40.98,
+          "probability": 0.9464234113693237,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L06",
+          "char_index": 3,
+          "start": 40.98,
+          "end": 41.42,
+          "probability": 0.9683657884597778,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L06",
+          "char_index": 4,
+          "start": 41.42,
+          "end": 42.04,
+          "probability": 0.16081516444683075,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L06",
+          "char_index": 5,
+          "start": 42.04,
+          "end": 42.32,
+          "probability": 0.9893963932991028,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L06",
+          "char_index": 6,
+          "start": 42.32,
+          "end": 42.8,
+          "probability": 0.6218329071998596,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L06",
+          "char_index": 7,
+          "start": 42.8,
+          "end": 43.28,
+          "probability": 0.9175774455070496,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L06",
+          "char_index": 8,
+          "start": 43.28,
+          "end": 43.98,
+          "probability": 0.7872496843338013,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L06",
+          "char_index": 9,
+          "start": 43.98,
+          "end": 44.72,
+          "probability": 0.913671612739563,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L06",
+          "char_index": 10,
+          "start": 44.72,
+          "end": 45.26,
+          "probability": 0.9788126945495605,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 3
+    },
+    {
+      "line_id": "L07",
+      "crop": [
+        45.94,
+        54.22
+      ],
+      "expected_chars": 13,
+      "aligned_chars": 13,
+      "chars": [
+        {
+          "line_id": "L07",
+          "char_index": 0,
+          "start": 45.94,
+          "end": 47.3,
+          "probability": 0.7052952647209167,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 1,
+          "start": 47.3,
+          "end": 47.84,
+          "probability": 0.10842204838991165,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 2,
+          "start": 47.84,
+          "end": 48.25,
+          "probability": 0.38775140047073364,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L07",
+          "char_index": 3,
+          "start": 48.25,
+          "end": 48.66,
+          "probability": 0.38775140047073364,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L07",
+          "char_index": 4,
+          "start": 48.66,
+          "end": 49.16,
+          "probability": 0.006134832743555307,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 5,
+          "start": 49.16,
+          "end": 49.78,
+          "probability": 0.22758245468139648,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 6,
+          "start": 49.78,
+          "end": 50.46,
+          "probability": 0.4893134096637368,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 7,
+          "start": 50.46,
+          "end": 50.7,
+          "probability": 0.9550881683826447,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 8,
+          "start": 50.7,
+          "end": 51.1,
+          "probability": 0.9288454055786133,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 9,
+          "start": 51.1,
+          "end": 51.86,
+          "probability": 0.7943389117717743,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 10,
+          "start": 51.86,
+          "end": 52.28,
+          "probability": 0.9979922771453857,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 11,
+          "start": 52.28,
+          "end": 52.62,
+          "probability": 0.4115542406216264,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 12,
+          "start": 52.62,
+          "end": 53.1,
+          "probability": 0.9721600711345673,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 3,
+      "revision": "q03-r2"
+    },
+    {
+      "line_id": "L08",
+      "crop": [
+        52.620000000000005,
+        57.18
+      ],
+      "expected_chars": 4,
+      "aligned_chars": 4,
+      "chars": [
+        {
+          "line_id": "L08",
+          "char_index": 0,
+          "start": 52.62,
+          "end": 53.62,
+          "probability": 0.00015347548469435424,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L08",
+          "char_index": 1,
+          "start": 53.62,
+          "end": 55.46,
+          "probability": 0.844947874546051,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L08",
+          "char_index": 2,
+          "start": 55.46,
+          "end": 55.84,
+          "probability": 0.660888135433197,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L08",
+          "char_index": 3,
+          "start": 55.84,
+          "end": 56.34,
+          "probability": 0.9980900883674622,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 1
+    },
+    {
+      "line_id": "L09",
+      "crop": [
+        55.580000000000005,
+        62.3
+      ],
+      "expected_chars": 10,
+      "aligned_chars": 10,
+      "chars": [
+        {
+          "line_id": "L09",
+          "char_index": 0,
+          "start": 55.58,
+          "end": 57.3,
+          "probability": 0.4866723525337875,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L09",
+          "char_index": 1,
+          "start": 57.3,
+          "end": 57.64,
+          "probability": 0.016695993021130562,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L09",
+          "char_index": 2,
+          "start": 57.64,
+          "end": 58.22,
+          "probability": 0.9128422141075134,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L09",
+          "char_index": 3,
+          "start": 58.22,
+          "end": 58.84,
+          "probability": 0.9226903319358826,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L09",
+          "char_index": 4,
+          "start": 58.84,
+          "end": 59.22,
+          "probability": 0.5693281292915344,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L09",
+          "char_index": 5,
+          "start": 59.22,
+          "end": 59.5,
+          "probability": 0.8543453812599182,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L09",
+          "char_index": 6,
+          "start": 59.5,
+          "end": 60.04,
+          "probability": 0.9395346343517303,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L09",
+          "char_index": 7,
+          "start": 60.04,
+          "end": 60.28,
+          "probability": 0.9895746111869812,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L09",
+          "char_index": 8,
+          "start": 60.28,
+          "end": 60.7,
+          "probability": 0.956121563911438,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L09",
+          "char_index": 9,
+          "start": 60.7,
+          "end": 61.48,
+          "probability": 0.9928948283195496,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 1
+    },
+    {
+      "line_id": "L10",
+      "crop": [
+        60.7,
+        68.84
+      ],
+      "expected_chars": 11,
+      "aligned_chars": 11,
+      "chars": [
+        {
+          "line_id": "L10",
+          "char_index": 0,
+          "start": 60.7,
+          "end": 61.72,
+          "probability": 0.04143017902970314,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L10",
+          "char_index": 1,
+          "start": 61.72,
+          "end": 62.36,
+          "probability": 0.9817745685577393,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L10",
+          "char_index": 2,
+          "start": 62.36,
+          "end": 62.79,
+          "probability": 0.7353987693786621,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L10",
+          "char_index": 3,
+          "start": 62.79,
+          "end": 63.22,
+          "probability": 0.7353987693786621,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L10",
+          "char_index": 4,
+          "start": 63.22,
+          "end": 63.64,
+          "probability": 0.6816709637641907,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L10",
+          "char_index": 5,
+          "start": 63.64,
+          "end": 64.16,
+          "probability": 0.05202178284525871,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L10",
+          "char_index": 6,
+          "start": 64.16,
+          "end": 64.92,
+          "probability": 0.8873217403888702,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L10",
+          "char_index": 7,
+          "start": 64.92,
+          "end": 65.18,
+          "probability": 0.996132493019104,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L10",
+          "char_index": 8,
+          "start": 65.18,
+          "end": 65.78,
+          "probability": 0.9951488375663757,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L10",
+          "char_index": 9,
+          "start": 65.78,
+          "end": 66.72,
+          "probability": 0.5890733972191811,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L10",
+          "char_index": 10,
+          "start": 66.72,
+          "end": 67.64,
+          "probability": 0.9894208014011383,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 2
+    },
+    {
+      "line_id": "L11",
+      "crop": [
+        67.24000000000001,
+        71.53999999999999
+      ],
+      "expected_chars": 4,
+      "aligned_chars": 4,
+      "chars": [
+        {
+          "line_id": "L11",
+          "char_index": 0,
+          "start": 67.24,
+          "end": 69.62,
+          "probability": 0.5323504991829395,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L11",
+          "char_index": 1,
+          "start": 69.62,
+          "end": 70.08,
+          "probability": 0.9924092888832092,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L11",
+          "char_index": 2,
+          "start": 70.08,
+          "end": 70.33,
+          "probability": 0.5893054008483887,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L11",
+          "char_index": 3,
+          "start": 70.33,
+          "end": 70.58,
+          "probability": 0.5893054008483887,
+          "subdivided_word": true
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 0
+    },
+    {
+      "line_id": "L12",
+      "crop": [
+        71.32000000000001,
+        76.82
+      ],
+      "expected_chars": 9,
+      "aligned_chars": 9,
+      "chars": [
+        {
+          "line_id": "L12",
+          "char_index": 0,
+          "start": 71.32,
+          "end": 73.12,
+          "probability": 0.31065693497657776,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L12",
+          "char_index": 1,
+          "start": 73.12,
+          "end": 73.32,
+          "probability": 0.9894528388977051,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L12",
+          "char_index": 2,
+          "start": 73.32,
+          "end": 73.58,
+          "probability": 0.9738795161247253,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L12",
+          "char_index": 3,
+          "start": 73.58,
+          "end": 73.98,
+          "probability": 0.9990676641464233,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L12",
+          "char_index": 4,
+          "start": 73.98,
+          "end": 74.46,
+          "probability": 0.9790423214435577,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L12",
+          "char_index": 5,
+          "start": 74.46,
+          "end": 74.92,
+          "probability": 0.9984945356845856,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L12",
+          "char_index": 6,
+          "start": 74.92,
+          "end": 75.24,
+          "probability": 0.9240115880966187,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L12",
+          "char_index": 7,
+          "start": 75.24,
+          "end": 75.66,
+          "probability": 0.04508625343441963,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L12",
+          "char_index": 8,
+          "start": 75.66,
+          "end": 76.02,
+          "probability": 0.8291955292224884,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 1
+    },
+    {
+      "line_id": "L13",
+      "crop": [
+        75.22,
+        82.89999999999999
+      ],
+      "expected_chars": 11,
+      "aligned_chars": 11,
+      "chars": [
+        {
+          "line_id": "L13",
+          "char_index": 0,
+          "start": 75.22,
+          "end": 76.22,
+          "probability": 0.0003493016411084682,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L13",
+          "char_index": 1,
+          "start": 76.22,
+          "end": 76.96,
+          "probability": 0.9841341376304626,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L13",
+          "char_index": 2,
+          "start": 76.96,
+          "end": 77.42,
+          "probability": 0.22342616319656372,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L13",
+          "char_index": 3,
+          "start": 77.42,
+          "end": 77.88,
+          "probability": 0.22342616319656372,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L13",
+          "char_index": 4,
+          "start": 77.88,
+          "end": 78.36,
+          "probability": 0.012348865158855915,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L13",
+          "char_index": 5,
+          "start": 78.36,
+          "end": 78.98,
+          "probability": 0.851528137922287,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L13",
+          "char_index": 6,
+          "start": 78.98,
+          "end": 79.5,
+          "probability": 0.8883723020553589,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L13",
+          "char_index": 7,
+          "start": 79.5,
+          "end": 79.78,
+          "probability": 0.9953228831291199,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L13",
+          "char_index": 8,
+          "start": 79.78,
+          "end": 80.36,
+          "probability": 0.05608922615647316,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L13",
+          "char_index": 9,
+          "start": 80.36,
+          "end": 81.6,
+          "probability": 0.43412424717098475,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L13",
+          "char_index": 10,
+          "start": 81.6,
+          "end": 81.96,
+          "probability": 0.07047607004642487,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 6
+    },
+    {
+      "line_id": "L14",
+      "crop": [
+        81.3,
+        90.3
+      ],
+      "expected_chars": 11,
+      "aligned_chars": 11,
+      "chars": [
+        {
+          "line_id": "L14",
+          "char_index": 0,
+          "start": 81.3,
+          "end": 83.62,
+          "probability": 0.0941171646118164,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L14",
+          "char_index": 1,
+          "start": 83.62,
+          "end": 84.16,
+          "probability": 0.8454843163490295,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L14",
+          "char_index": 2,
+          "start": 84.16,
+          "end": 84.6,
+          "probability": 0.8629242181777954,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L14",
+          "char_index": 3,
+          "start": 84.6,
+          "end": 85.02,
+          "probability": 0.995585560798645,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L14",
+          "char_index": 4,
+          "start": 85.02,
+          "end": 85.54,
+          "probability": 0.8585866391658783,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L14",
+          "char_index": 5,
+          "start": 85.54,
+          "end": 85.96,
+          "probability": 0.99394690990448,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L14",
+          "char_index": 6,
+          "start": 85.96,
+          "end": 86.36,
+          "probability": 0.4957044941256754,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L14",
+          "char_index": 7,
+          "start": 86.36,
+          "end": 86.92,
+          "probability": 0.5684181377291679,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L14",
+          "char_index": 8,
+          "start": 86.92,
+          "end": 87.42,
+          "probability": 0.006348118651658297,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L14",
+          "char_index": 9,
+          "start": 87.42,
+          "end": 88.34,
+          "probability": 0.4922676089918241,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L14",
+          "char_index": 10,
+          "start": 88.34,
+          "end": 88.94,
+          "probability": 0.967702329158783,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 2
+    },
+    {
+      "line_id": "L15",
+      "crop": [
+        89.3,
+        97.22
+      ],
+      "expected_chars": 11,
+      "aligned_chars": 11,
+      "chars": [
+        {
+          "line_id": "L15",
+          "char_index": 0,
+          "start": 89.3,
+          "end": 90.98,
+          "probability": 0.5332533121109009,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L15",
+          "char_index": 1,
+          "start": 90.98,
+          "end": 91.48,
+          "probability": 0.5425466559827328,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L15",
+          "char_index": 2,
+          "start": 91.48,
+          "end": 91.9,
+          "probability": 0.8211399614810944,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L15",
+          "char_index": 3,
+          "start": 91.9,
+          "end": 92.38,
+          "probability": 0.9572943449020386,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L15",
+          "char_index": 4,
+          "start": 92.38,
+          "end": 92.7,
+          "probability": 0.46898622810840607,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L15",
+          "char_index": 5,
+          "start": 92.7,
+          "end": 93.22,
+          "probability": 0.9986636638641357,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L15",
+          "char_index": 6,
+          "start": 93.22,
+          "end": 93.68,
+          "probability": 0.983045220375061,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L15",
+          "char_index": 7,
+          "start": 93.68,
+          "end": 94.05,
+          "probability": 0.9780977964401245,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L15",
+          "char_index": 8,
+          "start": 94.05,
+          "end": 94.42,
+          "probability": 0.9780977964401245,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L15",
+          "char_index": 9,
+          "start": 94.42,
+          "end": 95.74,
+          "probability": 0.7854705452919006,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L15",
+          "char_index": 10,
+          "start": 95.74,
+          "end": 97.04,
+          "probability": 0.7748666703701019,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 0
+    },
+    {
+      "line_id": "L16",
+      "crop": [
+        111.3,
+        119.42
+      ],
+      "expected_chars": 11,
+      "aligned_chars": 11,
+      "chars": [
+        {
+          "line_id": "L16",
+          "char_index": 0,
+          "start": 111.3,
+          "end": 112.13,
+          "probability": 0.04359477758407593,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L16",
+          "char_index": 1,
+          "start": 112.13,
+          "end": 112.96,
+          "probability": 0.04359477758407593,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L16",
+          "char_index": 2,
+          "start": 112.96,
+          "end": 113.68,
+          "probability": 0.9461655020713806,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L16",
+          "char_index": 3,
+          "start": 113.68,
+          "end": 114.18,
+          "probability": 0.932238757610321,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L16",
+          "char_index": 4,
+          "start": 114.18,
+          "end": 114.8,
+          "probability": 0.33616235852241516,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L16",
+          "char_index": 5,
+          "start": 114.8,
+          "end": 115.06,
+          "probability": 0.9907676577568054,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L16",
+          "char_index": 6,
+          "start": 115.06,
+          "end": 115.5,
+          "probability": 0.8227511048316956,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L16",
+          "char_index": 7,
+          "start": 115.5,
+          "end": 115.96,
+          "probability": 0.7996267676353455,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L16",
+          "char_index": 8,
+          "start": 115.96,
+          "end": 116.7,
+          "probability": 0.8363534808158875,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L16",
+          "char_index": 9,
+          "start": 116.7,
+          "end": 117.4,
+          "probability": 0.8580251336097717,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L16",
+          "char_index": 10,
+          "start": 117.4,
+          "end": 117.98,
+          "probability": 0.982250988483429,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 2
+    },
+    {
+      "line_id": "L17",
+      "crop": [
+        117.82,
+        126.98
+      ],
+      "expected_chars": 13,
+      "aligned_chars": 13,
+      "chars": [
+        {
+          "line_id": "L17",
+          "char_index": 0,
+          "start": 117.82,
+          "end": 120.0,
+          "probability": 0.400043785572052,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 1,
+          "start": 120.0,
+          "end": 120.62,
+          "probability": 0.12694410979747772,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 2,
+          "start": 120.62,
+          "end": 120.98,
+          "probability": 0.42437776923179626,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L17",
+          "char_index": 3,
+          "start": 120.98,
+          "end": 121.34,
+          "probability": 0.42437776923179626,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L17",
+          "char_index": 4,
+          "start": 121.34,
+          "end": 121.84,
+          "probability": 0.030224833637475967,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 5,
+          "start": 121.84,
+          "end": 122.46,
+          "probability": 0.4710937738418579,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 6,
+          "start": 122.46,
+          "end": 123.08,
+          "probability": 0.3826973354443908,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 7,
+          "start": 123.08,
+          "end": 123.34,
+          "probability": 0.9037859439849854,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 8,
+          "start": 123.34,
+          "end": 123.92,
+          "probability": 0.8888134360313416,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 9,
+          "start": 123.92,
+          "end": 124.54,
+          "probability": 0.9419877827167511,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 10,
+          "start": 124.54,
+          "end": 124.94,
+          "probability": 0.9978117346763611,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 11,
+          "start": 124.94,
+          "end": 125.22,
+          "probability": 0.4097074316814542,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 12,
+          "start": 125.22,
+          "end": 125.7,
+          "probability": 0.9796010255813599,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 2,
+      "revision": "q03-r2"
+    },
+    {
+      "line_id": "L18",
+      "crop": [
+        126.3,
+        130.0
+      ],
+      "expected_chars": 4,
+      "aligned_chars": 4,
+      "chars": [
+        {
+          "line_id": "L18",
+          "char_index": 0,
+          "start": 126.3,
+          "end": 127.78,
+          "probability": 0.023766571655869484,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L18",
+          "char_index": 1,
+          "start": 127.78,
+          "end": 128.26,
+          "probability": 0.717307984828949,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L18",
+          "char_index": 2,
+          "start": 128.26,
+          "end": 128.6,
+          "probability": 0.38694676756858826,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L18",
+          "char_index": 3,
+          "start": 128.6,
+          "end": 129.06,
+          "probability": 0.9983856678009033,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 1
+    },
+    {
+      "line_id": "L19",
+      "crop": [
+        128.39999999999998,
+        134.94
+      ],
+      "expected_chars": 10,
+      "aligned_chars": 10,
+      "chars": [
+        {
+          "line_id": "L19",
+          "char_index": 0,
+          "start": 128.4,
+          "end": 130.0,
+          "probability": 0.4686307724332437,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L19",
+          "char_index": 1,
+          "start": 130.0,
+          "end": 130.32,
+          "probability": 0.0006520752795040607,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L19",
+          "char_index": 2,
+          "start": 130.32,
+          "end": 130.94,
+          "probability": 0.9321348667144775,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L19",
+          "char_index": 3,
+          "start": 130.94,
+          "end": 131.5,
+          "probability": 0.9220227599143982,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L19",
+          "char_index": 4,
+          "start": 131.5,
+          "end": 131.86,
+          "probability": 0.39933207631111145,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L19",
+          "char_index": 5,
+          "start": 131.86,
+          "end": 132.1,
+          "probability": 0.9021708965301514,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L19",
+          "char_index": 6,
+          "start": 132.1,
+          "end": 132.68,
+          "probability": 0.8962595164775848,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L19",
+          "char_index": 7,
+          "start": 132.68,
+          "end": 132.9,
+          "probability": 0.9942924976348877,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L19",
+          "char_index": 8,
+          "start": 132.9,
+          "end": 133.4,
+          "probability": 0.9551061987876892,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L19",
+          "char_index": 9,
+          "start": 133.4,
+          "end": 134.1,
+          "probability": 0.9969364404678345,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 1
+    },
+    {
+      "line_id": "L20",
+      "crop": [
+        133.33999999999997,
+        142.58
+      ],
+      "expected_chars": 11,
+      "aligned_chars": 11,
+      "chars": [
+        {
+          "line_id": "L20",
+          "char_index": 0,
+          "start": 133.34,
+          "end": 134.5,
+          "probability": 0.1232454925775528,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L20",
+          "char_index": 1,
+          "start": 134.5,
+          "end": 134.98,
+          "probability": 0.9820642471313477,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L20",
+          "char_index": 2,
+          "start": 134.98,
+          "end": 135.46,
+          "probability": 0.6742313504219055,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L20",
+          "char_index": 3,
+          "start": 135.46,
+          "end": 135.94,
+          "probability": 0.6742313504219055,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L20",
+          "char_index": 4,
+          "start": 135.94,
+          "end": 136.36,
+          "probability": 0.8358447551727295,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L20",
+          "char_index": 5,
+          "start": 136.36,
+          "end": 136.88,
+          "probability": 0.9156064987182617,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L20",
+          "char_index": 6,
+          "start": 136.88,
+          "end": 137.62,
+          "probability": 0.9313570261001587,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L20",
+          "char_index": 7,
+          "start": 137.62,
+          "end": 137.9,
+          "probability": 0.9963628649711609,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L20",
+          "char_index": 8,
+          "start": 137.9,
+          "end": 138.46,
+          "probability": 0.9932023882865906,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L20",
+          "char_index": 9,
+          "start": 138.46,
+          "end": 139.54,
+          "probability": 0.5270257517695427,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L20",
+          "char_index": 10,
+          "start": 139.54,
+          "end": 141.5,
+          "probability": 0.5400227010250092,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 1
+    },
+    {
+      "line_id": "L21",
+      "crop": [
+        140.98,
+        144.3
+      ],
+      "expected_chars": 4,
+      "aligned_chars": 4,
+      "chars": [
+        {
+          "line_id": "L21",
+          "char_index": 0,
+          "start": 140.98,
+          "end": 142.34,
+          "probability": 0.5201799869537354,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L21",
+          "char_index": 1,
+          "start": 142.34,
+          "end": 142.84,
+          "probability": 0.9994325935840607,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L21",
+          "char_index": 2,
+          "start": 142.84,
+          "end": 143.09,
+          "probability": 0.9912039041519165,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L21",
+          "char_index": 3,
+          "start": 143.09,
+          "end": 143.34,
+          "probability": 0.9912039041519165,
+          "subdivided_word": true
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 0
+    },
+    {
+      "line_id": "L22",
+      "crop": [
+        144.01999999999998,
+        149.54000000000002
+      ],
+      "expected_chars": 9,
+      "aligned_chars": 9,
+      "chars": [
+        {
+          "line_id": "L22",
+          "char_index": 0,
+          "start": 144.02,
+          "end": 145.82,
+          "probability": 0.22519591450691223,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L22",
+          "char_index": 1,
+          "start": 145.82,
+          "end": 146.04,
+          "probability": 0.9950032830238342,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L22",
+          "char_index": 2,
+          "start": 146.04,
+          "end": 146.32,
+          "probability": 0.9573564529418945,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L22",
+          "char_index": 3,
+          "start": 146.32,
+          "end": 146.7,
+          "probability": 0.9992935061454773,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L22",
+          "char_index": 4,
+          "start": 146.7,
+          "end": 147.22,
+          "probability": 0.9316162168979645,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L22",
+          "char_index": 5,
+          "start": 147.22,
+          "end": 147.66,
+          "probability": 0.9982374906539917,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L22",
+          "char_index": 6,
+          "start": 147.66,
+          "end": 147.96,
+          "probability": 0.9358598589897156,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L22",
+          "char_index": 7,
+          "start": 147.96,
+          "end": 148.38,
+          "probability": 0.03717315196990967,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L22",
+          "char_index": 8,
+          "start": 148.38,
+          "end": 148.76,
+          "probability": 0.7021920830011368,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 2
+    },
+    {
+      "line_id": "L23",
+      "crop": [
+        147.94,
+        155.92000000000002
+      ],
+      "expected_chars": 11,
+      "aligned_chars": 11,
+      "chars": [
+        {
+          "line_id": "L23",
+          "char_index": 0,
+          "start": 147.94,
+          "end": 148.92,
+          "probability": 0.0015213689766824245,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L23",
+          "char_index": 1,
+          "start": 148.92,
+          "end": 149.68,
+          "probability": 0.9784835577011108,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L23",
+          "char_index": 2,
+          "start": 149.68,
+          "end": 150.09,
+          "probability": 0.27877601981163025,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L23",
+          "char_index": 3,
+          "start": 150.09,
+          "end": 150.5,
+          "probability": 0.27877601981163025,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L23",
+          "char_index": 4,
+          "start": 150.5,
+          "end": 150.98,
+          "probability": 0.00705718481913209,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L23",
+          "char_index": 5,
+          "start": 150.98,
+          "end": 151.8,
+          "probability": 0.7347724884748459,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L23",
+          "char_index": 6,
+          "start": 151.8,
+          "end": 152.16,
+          "probability": 0.8103851675987244,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L23",
+          "char_index": 7,
+          "start": 152.16,
+          "end": 152.44,
+          "probability": 0.9941905736923218,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L23",
+          "char_index": 8,
+          "start": 152.44,
+          "end": 153.0,
+          "probability": 0.5970965623855591,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L23",
+          "char_index": 9,
+          "start": 153.0,
+          "end": 154.04,
+          "probability": 0.6043176352977753,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L23",
+          "char_index": 10,
+          "start": 154.04,
+          "end": 154.56,
+          "probability": 0.16033022105693817,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 5
+    },
+    {
+      "line_id": "L24",
+      "crop": [
+        156.42,
+        164.52
+      ],
+      "expected_chars": 11,
+      "aligned_chars": 11,
+      "chars": [
+        {
+          "line_id": "L24",
+          "char_index": 0,
+          "start": 156.42,
+          "end": 158.18,
+          "probability": 0.011309780180454254,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L24",
+          "char_index": 1,
+          "start": 158.18,
+          "end": 158.74,
+          "probability": 0.7729912996292114,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L24",
+          "char_index": 2,
+          "start": 158.74,
+          "end": 159.12,
+          "probability": 0.9285678863525391,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L24",
+          "char_index": 3,
+          "start": 159.12,
+          "end": 159.54,
+          "probability": 0.996010422706604,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L24",
+          "char_index": 4,
+          "start": 159.54,
+          "end": 160.04,
+          "probability": 0.8810514211654663,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L24",
+          "char_index": 5,
+          "start": 160.04,
+          "end": 160.48,
+          "probability": 0.9936979413032532,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L24",
+          "char_index": 6,
+          "start": 160.48,
+          "end": 160.86,
+          "probability": 0.5296478755772114,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L24",
+          "char_index": 7,
+          "start": 160.86,
+          "end": 161.4,
+          "probability": 0.5224611964076757,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L24",
+          "char_index": 8,
+          "start": 161.4,
+          "end": 161.94,
+          "probability": 0.003605489619076252,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L24",
+          "char_index": 9,
+          "start": 161.94,
+          "end": 162.88,
+          "probability": 0.49926090985536575,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L24",
+          "char_index": 10,
+          "start": 162.88,
+          "end": 163.46,
+          "probability": 0.9015512466430664,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 2
+    },
+    {
+      "line_id": "L25",
+      "crop": [
+        162.92,
+        172.32000000000002
+      ],
+      "expected_chars": 11,
+      "aligned_chars": 11,
+      "chars": [
+        {
+          "line_id": "L25",
+          "char_index": 0,
+          "start": 162.92,
+          "end": 165.42,
+          "probability": 0.4834288954734802,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L25",
+          "char_index": 1,
+          "start": 165.42,
+          "end": 166.0,
+          "probability": 0.7545749545097351,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L25",
+          "char_index": 2,
+          "start": 166.0,
+          "end": 166.4,
+          "probability": 0.8563944399356842,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L25",
+          "char_index": 3,
+          "start": 166.4,
+          "end": 166.9,
+          "probability": 0.9891912937164307,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L25",
+          "char_index": 4,
+          "start": 166.9,
+          "end": 167.32,
+          "probability": 0.83949875831604,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L25",
+          "char_index": 5,
+          "start": 167.32,
+          "end": 167.74,
+          "probability": 0.9955276846885681,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L25",
+          "char_index": 6,
+          "start": 167.74,
+          "end": 168.18,
+          "probability": 0.9842709898948669,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L25",
+          "char_index": 7,
+          "start": 168.18,
+          "end": 168.55,
+          "probability": 0.9722515940666199,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L25",
+          "char_index": 8,
+          "start": 168.55,
+          "end": 168.92,
+          "probability": 0.9722515940666199,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L25",
+          "char_index": 9,
+          "start": 168.92,
+          "end": 170.22,
+          "probability": 0.9277822077274323,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L25",
+          "char_index": 10,
+          "start": 170.22,
+          "end": 171.38,
+          "probability": 0.839419960975647,
+          "subdivided_word": false
+        }
+      ],
+      "zero_durations": 0,
+      "low_token_probability": 0
+    }
+  ],
+  "seconds": 27.64,
+  "limits": [
+    "Alignment places supplied text; it cannot prove the supplied characters were sung.",
+    "Singing, accompaniment and long melisma can shift attention boundaries.",
+    "Multi-character word intervals are proportionally subdivided and flagged.",
+    "Zero-duration/low-probability and score-grid disagreements require GATE-L review."
+  ]
+}

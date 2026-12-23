@@ -1,0 +1,124 @@
+{
+  "crop": "2312:1294:86:0",
+  "bounds": [
+    86,
+    0,
+    2398,
+    1294
+  ],
+  "method": "Nine original-size frames, brightness>20 in >5% of each row/column. Dark content and final fade can shrink detected bounds; user crop retained after visual inspection.",
+  "frames": [
+    {
+      "frame": 0,
+      "time_s": 0.0,
+      "nonblack_5percent_bounds": [
+        86,
+        0,
+        2398,
+        1293
+      ],
+      "left86_mean": 0.23219383428291587,
+      "right72_mean": 0.12103378416937739,
+      "bottom4_mean": 0.011133603238866396
+    },
+    {
+      "frame": 300,
+      "time_s": 10.0,
+      "nonblack_5percent_bounds": [
+        86,
+        0,
+        2398,
+        1293
+      ],
+      "left86_mean": 0.3614475460159339,
+      "right72_mean": 0.12084474690406893,
+      "bottom4_mean": 0.05674763832658569
+    },
+    {
+      "frame": 750,
+      "time_s": 25.0,
+      "nonblack_5percent_bounds": [
+        86,
+        0,
+        2398,
+        1293
+      ],
+      "left86_mean": 0.3589093536866497,
+      "right72_mean": 0.12314172801460938,
+      "bottom4_mean": 0.23960863697705803
+    },
+    {
+      "frame": 1800,
+      "time_s": 60.0,
+      "nonblack_5percent_bounds": [
+        86,
+        0,
+        2398,
+        1293
+      ],
+      "left86_mean": 0.36116685180540126,
+      "right72_mean": 0.11782371739998859,
+      "bottom4_mean": 0.06099865047233468
+    },
+    {
+      "frame": 3000,
+      "time_s": 100.0,
+      "nonblack_5percent_bounds": [
+        86,
+        0,
+        2398,
+        1293
+      ],
+      "left86_mean": 0.3745057990229453,
+      "right72_mean": 0.14375035667408548,
+      "bottom4_mean": 0.06322537112010797
+    },
+    {
+      "frame": 4500,
+      "time_s": 150.0,
+      "nonblack_5percent_bounds": [
+        86,
+        0,
+        2398,
+        1293
+      ],
+      "left86_mean": 0.3786624622257259,
+      "right72_mean": 0.1966344233293386,
+      "bottom4_mean": 0.14733468286099866
+    },
+    {
+      "frame": 6000,
+      "time_s": 200.0,
+      "nonblack_5percent_bounds": [
+        86,
+        0,
+        2398,
+        1293
+      ],
+      "left86_mean": 0.37263350891652036,
+      "right72_mean": 0.1621190720766992,
+      "bottom4_mean": 0.07149122807017544
+    },
+    {
+      "frame": 7500,
+      "time_s": 250.0,
+      "nonblack_5percent_bounds": [
+        86,
+        0,
+        2398,
+        1293
+      ],
+      "left86_mean": 0.3729112170184303,
+      "right72_mean": 0.1276358214917537,
+      "bottom4_mean": 0.10951417004048583
+    },
+    {
+      "frame": 8095,
+      "time_s": 269.8333333333333,
+      "nonblack_5percent_bounds": null,
+      "left86_mean": 0.35695046643016687,
+      "right72_mean": 0.31408719968042004,
+      "bottom4_mean": 0.0010458839406207827
+    }
+  ]
+}

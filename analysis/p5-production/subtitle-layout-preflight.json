@@ -1,0 +1,1005 @@
+{
+  "plan": {
+    "S02:L01": {
+      "style": "memory",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S02:L02": {
+      "style": "memory",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S03:L02": {
+      "style": "memory",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S03:L03": {
+      "style": "memory",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S04:L04": {
+      "style": "memory",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 300649,
+          "max_weighted_overlap": 7285,
+          "score": 1503246
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S05:L05": {
+      "style": "memory",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 14968,
+          "critical_pixels": 14968,
+          "max_weighted_overlap": 1925,
+          "score": 374201
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S05:L06": {
+      "style": "memory",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 290,
+          "critical_pixels": 290,
+          "max_weighted_overlap": 1450,
+          "score": 7251
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S06:L06": {
+      "style": "memory",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 61647,
+          "max_weighted_overlap": 2305,
+          "score": 308235
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S06:L07": {
+      "style": "memory",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 252,
+          "max_weighted_overlap": 315,
+          "score": 1260
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S07:L07": {
+      "style": "memory",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 581368,
+          "max_weighted_overlap": 16830,
+          "score": 2906841
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S07:L08": {
+      "style": "memory",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 635,
+          "max_weighted_overlap": 635,
+          "score": 3176
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S08:L08": {
+      "style": "memory",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S08:L09": {
+      "style": "memory",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S09:L10": {
+      "style": "memory",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 4048,
+          "max_weighted_overlap": 460,
+          "score": 20241
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 44836,
+          "max_weighted_overlap": 4515,
+          "score": 224180
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 162860,
+          "max_weighted_overlap": 4790,
+          "score": 814301
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S09:L11": {
+      "style": "memory",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S10:L11": {
+      "style": "memory",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S10:L12": {
+      "style": "memory",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S10:L13": {
+      "style": "memory",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S11:L13": {
+      "style": "memory",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S11:L14": {
+      "style": "memory",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S12:L14": {
+      "style": "chorus",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S12:L15": {
+      "style": "chorus",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S13:L15": {
+      "style": "chorus",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 475722,
+          "critical_pixels": 2335382,
+          "max_weighted_overlap": 99025,
+          "score": 21191351
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 73616,
+          "critical_pixels": 997026,
+          "max_weighted_overlap": 30175,
+          "score": 6457451
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S16:L16": {
+      "style": "memory",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S16:L17": {
+      "style": "memory",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S17:L17": {
+      "style": "memory",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 22984,
+          "critical_pixels": 22984,
+          "max_weighted_overlap": 3925,
+          "score": 574601
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S17:L18": {
+      "style": "memory",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 500,
+          "critical_pixels": 500,
+          "max_weighted_overlap": 2500,
+          "score": 12501
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S18:L18": {
+      "style": "verse",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S18:L19": {
+      "style": "verse",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S19:L20": {
+      "style": "verse",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 11728,
+          "max_weighted_overlap": 850,
+          "score": 58641
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S20:L20": {
+      "style": "verse",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S20:L21": {
+      "style": "verse",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S20:L22": {
+      "style": "verse",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S20:L23": {
+      "style": "verse",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S21:L23": {
+      "style": "verse",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S21:L24": {
+      "style": "verse",
+      "placement": "lower",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S22:L24": {
+      "style": "chorus",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 7866,
+          "critical_pixels": 8210,
+          "max_weighted_overlap": 990,
+          "score": 198371
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S22:L25": {
+      "style": "chorus",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 190,
+          "critical_pixels": 230,
+          "max_weighted_overlap": 990,
+          "score": 4951
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    },
+    "S23:L25": {
+      "style": "chorus",
+      "placement": "upper",
+      "candidate_scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 1
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 0,
+          "max_weighted_overlap": 0,
+          "score": 0
+        },
+        "side": {
+          "face_pixels": 6838,
+          "critical_pixels": 6886,
+          "max_weighted_overlap": 990,
+          "score": 171191
+        }
+      },
+      "fixed_for_whole_shot_line": true
+    }
+  },
+  "unresolved": [
+    {
+      "shot_line": "S09:L10",
+      "selected": "lower",
+      "scores": {
+        "lower": {
+          "face_pixels": 0,
+          "critical_pixels": 4048,
+          "max_weighted_overlap": 460,
+          "score": 20241
+        },
+        "upper": {
+          "face_pixels": 0,
+          "critical_pixels": 44836,
+          "max_weighted_overlap": 4515,
+          "score": 224180
+        },
+        "side": {
+          "face_pixels": 0,
+          "critical_pixels": 162860,
+          "max_weighted_overlap": 4790,
+          "score": 814301
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,220 @@
+{
+  "tempo_candidate_bpm": 117.45383522727273,
+  "events": [
+    {
+      "time_s": 21.366667,
+      "score": 0.560971,
+      "frame": 641,
+      "nearest_beat_distance_s": 0.2132879999999986
+    },
+    {
+      "time_s": 39.333333,
+      "score": 0.675409,
+      "frame": 1180,
+      "nearest_beat_distance_s": 0.23092900000000327
+    },
+    {
+      "time_s": 42.9,
+      "score": 0.27144,
+      "frame": 1287,
+      "nearest_beat_distance_s": 0.24494299999999924
+    },
+    {
+      "time_s": 46.133333,
+      "score": 0.410541,
+      "frame": 1384,
+      "nearest_beat_distance_s": 0.07437699999999836
+    },
+    {
+      "time_s": 56.2,
+      "score": 0.599278,
+      "frame": 1686,
+      "nearest_beat_distance_s": 0.17804999999999893
+    },
+    {
+      "time_s": 63.133333,
+      "score": 0.697177,
+      "frame": 1894,
+      "nearest_beat_distance_s": 0.13759600000000205
+    },
+    {
+      "time_s": 75.266667,
+      "score": 0.589309,
+      "frame": 2258,
+      "nearest_beat_distance_s": 0.05723399999999401
+    },
+    {
+      "time_s": 80.233333,
+      "score": 0.335891,
+      "frame": 2407,
+      "nearest_beat_distance_s": 0.061269999999993274
+    },
+    {
+      "time_s": 89.066667,
+      "score": 0.287499,
+      "frame": 2672,
+      "nearest_beat_distance_s": 0.13424099999998873
+    },
+    {
+      "time_s": 91.533333,
+      "score": 0.371021,
+      "frame": 2746,
+      "nearest_beat_distance_s": 0.04671199999999942
+    },
+    {
+      "time_s": 112.966667,
+      "score": 0.549609,
+      "frame": 3389,
+      "nearest_beat_distance_s": 0.14090699999999856
+    },
+    {
+      "time_s": 117.333333,
+      "score": 0.390561,
+      "frame": 3520,
+      "nearest_beat_distance_s": 0.08997800000000211
+    },
+    {
+      "time_s": 118.133333,
+      "score": 0.419724,
+      "frame": 3544,
+      "nearest_beat_distance_s": 0.2224029999999999
+    },
+    {
+      "time_s": 124.033333,
+      "score": 0.42321,
+      "frame": 3721,
+      "nearest_beat_distance_s": 0.015554999999991992
+    },
+    {
+      "time_s": 125.5,
+      "score": 0.251408,
+      "frame": 3765,
+      "nearest_beat_distance_s": 0.07351500000000044
+    },
+    {
+      "time_s": 139.833333,
+      "score": 0.778247,
+      "frame": 4195,
+      "nearest_beat_distance_s": 0.049205999999998085
+    },
+    {
+      "time_s": 142.9,
+      "score": 0.53781,
+      "frame": 4287,
+      "nearest_beat_distance_s": 0.07405900000000543
+    },
+    {
+      "time_s": 149.166667,
+      "score": 0.324129,
+      "frame": 4475,
+      "nearest_beat_distance_s": 0.21065799999999513
+    },
+    {
+      "time_s": 153.133333,
+      "score": 0.642623,
+      "frame": 4594,
+      "nearest_beat_distance_s": 0.13705199999998285
+    },
+    {
+      "time_s": 158.6,
+      "score": 0.537734,
+      "frame": 4758,
+      "nearest_beat_distance_s": 0.007710000000002992
+    },
+    {
+      "time_s": 161.3,
+      "score": 0.557,
+      "frame": 4839,
+      "nearest_beat_distance_s": 0.17673500000000786
+    },
+    {
+      "time_s": 165.2,
+      "score": 0.341374,
+      "frame": 4956,
+      "nearest_beat_distance_s": 0.03319700000000125
+    },
+    {
+      "time_s": 178.4,
+      "score": 0.652244,
+      "frame": 5352,
+      "nearest_beat_distance_s": 0.022131999999999152
+    },
+    {
+      "time_s": 180.066667,
+      "score": 0.342024,
+      "frame": 5402,
+      "nearest_beat_distance_s": 0.11201800000000617
+    },
+    {
+      "time_s": 193.9,
+      "score": 0.33035,
+      "frame": 5817,
+      "nearest_beat_distance_s": 0.19913800000000492
+    },
+    {
+      "time_s": 199.333333,
+      "score": 0.4427,
+      "frame": 5980,
+      "nearest_beat_distance_s": 0.05968200000000934
+    },
+    {
+      "time_s": 205.1,
+      "score": 0.397084,
+      "frame": 6153,
+      "nearest_beat_distance_s": 0.230339999999984
+    },
+    {
+      "time_s": 211.0,
+      "score": 0.260966,
+      "frame": 6330,
+      "nearest_beat_distance_s": 0.04671200000001363
+    },
+    {
+      "time_s": 213.0,
+      "score": 0.450347,
+      "frame": 6390,
+      "nearest_beat_distance_s": 0.026576000000005706
+    },
+    {
+      "time_s": 228.7,
+      "score": 0.402861,
+      "frame": 6861,
+      "nearest_beat_distance_s": 0.06299300000000585
+    },
+    {
+      "time_s": 237.7,
+      "score": 0.287099,
+      "frame": 7131,
+      "nearest_beat_distance_s": 0.21165500000000748
+    },
+    {
+      "time_s": 239.833333,
+      "score": 0.275599,
+      "frame": 7195,
+      "nearest_beat_distance_s": 0.12167800000000284
+    },
+    {
+      "time_s": 242.433333,
+      "score": 0.326376,
+      "frame": 7273,
+      "nearest_beat_distance_s": 0.07587300000000141
+    },
+    {
+      "time_s": 250.9,
+      "score": 0.72829,
+      "frame": 7527,
+      "nearest_beat_distance_s": 0.24702899999999772
+    },
+    {
+      "time_s": 257.666667,
+      "score": 0.394119,
+      "frame": 7730,
+      "nearest_beat_distance_s": 0.018050000000016553
+    }
+  ],
+  "within_008_count": 17,
+  "within_015_count": 24,
+  "count": 35,
+  "median_distance_s": 0.08997800000000211,
+  "warning": "Events are threshold frames inside transitions; beats are automatic and may represent double-time pulse. These counts are not listener-confirmed sync rates or a remake beat map."
+}

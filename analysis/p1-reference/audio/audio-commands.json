@@ -1,0 +1,40 @@
+[
+  {
+    "command": [
+      "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffprobe.exe",
+      "-v",
+      "error",
+      "-show_streams",
+      "-show_format",
+      "-of",
+      "json",
+      "D:\\桌面文件\\新建文件夹 (2)\\cankao.mp4"
+    ],
+    "returncode": 0,
+    "seconds": 0.313,
+    "stderr": ""
+  },
+  {
+    "command": [
+      "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffmpeg.exe",
+      "-v",
+      "error",
+      "-n",
+      "-i",
+      "D:\\桌面文件\\新建文件夹 (2)\\cankao.mp4",
+      "-map",
+      "0:a:0",
+      "-vn",
+      "-ac",
+      "1",
+      "-ar",
+      "22050",
+      "-c:a",
+      "pcm_f32le",
+      "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p1-reference\\audio\\reference-analysis-mono-22050.wav"
+    ],
+    "returncode": 0,
+    "seconds": 0.875,
+    "stderr": ""
+  }
+]

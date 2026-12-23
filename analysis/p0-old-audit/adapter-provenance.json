@@ -1,0 +1,18 @@
+{
+  "purpose": "Run actual old renderer/checks with only input root and output folder redirected; no animation/QA logic edits.",
+  "sources": [
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV\\scripts\\render_full_film.mjs",
+      "sha256": "1d3440a05977e5d3289fd95e10fbb3d029e4637e7bc294a56ddb66956ed21f33"
+    },
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV\\scripts\\qa_full_film.py",
+      "sha256": "5a77a03a21d79efccc864b2e741f47910b3c4d252fc4bed3818ca9368e598797"
+    },
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV\\scripts\\prepare_complex_preview.py",
+      "sha256": "2ff0ac297cd8844c2a75e1ec529e4ab38cd167c17afa9647bf2ef1f0a601b27c"
+    }
+  ],
+  "bytecode": "Runner sets PYTHONDONTWRITEBYTECODE=1; no source __pycache__ writes."
+}

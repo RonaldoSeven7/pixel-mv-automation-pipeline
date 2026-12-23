@@ -1,0 +1,108 @@
+{
+  "created_utc": "2026-11-03T05:46:39.640701+00:00",
+  "client_date": "2026-11-03",
+  "scope": "P1 reference analysis completion, not song lyric approval or creative gate acceptance",
+  "checks": {
+    "required_outputs_exist": true,
+    "reference_full_decode": true,
+    "designated_song_full_decode": true,
+    "score_loads": true,
+    "crop_checked": true,
+    "crop_precedes_scale": true,
+    "all8096_frames_read": true,
+    "540_halfsecond_samples": true,
+    "sample_grid_complete": true,
+    "twelve_contact_pages": true,
+    "175_detail_frames": true,
+    "all_detail_batches_success": true,
+    "35_merged_events": true,
+    "color_percentages_sum100": true,
+    "three_inputs_unchanged": true,
+    "old_project_unchanged": true,
+    "no_creative_gates_approved": true,
+    "no_new_final_film": true,
+    "all_P1_images_load": true,
+    "document_links_resolve": true
+  },
+  "all_pass": true,
+  "broken_images": [],
+  "broken_links": [],
+  "expected_recovered_issue": "One FFmpeg long-select parse failure retained; successful 60-frame batches generated final details.",
+  "artifacts": [
+    {
+      "path": "analysis/reference-analysis.md",
+      "bytes": 14773,
+      "sha256": "e7ab88bcb220888d992bc7f71b338e1dc6e8e189720f0b24d40c305f8fc7c3bc"
+    },
+    {
+      "path": "analysis/reference-style-guide.md",
+      "bytes": 6643,
+      "sha256": "5ff6b244aa6d64d19b0be1a37e02c0979ecd1f8061dc033243586aaae3ec4f7b"
+    },
+    {
+      "path": "analysis/reference-contact-sheet.png",
+      "bytes": 24349481,
+      "sha256": "9c90a36c6925be861273b28df647cf0174b8e1b4061043f02103e83b34fa3515"
+    },
+    {
+      "path": "analysis/reference-overview.jpg",
+      "bytes": 682531,
+      "sha256": "6b5ac8424eed3f42aae61f31ebeb5be54098c269eefb7e4b1860807dae7d9309"
+    },
+    {
+      "path": "analysis/p1-reference/plots/color-timeline.png",
+      "bytes": 111431,
+      "sha256": "ae7c07a536d0c3e09f029c671fe380f0751481b7d8b76287bc1898f09eb8b018"
+    },
+    {
+      "path": "analysis/p1-reference/plots/event-intervals.png",
+      "bytes": 54019,
+      "sha256": "c63b0c97c5749206e71d00536fb2decc7d0a4c6b3998891381ec7a5583c88a47"
+    },
+    {
+      "path": "analysis/p1-reference/pixel-density/README.md",
+      "bytes": 2754,
+      "sha256": "8dbddd6fb0b54085868f687f44f89b06c964870b18efed8c7ffa5dbb45d252e5"
+    },
+    {
+      "path": "analysis/p1-reference/audio/README.md",
+      "bytes": 948,
+      "sha256": "5cf7668da35afca16aa1ebb543c11f6a18ccc80e3080e95e207c7429d33f5a6f"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 2813,
+      "sha256": "ee3e4be273db2ed21c5d660ea672f1da5650f1a2137f5e2893a8a681523983d6"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 6634,
+      "sha256": "25385336aea97f1882205375f7f963503da8b3d689c080f2a512e2d2c15d1ef6"
+    },
+    {
+      "path": "ART_DIRECTION.md",
+      "bytes": 3821,
+      "sha256": "b442db25afcdc3e5d32ae7bbb7ea1d0333a884eac261e31d72efbd0374511091"
+    },
+    {
+      "path": "QUALITY_REPORT.md",
+      "bytes": 4352,
+      "sha256": "dca73c43502465bc06baa578d36855aa1c08afaa745104e98c3902093d8bf52a"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1997,
+      "sha256": "0fbf9b0eb4a9b91dada2cc8a35777a723cc00042f754f53b8a68d11ed7645726"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2334,
+      "sha256": "7997cc3cb64e263688bec8ad5bf4831078c68558245d3dac0ec4e32065f566c4"
+    },
+    {
+      "path": "docs/stage-state.json",
+      "bytes": 996,
+      "sha256": "2297e37dcff56a037fb847e451745061128889b8d4acc3791400118c9e319f21"
+    }
+  ]
+}

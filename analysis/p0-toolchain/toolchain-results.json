@@ -1,0 +1,415 @@
+{
+  "started_at": "2026-11-01T16:35:59.835599+00:00",
+  "scope": "P0 local toolchain only; no installs, no reference/story production",
+  "checks": {
+    "node-version": {
+      "command": [
+        "D:\\codex\\runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+        "--version"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.187,
+      "log": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\node-version.log"
+    },
+    "npm-version": {
+      "command": [
+        "D:\\codex\\runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+        "D:\\codex\\runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node_modules\\npm\\bin\\npm-cli.js",
+        "--version"
+      ],
+      "returncode": 1,
+      "elapsed_seconds": 0.125,
+      "log": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\npm-version.log"
+    },
+    "python-version": {
+      "command": [
+        "D:\\codex\\runtimes\\python-envs\\music-mv\\Scripts\\python.exe",
+        "--version"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.078,
+      "log": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\python-version.log"
+    },
+    "python-packages": {
+      "command": [
+        "D:\\codex\\runtimes\\python-envs\\music-mv\\Scripts\\python.exe",
+        "-B",
+        "-c",
+        "import sys,json,importlib.metadata as m;from PIL import Image;import numpy,soundfile,librosa; im=Image.new('RGB',(4,4),(9,20,31));im.save('pillow-smoke.png');print(json.dumps({'executable':sys.executable,'packages':{n:m.version(n) for n in ['Pillow','numpy','soundfile','librosa','faster-whisper']},'pillow_roundtrip':Image.open('pillow-smoke.png').getpixel((0,0))== (9,20,31)},ensure_ascii=False))"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.782,
+      "log": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\python-packages.log"
+    },
+    "ffmpeg-version": {
+      "command": [
+        "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffmpeg.exe",
+        "-version"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.046,
+      "log": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\ffmpeg-version.log"
+    },
+    "ffprobe-version": {
+      "command": [
+        "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffprobe.exe",
+        "-version"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.063,
+      "log": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\ffprobe-version.log"
+    },
+    "ffmpeg-encoders": {
+      "command": [
+        "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffmpeg.exe",
+        "-hide_banner",
+        "-encoders"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.047,
+      "log": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\ffmpeg-encoders.log"
+    },
+    "ffmpeg-hwaccels": {
+      "command": [
+        "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffmpeg.exe",
+        "-hide_banner",
+        "-hwaccels"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.047,
+      "log": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\ffmpeg-hwaccels.log"
+    },
+    "browser-probe": {
+      "command": [
+        "D:\\codex\\runtimes\\codex-primary-runtime\\dependencies\\node\\bin\\node.exe",
+        "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\browser_probe.cjs"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 2.672,
+      "log": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\browser-probe.log"
+    },
+    "system-inventory": {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-Command",
+        "[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); $r=[ordered]@{gpu=@(Get-CimInstance Win32_VideoController | Select-Object Name,DriverVersion,AdapterRAM,VideoProcessor);disks=@(Get-CimInstance Win32_LogicalDisk -Filter 'DriveType=3' | Select-Object DeviceID,Size,FreeSpace);commands=@(Get-Command node,python,ffmpeg,ffprobe,aseprite,aseprite.exe,npm,npx -ErrorAction SilentlyContinue | Select-Object Name,Source)}; $r | ConvertTo-Json -Depth 5"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 24.078,
+      "log": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\system-inventory.log"
+    },
+    "aseprite-discovery": {
+      "command": [
+        "powershell.exe",
+        "-NoProfile",
+        "-Command",
+        "[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new(); $candidates=@('C:\\Program Files\\Aseprite\\Aseprite.exe','C:\\Program Files (x86)\\Aseprite\\Aseprite.exe','D:\\Aseprite\\Aseprite.exe','D:\\Program Files\\Aseprite\\Aseprite.exe','C:\\Program Files (x86)\\Steam\\steamapps\\common\\Aseprite\\Aseprite.exe','D:\\SteamLibrary\\steamapps\\common\\Aseprite\\Aseprite.exe');$keys=@('HKLM:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*','HKLM:\\Software\\WOW6432Node\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*','HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\*');[ordered]@{candidate_paths=@($candidates | ForEach-Object {[ordered]@{path=$_;exists=Test-Path -LiteralPath $_}});installed_matches=@(Get-ItemProperty $keys -ErrorAction SilentlyContinue | Where-Object {$_.DisplayName -match 'Aseprite|LibreSprite'} | Select-Object DisplayName,DisplayVersion,InstallLocation)} | ConvertTo-Json -Depth 5"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.938,
+      "log": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\aseprite-discovery.log"
+    },
+    "encode-smoke": {
+      "command": [
+        "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffmpeg.exe",
+        "-hide_banner",
+        "-n",
+        "-f",
+        "lavfi",
+        "-i",
+        "testsrc2=size=640x360:rate=30:duration=2",
+        "-f",
+        "lavfi",
+        "-i",
+        "sine=frequency=440:sample_rate=44100:duration=2",
+        "-c:v",
+        "libx264",
+        "-profile:v",
+        "high",
+        "-crf",
+        "18",
+        "-pix_fmt",
+        "yuv420p",
+        "-c:a",
+        "aac",
+        "-b:a",
+        "192k",
+        "-ar",
+        "44100",
+        "-ac",
+        "2",
+        "-movflags",
+        "+faststart",
+        "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\synthetic-30fps-h264-aac.mp4"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.204,
+      "log": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\encode-smoke.log"
+    },
+    "probe-smoke": {
+      "command": [
+        "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffprobe.exe",
+        "-v",
+        "error",
+        "-show_streams",
+        "-show_format",
+        "-of",
+        "json",
+        "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\synthetic-30fps-h264-aac.mp4"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.062,
+      "log": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\probe-smoke.log"
+    },
+    "decode-smoke": {
+      "command": [
+        "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffmpeg.exe",
+        "-hide_banner",
+        "-v",
+        "error",
+        "-i",
+        "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\synthetic-30fps-h264-aac.mp4",
+        "-f",
+        "null",
+        "-"
+      ],
+      "returncode": 0,
+      "elapsed_seconds": 0.078,
+      "log": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\decode-smoke.log"
+    }
+  },
+  "system": {
+    "gpu": [
+      {
+        "Name": "OrayIddDriver Device",
+        "DriverVersion": "17.50.19.949",
+        "AdapterRAM": null,
+        "VideoProcessor": null
+      },
+      {
+        "Name": "NVIDIA GeForce RTX 4060 Laptop GPU",
+        "DriverVersion": "32.0.16.1692",
+        "AdapterRAM": 4293918720,
+        "VideoProcessor": "NVIDIA GeForce RTX 4060 Laptop GPU"
+      },
+      {
+        "Name": "Intel(R) UHD Graphics",
+        "DriverVersion": "32.0.101.6733",
+        "AdapterRAM": 2147479552,
+        "VideoProcessor": "Intel(R) RaptorLake-S Mobile Graphics Controller"
+      }
+    ],
+    "disks": [
+      {
+        "DeviceID": "C:",
+        "Size": 214749409280,
+        "FreeSpace": 65569312768
+      },
+      {
+        "DeviceID": "D:",
+        "Size": 807071117312,
+        "FreeSpace": 207027884032
+      }
+    ],
+    "commands": [
+      {
+        "Name": "node.exe",
+        "Source": "D:\\HONGMENGJIQIREN\\.kaihong\\node-v16.20.2-win-x64\\node.exe"
+      },
+      {
+        "Name": "python.exe",
+        "Source": "D:\\HONGMENGJIQIREN\\.kaihong\\python-3.11.4-embed-win32\\python.exe"
+      },
+      {
+        "Name": "npm.cmd",
+        "Source": "D:\\HONGMENGJIQIREN\\.kaihong\\node-v16.20.2-win-x64\\npm.cmd"
+      },
+      {
+        "Name": "npx.cmd",
+        "Source": "D:\\HONGMENGJIQIREN\\.kaihong\\node-v16.20.2-win-x64\\npx.cmd"
+      }
+    ]
+  },
+  "aseprite": {
+    "candidate_paths": [
+      {
+        "path": "C:\\Program Files\\Aseprite\\Aseprite.exe",
+        "exists": false
+      },
+      {
+        "path": "C:\\Program Files (x86)\\Aseprite\\Aseprite.exe",
+        "exists": false
+      },
+      {
+        "path": "D:\\Aseprite\\Aseprite.exe",
+        "exists": false
+      },
+      {
+        "path": "D:\\Program Files\\Aseprite\\Aseprite.exe",
+        "exists": false
+      },
+      {
+        "path": "C:\\Program Files (x86)\\Steam\\steamapps\\common\\Aseprite\\Aseprite.exe",
+        "exists": false
+      },
+      {
+        "path": "D:\\SteamLibrary\\steamapps\\common\\Aseprite\\Aseprite.exe",
+        "exists": false
+      }
+    ],
+    "installed_matches": []
+  },
+  "synthetic_media": {
+    "streams": [
+      {
+        "index": 0,
+        "codec_name": "h264",
+        "codec_long_name": "H.264 / AVC / MPEG-4 AVC / MPEG-4 part 10",
+        "profile": "High",
+        "codec_type": "video",
+        "codec_tag_string": "avc1",
+        "codec_tag": "0x31637661",
+        "mime_codec_string": "avc1.64001e",
+        "width": 640,
+        "height": 360,
+        "coded_width": 640,
+        "coded_height": 360,
+        "has_b_frames": 2,
+        "sample_aspect_ratio": "1:1",
+        "display_aspect_ratio": "16:9",
+        "pix_fmt": "yuv420p",
+        "level": 30,
+        "chroma_location": "left",
+        "field_order": "progressive",
+        "is_avc": "true",
+        "nal_length_size": "4",
+        "id": "0x1",
+        "r_frame_rate": "30/1",
+        "avg_frame_rate": "30/1",
+        "time_base": "1/15360",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 30720,
+        "duration": "2.000000",
+        "bit_rate": "1178740",
+        "bits_per_raw_sample": "8",
+        "nb_frames": "60",
+        "extradata_size": 47,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "VideoHandler",
+          "encoder": "Lavc63.1.102 libx264"
+        }
+      },
+      {
+        "index": 1,
+        "codec_name": "aac",
+        "codec_long_name": "AAC (Advanced Audio Coding)",
+        "profile": "LC",
+        "codec_type": "audio",
+        "codec_tag_string": "mp4a",
+        "codec_tag": "0x6134706d",
+        "mime_codec_string": "mp4a.40.2",
+        "sample_fmt": "fltp",
+        "sample_rate": "44100",
+        "channels": 2,
+        "channel_layout": "stereo",
+        "bits_per_sample": 0,
+        "initial_padding": 1024,
+        "id": "0x2",
+        "r_frame_rate": "0/0",
+        "avg_frame_rate": "0/0",
+        "time_base": "1/44100",
+        "start_pts": 0,
+        "start_time": "0.000000",
+        "duration_ts": 88200,
+        "duration": "2.000000",
+        "bit_rate": "191215",
+        "nb_frames": "88",
+        "extradata_size": 5,
+        "disposition": {
+          "default": 1,
+          "dub": 0,
+          "original": 0,
+          "comment": 0,
+          "lyrics": 0,
+          "karaoke": 0,
+          "forced": 0,
+          "hearing_impaired": 0,
+          "visual_impaired": 0,
+          "clean_effects": 0,
+          "attached_pic": 0,
+          "timed_thumbnails": 0,
+          "non_diegetic": 0,
+          "captions": 0,
+          "descriptions": 0,
+          "metadata": 0,
+          "dependent": 0,
+          "still_image": 0,
+          "multilayer": 0
+        },
+        "tags": {
+          "language": "und",
+          "handler_name": "SoundHandler"
+        }
+      }
+    ],
+    "format": {
+      "filename": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-toolchain\\synthetic-30fps-h264-aac.mp4",
+      "nb_streams": 2,
+      "nb_programs": 0,
+      "nb_stream_groups": 0,
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "format_long_name": "QuickTime / MOV",
+      "start_time": "0.000000",
+      "duration": "2.000000",
+      "size": "346592",
+      "bit_rate": "1386368",
+      "probe_score": 100,
+      "tags": {
+        "major_brand": "isom",
+        "minor_version": "512",
+        "compatible_brands": "isomiso2avc1mp41",
+        "encoder": "Lavf63.1.102"
+      }
+    }
+  },
+  "synthetic_sha256": "7d11332abbb64c62248a8c8647059d705a4475b982c962431a8ed896ae9e06cd",
+  "browser": {
+    "browserVersion": "156.0.8078.74",
+    "playwrightVersion": "1.62.1",
+    "canvas2d": true,
+    "gridScale": 5,
+    "gridViolations": 0,
+    "webgl": {
+      "available": true,
+      "vendor": "Google Inc. (Intel)",
+      "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+    },
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+    "errors": []
+  },
+  "finished_at": "2026-11-01T16:36:29.270511+00:00"
+}

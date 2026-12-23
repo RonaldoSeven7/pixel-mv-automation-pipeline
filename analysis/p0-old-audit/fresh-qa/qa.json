@@ -1,0 +1,54 @@
+{
+  "revision": "r2",
+  "status": "passed_numeric_checks",
+  "checks": {
+    "decode": true,
+    "frame_count": true,
+    "fps": true,
+    "resolution": true,
+    "audio_duration": true,
+    "audio_original_level": true,
+    "no_black": true,
+    "subtitles": true,
+    "faces_hands_safe": true,
+    "no_long_still": true,
+    "no_unexpected_hard_cuts": true
+  },
+  "media": {
+    "video_duration": 205.666667,
+    "audio_duration": 205.662041,
+    "frames": 4936,
+    "video_start": "0.000000",
+    "audio_start": "0.000000"
+  },
+  "audio": {
+    "source_lufs": -35.2,
+    "final_lufs": -35.2,
+    "source_peak": -20.2,
+    "final_peak": -20.2
+  },
+  "long_still_actual": [],
+  "low_motion_shots": [],
+  "unexpected_cuts": [],
+  "cuts": [
+    39.75,
+    68.0,
+    89.29166666666667,
+    105.125,
+    112.125,
+    114.20833333333333,
+    119.125,
+    157.25,
+    164.125,
+    177.125,
+    183.54166666666666,
+    195.29166666666666
+  ],
+  "black_frames": [],
+  "subtitle_errors": [],
+  "geometry_errors": [],
+  "limits": [
+    "Motion and contacts require visual inspection; numeric pass is not final user acceptance.",
+    "Automatic beat candidates are not a human-verified rhythm map."
+  ]
+}

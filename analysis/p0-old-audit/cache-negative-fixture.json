@@ -1,0 +1,6 @@
+{
+  "purpose": "Deliberately create metadata-only cache in NEW audit folder; old source untouched.",
+  "file_present": false,
+  "metadata_present": true,
+  "expected_robust_behavior": "missing clip must be rejected or rerendered; cached success is a defect."
+}

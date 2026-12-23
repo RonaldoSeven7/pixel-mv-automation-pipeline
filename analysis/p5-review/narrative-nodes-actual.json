@@ -1,0 +1,213 @@
+{
+  "nodes": [
+    {
+      "id": "N01",
+      "title": "共同的开始",
+      "shots": [
+        "S02"
+      ],
+      "cause": "两人愿意分担开店工作",
+      "event": "共同撑起遮雨篷并互递木夹",
+      "consequence": "建立真实亲密与共同空间",
+      "emotion_change": "轻松→被依靠",
+      "actual_frame_indices": [
+        323,
+        443
+      ],
+      "no_external_blind_test": true
+    },
+    {
+      "id": "N02",
+      "title": "失约变成日常",
+      "shots": [
+        "S03"
+      ],
+      "cause": "男主把工作排在约定之前",
+      "event": "女主为两人留位却独自收包",
+      "consequence": "期待变成反复没有回应的劳动",
+      "emotion_change": "期待→冷却",
+      "actual_frame_indices": [
+        541,
+        661
+      ],
+      "no_external_blind_test": true
+    },
+    {
+      "id": "N03",
+      "title": "保护错了对象",
+      "shots": [
+        "S04"
+      ],
+      "cause": "男主急着转移器材碰倒水杯",
+      "event": "他先护相机，她先救旧照",
+      "consequence": "照片水痕与关系伤口同时形成",
+      "emotion_change": "急迫→受伤",
+      "actual_frame_indices": [
+        759,
+        879
+      ],
+      "no_external_blind_test": true
+    },
+    {
+      "id": "N04",
+      "title": "退出共同空间",
+      "shots": [
+        "S05"
+      ],
+      "cause": "失约和忽视累积",
+      "event": "女主退还相机／钥匙并叠好围裙离开",
+      "consequence": "男主第一次面对空位；三脚架仍由女主持有",
+      "emotion_change": "受伤→自我保护",
+      "actual_frame_indices": [
+        991,
+        1141
+      ],
+      "no_external_blind_test": true
+    },
+    {
+      "id": "N05",
+      "title": "遮掩无法代替回应",
+      "shots": [
+        "S06",
+        "S07",
+        "S08"
+      ],
+      "cause": "男主不愿面对自己缺席",
+      "event": "摆完美肖像、试图裁掉空椅、迟到回访等待处",
+      "consequence": "空位仍在，单人好照片无法修复关系",
+      "emotion_change": "逃避→羞愧",
+      "actual_frame_indices": [
+        1250,
+        1809
+      ],
+      "no_external_blind_test": true
+    },
+    {
+      "id": "N06",
+      "title": "一个人到不了过去",
+      "shots": [
+        "S09",
+        "S10",
+        "S11",
+        "S12",
+        "S13"
+      ],
+      "cause": "他想重现旧合照",
+      "event": "带原照到烈日桥却无法独自拍成两人，擦泪时停在旧痕前",
+      "consequence": "承认缺席，停止把完美图像当解决办法",
+      "emotion_change": "侥幸→悲伤中的诚实",
+      "actual_frame_indices": [
+        1908,
+        2941
+      ],
+      "no_external_blind_test": true
+    },
+    {
+      "id": "N07",
+      "title": "最后一卷被看见",
+      "shots": [
+        "S01",
+        "S14"
+      ],
+      "cause": "现在他终于处理那卷迟迟搁置的胶片",
+      "event": "看到她曾把正在工作的他纳进画面",
+      "consequence": "明白她追求的是共同生活，不是更多单人肖像",
+      "emotion_change": "迟钝→理解",
+      "actual_frame_indices": [
+        67,
+        3148
+      ],
+      "no_external_blind_test": true
+    },
+    {
+      "id": "N08",
+      "title": "留下原件的痕迹",
+      "shots": [
+        "S15"
+      ],
+      "cause": "新的理解要求具体行动",
+      "event": "修好框角、装回水痕原照，把完美替代照放下",
+      "consequence": "女主从门口看见可验证的改变，松开包带",
+      "emotion_change": "防备→松动",
+      "actual_frame_indices": [
+        3234,
+        3339
+      ],
+      "no_external_blind_test": true
+    },
+    {
+      "id": "N09",
+      "title": "她再次提出邀请",
+      "shots": [
+        "S16",
+        "S17",
+        "S18",
+        "S19"
+      ],
+      "cause": "女主回想自己曾主动安排同框，也看见他愿意承认痕迹",
+      "event": "从随身包取出旧三脚架，把一端交给他",
+      "consequence": "关系由一方猜测转为双方可以共同执行的提议",
+      "emotion_change": "迟疑→主动",
+      "actual_frame_indices": [
+        3432,
+        4206
+      ],
+      "no_external_blind_test": true
+    },
+    {
+      "id": "N10",
+      "title": "真正为彼此腾出时间",
+      "shots": [
+        "S20",
+        "S21"
+      ],
+      "cause": "邀请不能再次让位于工作惯性",
+      "event": "他锁好店门，两人沿河堤调整步幅并互相递手",
+      "consequence": "共同到达桥面，具体改变了旧路径上的处境",
+      "emotion_change": "紧张→相互照应",
+      "actual_frame_indices": [
+        4304,
+        4686
+      ],
+      "no_external_blind_test": true
+    },
+    {
+      "id": "N11",
+      "title": "走进同一个画面",
+      "shots": [
+        "S22",
+        "S23",
+        "S24"
+      ],
+      "cause": "相机已由两人共同放稳",
+      "event": "她请他离开镜头后，他选择走到她身边；拍完仍照料她的发带",
+      "consequence": "他们不只为照片摆出亲密，而开始看见真实对方",
+      "emotion_change": "试探→释放",
+      "actual_frame_indices": [
+        4795,
+        5352
+      ],
+      "no_external_blind_test": true
+    },
+    {
+      "id": "N12",
+      "title": "共同收尾而非抹平",
+      "shots": [
+        "S25",
+        "S26",
+        "S27",
+        "S28"
+      ],
+      "cause": "一次新合照只是新的开始",
+      "event": "一起收架，稍后晾出新照并保留旧照水痕",
+      "consequence": "两人愿意共同照料往后的生活，过去不被重写",
+      "emotion_change": "松弛→开放的安静",
+      "actual_frame_indices": [
+        5450,
+        6146
+      ],
+      "no_external_blind_test": true
+    }
+  ],
+  "scope": "Actual no-caption frames for director review; written reading not proof of human comprehension"
+}

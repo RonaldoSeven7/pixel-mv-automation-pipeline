@@ -1,0 +1,118 @@
+{
+  "scope": "UI navigation and image delivery only, not video/animation acceptance",
+  "images": [
+    {
+      "src": "/art/scenes/front-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/props/watermarked-photo-closeup-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/characters/character-sheet-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/characters/m-closeup-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/characters/f-closeup-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/grid-A-384-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/grid-B-480-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/titles/title-A-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/titles/title-B-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/titles/bright-A-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/titles/bright-B-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/colour-script-timed.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/scenes/front-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/scenes/studio-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/scenes/darkroom-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/scenes/shelter-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/scenes/stairwell-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/scenes/riverside-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/scenes/bridge-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/scenes/roof-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/subtitles/bright-verse-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/old/frame-0036.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/titles/title-A-1080.png",
+      "loaded": true
+    },
+    {
+      "src": "/old/frame-0732.png",
+      "loaded": true
+    },
+    {
+      "src": "/art/scenes/studio-1080.png",
+      "loaded": true
+    }
+  ],
+  "subtitle_combinations": 12,
+  "title_combinations": 8,
+  "all_static_images_loaded": true,
+  "mobile_no_overflow": true,
+  "errors": [],
+  "http_failures": [],
+  "story_counts": {
+    "shots": 28,
+    "scenes": 8,
+    "nodes": 12,
+    "directions": 4
+  },
+  "P3_P4_scope_notice": "现在停在 GATE-1\n\n请在当前对话确认或修改以下四项。你可以整体采用推荐组合，也可以只替换某一项。\n\n故事 D《最后一张合照》：允许关系带着痕迹重新开始；第二遍由女主主动行动。\n主角与美术：苔绿／赭金两位原创像素人物，推荐384×216网格及当前场景方向。\n片头 A「显影中的桥」：手绘片名、版本与演唱署名。\n字幕：主歌／副歌／回忆三变体，采用当前四背景样式板。\n本页只读，不会代替你的对话确认。GATE-1通过后再制作P4正式分镜、动作测试条、15–30秒动画与独立片头预览；目前尚未开始全片渲染。\n故事文档\n因果链\n连续性\n镜头概览\n资产与字体许可"
+}

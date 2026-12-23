@@ -1,0 +1,1571 @@
+{
+  "method": "Threshold max RGB neighbor difference >20 in scene-only ROIs; sum strong edges by coordinate; zero-mean normalized autocorrelation. Search 8-18 px because v3 hypothesis is about 12 px, while full correlations 2-36 are retained. Independent corroboration is needed; this is not blind universal period discovery.",
+  "frames": [
+    {
+      "frame": 1800,
+      "time_s": 60.0,
+      "roi_xyxy": [
+        300,
+        400,
+        1100,
+        1140
+      ],
+      "axes": {
+        "x": {
+          "peak_in_8_to_18_px": {
+            "lag_px": 12,
+            "correlation": 0.4166963240031593
+          },
+          "correlations": [
+            {
+              "lag_px": 2,
+              "correlation": -0.050412956528322776
+            },
+            {
+              "lag_px": 3,
+              "correlation": -0.0499018486980944
+            },
+            {
+              "lag_px": 4,
+              "correlation": -0.042470877892838155
+            },
+            {
+              "lag_px": 5,
+              "correlation": -0.021632617164957228
+            },
+            {
+              "lag_px": 6,
+              "correlation": 0.03429956082070566
+            },
+            {
+              "lag_px": 7,
+              "correlation": -0.01704397818789266
+            },
+            {
+              "lag_px": 8,
+              "correlation": -0.04273596314263365
+            },
+            {
+              "lag_px": 9,
+              "correlation": -0.05106700004363417
+            },
+            {
+              "lag_px": 10,
+              "correlation": -0.05274078925654645
+            },
+            {
+              "lag_px": 11,
+              "correlation": 0.12085351187587517
+            },
+            {
+              "lag_px": 12,
+              "correlation": 0.4166963240031593
+            },
+            {
+              "lag_px": 13,
+              "correlation": 0.1796325310718616
+            },
+            {
+              "lag_px": 14,
+              "correlation": -0.05058974917040175
+            },
+            {
+              "lag_px": 15,
+              "correlation": -0.05115509649305335
+            },
+            {
+              "lag_px": 16,
+              "correlation": -0.04202666819648181
+            },
+            {
+              "lag_px": 17,
+              "correlation": -0.011962215265503973
+            },
+            {
+              "lag_px": 18,
+              "correlation": 0.06031969834910234
+            },
+            {
+              "lag_px": 19,
+              "correlation": 1.815996433761538e-05
+            },
+            {
+              "lag_px": 20,
+              "correlation": -0.04412127602257813
+            },
+            {
+              "lag_px": 21,
+              "correlation": -0.050695248324311847
+            },
+            {
+              "lag_px": 22,
+              "correlation": -0.05223211880405635
+            },
+            {
+              "lag_px": 23,
+              "correlation": 0.13860640995253706
+            },
+            {
+              "lag_px": 24,
+              "correlation": 0.3925309087433493
+            },
+            {
+              "lag_px": 25,
+              "correlation": 0.1592939075108227
+            },
+            {
+              "lag_px": 26,
+              "correlation": -0.050939255747978654
+            },
+            {
+              "lag_px": 27,
+              "correlation": -0.0524601492398547
+            },
+            {
+              "lag_px": 28,
+              "correlation": -0.04202517252170131
+            },
+            {
+              "lag_px": 29,
+              "correlation": -0.02008456161655598
+            },
+            {
+              "lag_px": 30,
+              "correlation": 0.05003721960618272
+            },
+            {
+              "lag_px": 31,
+              "correlation": -0.0011842531672319322
+            },
+            {
+              "lag_px": 32,
+              "correlation": -0.03676514017084889
+            },
+            {
+              "lag_px": 33,
+              "correlation": -0.04448064709253207
+            },
+            {
+              "lag_px": 34,
+              "correlation": -0.05270537596747938
+            },
+            {
+              "lag_px": 35,
+              "correlation": 0.05293085245022027
+            },
+            {
+              "lag_px": 36,
+              "correlation": 0.2673386902317982
+            }
+          ]
+        },
+        "y": {
+          "peak_in_8_to_18_px": {
+            "lag_px": 12,
+            "correlation": 0.2441880223601721
+          },
+          "correlations": [
+            {
+              "lag_px": 2,
+              "correlation": 0.13789771851159113
+            },
+            {
+              "lag_px": 3,
+              "correlation": -0.08974026423804685
+            },
+            {
+              "lag_px": 4,
+              "correlation": -0.07988729930741278
+            },
+            {
+              "lag_px": 5,
+              "correlation": -0.06722307460273935
+            },
+            {
+              "lag_px": 6,
+              "correlation": -0.05682100621673915
+            },
+            {
+              "lag_px": 7,
+              "correlation": -0.06634192718885937
+            },
+            {
+              "lag_px": 8,
+              "correlation": -0.07929377313445568
+            },
+            {
+              "lag_px": 9,
+              "correlation": -0.08932604851432491
+            },
+            {
+              "lag_px": 10,
+              "correlation": -0.0303819764885826
+            },
+            {
+              "lag_px": 11,
+              "correlation": 0.13131562960914012
+            },
+            {
+              "lag_px": 12,
+              "correlation": 0.2441880223601721
+            },
+            {
+              "lag_px": 13,
+              "correlation": 0.14111802064563914
+            },
+            {
+              "lag_px": 14,
+              "correlation": -0.022896001583501618
+            },
+            {
+              "lag_px": 15,
+              "correlation": -0.08968188435204913
+            },
+            {
+              "lag_px": 16,
+              "correlation": -0.07499018106330839
+            },
+            {
+              "lag_px": 17,
+              "correlation": -0.056773876686717344
+            },
+            {
+              "lag_px": 18,
+              "correlation": -0.041209852829106
+            },
+            {
+              "lag_px": 19,
+              "correlation": -0.055899333515097745
+            },
+            {
+              "lag_px": 20,
+              "correlation": -0.07451810856792823
+            },
+            {
+              "lag_px": 21,
+              "correlation": -0.08952398349559194
+            },
+            {
+              "lag_px": 22,
+              "correlation": -0.003485913189667811
+            },
+            {
+              "lag_px": 23,
+              "correlation": 0.1784242670616911
+            },
+            {
+              "lag_px": 24,
+              "correlation": 0.3473759436213961
+            },
+            {
+              "lag_px": 25,
+              "correlation": 0.22767656606659906
+            },
+            {
+              "lag_px": 26,
+              "correlation": 0.02315600529879528
+            },
+            {
+              "lag_px": 27,
+              "correlation": -0.08931841334872039
+            },
+            {
+              "lag_px": 28,
+              "correlation": -0.08263153637968738
+            },
+            {
+              "lag_px": 29,
+              "correlation": -0.07389805784795457
+            },
+            {
+              "lag_px": 30,
+              "correlation": -0.0661768166078785
+            },
+            {
+              "lag_px": 31,
+              "correlation": -0.07331297272136703
+            },
+            {
+              "lag_px": 32,
+              "correlation": -0.08254090426840094
+            },
+            {
+              "lag_px": 33,
+              "correlation": -0.0902007934638075
+            },
+            {
+              "lag_px": 34,
+              "correlation": -0.03611159894815637
+            },
+            {
+              "lag_px": 35,
+              "correlation": 0.0937487751296774
+            },
+            {
+              "lag_px": 36,
+              "correlation": 0.23157303702775942
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame": 3000,
+      "time_s": 100.0,
+      "roi_xyxy": [
+        200,
+        500,
+        1450,
+        1110
+      ],
+      "axes": {
+        "x": {
+          "peak_in_8_to_18_px": {
+            "lag_px": 12,
+            "correlation": 0.6462053699315248
+          },
+          "correlations": [
+            {
+              "lag_px": 2,
+              "correlation": 0.024344951884631885
+            },
+            {
+              "lag_px": 3,
+              "correlation": -0.0754064204234501
+            },
+            {
+              "lag_px": 4,
+              "correlation": -0.08917862020961231
+            },
+            {
+              "lag_px": 5,
+              "correlation": -0.08646634378871129
+            },
+            {
+              "lag_px": 6,
+              "correlation": -0.07995939415219808
+            },
+            {
+              "lag_px": 7,
+              "correlation": -0.08516696130236633
+            },
+            {
+              "lag_px": 8,
+              "correlation": -0.08990902033608945
+            },
+            {
+              "lag_px": 9,
+              "correlation": -0.08662154315052922
+            },
+            {
+              "lag_px": 10,
+              "correlation": -0.047380367254223246
+            },
+            {
+              "lag_px": 11,
+              "correlation": 0.24888065357024042
+            },
+            {
+              "lag_px": 12,
+              "correlation": 0.6462053699315248
+            },
+            {
+              "lag_px": 13,
+              "correlation": 0.4511554680303632
+            },
+            {
+              "lag_px": 14,
+              "correlation": 0.061807759517837686
+            },
+            {
+              "lag_px": 15,
+              "correlation": -0.07384033394977915
+            },
+            {
+              "lag_px": 16,
+              "correlation": -0.08902449730200486
+            },
+            {
+              "lag_px": 17,
+              "correlation": -0.08680404508500007
+            },
+            {
+              "lag_px": 18,
+              "correlation": -0.07767421596697824
+            },
+            {
+              "lag_px": 19,
+              "correlation": -0.08087719794095634
+            },
+            {
+              "lag_px": 20,
+              "correlation": -0.0889947559890099
+            },
+            {
+              "lag_px": 21,
+              "correlation": -0.09190302660326591
+            },
+            {
+              "lag_px": 22,
+              "correlation": -0.0528567310092511
+            },
+            {
+              "lag_px": 23,
+              "correlation": 0.14503142831143956
+            },
+            {
+              "lag_px": 24,
+              "correlation": 0.5287058332648543
+            },
+            {
+              "lag_px": 25,
+              "correlation": 0.5017819924829943
+            },
+            {
+              "lag_px": 26,
+              "correlation": 0.12251221532459451
+            },
+            {
+              "lag_px": 27,
+              "correlation": -0.06456982877379791
+            },
+            {
+              "lag_px": 28,
+              "correlation": -0.09155054048650198
+            },
+            {
+              "lag_px": 29,
+              "correlation": -0.08904103008051163
+            },
+            {
+              "lag_px": 30,
+              "correlation": -0.07826976466263548
+            },
+            {
+              "lag_px": 31,
+              "correlation": -0.07697175886070554
+            },
+            {
+              "lag_px": 32,
+              "correlation": -0.08621574845900089
+            },
+            {
+              "lag_px": 33,
+              "correlation": -0.09319182046833992
+            },
+            {
+              "lag_px": 34,
+              "correlation": -0.062005288202343876
+            },
+            {
+              "lag_px": 35,
+              "correlation": 0.04177036879029326
+            },
+            {
+              "lag_px": 36,
+              "correlation": 0.3397036466106366
+            }
+          ]
+        },
+        "y": {
+          "peak_in_8_to_18_px": {
+            "lag_px": 12,
+            "correlation": 0.44531462474497324
+          },
+          "correlations": [
+            {
+              "lag_px": 2,
+              "correlation": 0.147982830988994
+            },
+            {
+              "lag_px": 3,
+              "correlation": -0.07249883291702823
+            },
+            {
+              "lag_px": 4,
+              "correlation": -0.07403818965861825
+            },
+            {
+              "lag_px": 5,
+              "correlation": -0.07362011980032138
+            },
+            {
+              "lag_px": 6,
+              "correlation": -0.07028417477704596
+            },
+            {
+              "lag_px": 7,
+              "correlation": -0.07359947116366183
+            },
+            {
+              "lag_px": 8,
+              "correlation": -0.0744464234600402
+            },
+            {
+              "lag_px": 9,
+              "correlation": -0.07524351536366365
+            },
+            {
+              "lag_px": 10,
+              "correlation": 0.02721653868393416
+            },
+            {
+              "lag_px": 11,
+              "correlation": 0.23771433876183817
+            },
+            {
+              "lag_px": 12,
+              "correlation": 0.44531462474497324
+            },
+            {
+              "lag_px": 13,
+              "correlation": 0.3242955785191288
+            },
+            {
+              "lag_px": 14,
+              "correlation": 0.11374887658316957
+            },
+            {
+              "lag_px": 15,
+              "correlation": -0.06753630705874196
+            },
+            {
+              "lag_px": 16,
+              "correlation": -0.07433763750315014
+            },
+            {
+              "lag_px": 17,
+              "correlation": -0.07325090316703495
+            },
+            {
+              "lag_px": 18,
+              "correlation": -0.06956381946708001
+            },
+            {
+              "lag_px": 19,
+              "correlation": -0.07260690054300886
+            },
+            {
+              "lag_px": 20,
+              "correlation": -0.07384755093629801
+            },
+            {
+              "lag_px": 21,
+              "correlation": -0.07619787726672297
+            },
+            {
+              "lag_px": 22,
+              "correlation": -0.03644608627392542
+            },
+            {
+              "lag_px": 23,
+              "correlation": 0.10077727413800577
+            },
+            {
+              "lag_px": 24,
+              "correlation": 0.2436900551773681
+            },
+            {
+              "lag_px": 25,
+              "correlation": 0.24723825962863907
+            },
+            {
+              "lag_px": 26,
+              "correlation": 0.10557869695811065
+            },
+            {
+              "lag_px": 27,
+              "correlation": -0.03635939217953252
+            },
+            {
+              "lag_px": 28,
+              "correlation": -0.07383399127428385
+            },
+            {
+              "lag_px": 29,
+              "correlation": -0.07576291200598641
+            },
+            {
+              "lag_px": 30,
+              "correlation": -0.07340734691408823
+            },
+            {
+              "lag_px": 31,
+              "correlation": -0.07370109884172878
+            },
+            {
+              "lag_px": 32,
+              "correlation": -0.07439842915796781
+            },
+            {
+              "lag_px": 33,
+              "correlation": -0.07666800188961359
+            },
+            {
+              "lag_px": 34,
+              "correlation": -0.04894136538802423
+            },
+            {
+              "lag_px": 35,
+              "correlation": 0.05716637823658404
+            },
+            {
+              "lag_px": 36,
+              "correlation": 0.25476867336305675
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame": 4500,
+      "time_s": 150.0,
+      "roi_xyxy": [
+        20,
+        450,
+        1100,
+        1140
+      ],
+      "axes": {
+        "x": {
+          "peak_in_8_to_18_px": {
+            "lag_px": 12,
+            "correlation": 0.4887361494775911
+          },
+          "correlations": [
+            {
+              "lag_px": 2,
+              "correlation": 0.0463913387456212
+            },
+            {
+              "lag_px": 3,
+              "correlation": -0.07092688909890706
+            },
+            {
+              "lag_px": 4,
+              "correlation": -0.0927674383970486
+            },
+            {
+              "lag_px": 5,
+              "correlation": -0.09637010010389192
+            },
+            {
+              "lag_px": 6,
+              "correlation": -0.09590883576723191
+            },
+            {
+              "lag_px": 7,
+              "correlation": -0.09691650821675674
+            },
+            {
+              "lag_px": 8,
+              "correlation": -0.09564223151753853
+            },
+            {
+              "lag_px": 9,
+              "correlation": -0.08408353026135146
+            },
+            {
+              "lag_px": 10,
+              "correlation": -0.03986059291727537
+            },
+            {
+              "lag_px": 11,
+              "correlation": 0.22302822164330338
+            },
+            {
+              "lag_px": 12,
+              "correlation": 0.4887361494775911
+            },
+            {
+              "lag_px": 13,
+              "correlation": 0.3219966472548995
+            },
+            {
+              "lag_px": 14,
+              "correlation": 0.043026043065564165
+            },
+            {
+              "lag_px": 15,
+              "correlation": -0.07222771460295795
+            },
+            {
+              "lag_px": 16,
+              "correlation": -0.09282276550747687
+            },
+            {
+              "lag_px": 17,
+              "correlation": -0.09671383900633189
+            },
+            {
+              "lag_px": 18,
+              "correlation": -0.0962086678888002
+            },
+            {
+              "lag_px": 19,
+              "correlation": -0.09668465077846321
+            },
+            {
+              "lag_px": 20,
+              "correlation": -0.09577646825004689
+            },
+            {
+              "lag_px": 21,
+              "correlation": -0.08968109131555638
+            },
+            {
+              "lag_px": 22,
+              "correlation": -0.053439709778822155
+            },
+            {
+              "lag_px": 23,
+              "correlation": 0.14964704185504904
+            },
+            {
+              "lag_px": 24,
+              "correlation": 0.3713401475631049
+            },
+            {
+              "lag_px": 25,
+              "correlation": 0.28580081658255885
+            },
+            {
+              "lag_px": 26,
+              "correlation": 0.05516061728229179
+            },
+            {
+              "lag_px": 27,
+              "correlation": -0.07538435376587535
+            },
+            {
+              "lag_px": 28,
+              "correlation": -0.09286076937879836
+            },
+            {
+              "lag_px": 29,
+              "correlation": -0.0979378490852093
+            },
+            {
+              "lag_px": 30,
+              "correlation": -0.09784594089807142
+            },
+            {
+              "lag_px": 31,
+              "correlation": -0.09801416460107784
+            },
+            {
+              "lag_px": 32,
+              "correlation": -0.09662468582917512
+            },
+            {
+              "lag_px": 33,
+              "correlation": -0.09166127384409486
+            },
+            {
+              "lag_px": 34,
+              "correlation": -0.06443095071693834
+            },
+            {
+              "lag_px": 35,
+              "correlation": 0.07868271108030493
+            },
+            {
+              "lag_px": 36,
+              "correlation": 0.2953992942476799
+            }
+          ]
+        },
+        "y": {
+          "peak_in_8_to_18_px": {
+            "lag_px": 12,
+            "correlation": 0.49055477674413966
+          },
+          "correlations": [
+            {
+              "lag_px": 2,
+              "correlation": 0.1525393644551493
+            },
+            {
+              "lag_px": 3,
+              "correlation": -0.09717265441233607
+            },
+            {
+              "lag_px": 4,
+              "correlation": -0.10423447712119535
+            },
+            {
+              "lag_px": 5,
+              "correlation": -0.1069647310507307
+            },
+            {
+              "lag_px": 6,
+              "correlation": -0.10699572973146096
+            },
+            {
+              "lag_px": 7,
+              "correlation": -0.10699317732561392
+            },
+            {
+              "lag_px": 8,
+              "correlation": -0.10608419056925057
+            },
+            {
+              "lag_px": 9,
+              "correlation": -0.0981496189313318
+            },
+            {
+              "lag_px": 10,
+              "correlation": 0.019734476166463552
+            },
+            {
+              "lag_px": 11,
+              "correlation": 0.2699933279147867
+            },
+            {
+              "lag_px": 12,
+              "correlation": 0.49055477674413966
+            },
+            {
+              "lag_px": 13,
+              "correlation": 0.3315008688851166
+            },
+            {
+              "lag_px": 14,
+              "correlation": 0.07346074495766079
+            },
+            {
+              "lag_px": 15,
+              "correlation": -0.09024076305217117
+            },
+            {
+              "lag_px": 16,
+              "correlation": -0.1041610798534155
+            },
+            {
+              "lag_px": 17,
+              "correlation": -0.10719411916921234
+            },
+            {
+              "lag_px": 18,
+              "correlation": -0.10720815117932711
+            },
+            {
+              "lag_px": 19,
+              "correlation": -0.10719486230913475
+            },
+            {
+              "lag_px": 20,
+              "correlation": -0.10659866151056026
+            },
+            {
+              "lag_px": 21,
+              "correlation": -0.10130943370345842
+            },
+            {
+              "lag_px": 22,
+              "correlation": -0.053477873500874906
+            },
+            {
+              "lag_px": 23,
+              "correlation": 0.08854478665567185
+            },
+            {
+              "lag_px": 24,
+              "correlation": 0.23133635035531736
+            },
+            {
+              "lag_px": 25,
+              "correlation": 0.1974163036139351
+            },
+            {
+              "lag_px": 26,
+              "correlation": 0.046306176134880944
+            },
+            {
+              "lag_px": 27,
+              "correlation": -0.08024754702075618
+            },
+            {
+              "lag_px": 28,
+              "correlation": -0.10548889248162302
+            },
+            {
+              "lag_px": 29,
+              "correlation": -0.10799194217894653
+            },
+            {
+              "lag_px": 30,
+              "correlation": -0.10730215967330967
+            },
+            {
+              "lag_px": 31,
+              "correlation": -0.1066255929564531
+            },
+            {
+              "lag_px": 32,
+              "correlation": -0.10542635467939626
+            },
+            {
+              "lag_px": 33,
+              "correlation": -0.10341670593234159
+            },
+            {
+              "lag_px": 34,
+              "correlation": -0.07854259583235607
+            },
+            {
+              "lag_px": 35,
+              "correlation": 0.09838287465064449
+            },
+            {
+              "lag_px": 36,
+              "correlation": 0.2875862219792679
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame": 6000,
+      "time_s": 200.0,
+      "roi_xyxy": [
+        30,
+        350,
+        2200,
+        1140
+      ],
+      "axes": {
+        "x": {
+          "peak_in_8_to_18_px": {
+            "lag_px": 13,
+            "correlation": 0.42964079046141795
+          },
+          "correlations": [
+            {
+              "lag_px": 2,
+              "correlation": 0.18505596378739722
+            },
+            {
+              "lag_px": 3,
+              "correlation": -0.00681222840623976
+            },
+            {
+              "lag_px": 4,
+              "correlation": -0.024513273789090604
+            },
+            {
+              "lag_px": 5,
+              "correlation": -0.05686159310198713
+            },
+            {
+              "lag_px": 6,
+              "correlation": -0.0569855563238881
+            },
+            {
+              "lag_px": 7,
+              "correlation": -0.05720378962801858
+            },
+            {
+              "lag_px": 8,
+              "correlation": -0.0550507358495668
+            },
+            {
+              "lag_px": 9,
+              "correlation": -0.05528219945674308
+            },
+            {
+              "lag_px": 10,
+              "correlation": -0.02344653959584201
+            },
+            {
+              "lag_px": 11,
+              "correlation": 0.03133304695169543
+            },
+            {
+              "lag_px": 12,
+              "correlation": 0.26741120853421985
+            },
+            {
+              "lag_px": 13,
+              "correlation": 0.42964079046141795
+            },
+            {
+              "lag_px": 14,
+              "correlation": 0.29899808243279113
+            },
+            {
+              "lag_px": 15,
+              "correlation": 0.043876154079073484
+            },
+            {
+              "lag_px": 16,
+              "correlation": -0.024021973085665376
+            },
+            {
+              "lag_px": 17,
+              "correlation": -0.05550007342672945
+            },
+            {
+              "lag_px": 18,
+              "correlation": -0.05560094128253014
+            },
+            {
+              "lag_px": 19,
+              "correlation": -0.057645949415119704
+            },
+            {
+              "lag_px": 20,
+              "correlation": -0.057434685649686595
+            },
+            {
+              "lag_px": 21,
+              "correlation": -0.05759698433777755
+            },
+            {
+              "lag_px": 22,
+              "correlation": -0.04608338379272595
+            },
+            {
+              "lag_px": 23,
+              "correlation": -0.04033084361603949
+            },
+            {
+              "lag_px": 24,
+              "correlation": 0.028564119721553
+            },
+            {
+              "lag_px": 25,
+              "correlation": 0.17193402271176697
+            },
+            {
+              "lag_px": 26,
+              "correlation": 0.3591029226077997
+            },
+            {
+              "lag_px": 27,
+              "correlation": 0.2262835616316378
+            },
+            {
+              "lag_px": 28,
+              "correlation": 0.06533623890588565
+            },
+            {
+              "lag_px": 29,
+              "correlation": -0.022052920163460974
+            },
+            {
+              "lag_px": 30,
+              "correlation": -0.036869386159196486
+            },
+            {
+              "lag_px": 31,
+              "correlation": -0.05734034213105402
+            },
+            {
+              "lag_px": 32,
+              "correlation": -0.05762063558720503
+            },
+            {
+              "lag_px": 33,
+              "correlation": -0.05824428494501951
+            },
+            {
+              "lag_px": 34,
+              "correlation": -0.057271759936359065
+            },
+            {
+              "lag_px": 35,
+              "correlation": -0.05674705077622209
+            },
+            {
+              "lag_px": 36,
+              "correlation": -0.04777728071741591
+            }
+          ]
+        },
+        "y": {
+          "peak_in_8_to_18_px": {
+            "lag_px": 13,
+            "correlation": 0.22263430288860034
+          },
+          "correlations": [
+            {
+              "lag_px": 2,
+              "correlation": 0.3021724979114752
+            },
+            {
+              "lag_px": 3,
+              "correlation": 0.019137634534599973
+            },
+            {
+              "lag_px": 4,
+              "correlation": -0.006635853434380995
+            },
+            {
+              "lag_px": 5,
+              "correlation": -0.05989247056859907
+            },
+            {
+              "lag_px": 6,
+              "correlation": -0.059895635287640456
+            },
+            {
+              "lag_px": 7,
+              "correlation": -0.05972624268100586
+            },
+            {
+              "lag_px": 8,
+              "correlation": -0.05971168302712223
+            },
+            {
+              "lag_px": 9,
+              "correlation": -0.060272592106912715
+            },
+            {
+              "lag_px": 10,
+              "correlation": -0.033731504667644435
+            },
+            {
+              "lag_px": 11,
+              "correlation": 0.028406503069779137
+            },
+            {
+              "lag_px": 12,
+              "correlation": 0.158334957731535
+            },
+            {
+              "lag_px": 13,
+              "correlation": 0.22263430288860034
+            },
+            {
+              "lag_px": 14,
+              "correlation": 0.1546791942954151
+            },
+            {
+              "lag_px": 15,
+              "correlation": 0.03464158660307102
+            },
+            {
+              "lag_px": 16,
+              "correlation": -0.020056605292873824
+            },
+            {
+              "lag_px": 17,
+              "correlation": -0.05951799959053751
+            },
+            {
+              "lag_px": 18,
+              "correlation": -0.05896977241798766
+            },
+            {
+              "lag_px": 19,
+              "correlation": -0.060092934577126146
+            },
+            {
+              "lag_px": 20,
+              "correlation": -0.06010278115618672
+            },
+            {
+              "lag_px": 21,
+              "correlation": -0.06098177597425292
+            },
+            {
+              "lag_px": 22,
+              "correlation": -0.05740369813146745
+            },
+            {
+              "lag_px": 23,
+              "correlation": -0.051711607668300075
+            },
+            {
+              "lag_px": 24,
+              "correlation": -0.019159369719531638
+            },
+            {
+              "lag_px": 25,
+              "correlation": 0.03453537979645808
+            },
+            {
+              "lag_px": 26,
+              "correlation": 0.10984486404762701
+            },
+            {
+              "lag_px": 27,
+              "correlation": 0.09679186842887268
+            },
+            {
+              "lag_px": 28,
+              "correlation": 0.05692405801290143
+            },
+            {
+              "lag_px": 29,
+              "correlation": -0.017082789811440995
+            },
+            {
+              "lag_px": 30,
+              "correlation": -0.043056730008795466
+            },
+            {
+              "lag_px": 31,
+              "correlation": -0.06167124196047109
+            },
+            {
+              "lag_px": 32,
+              "correlation": -0.06180735977892341
+            },
+            {
+              "lag_px": 33,
+              "correlation": -0.06191993649151266
+            },
+            {
+              "lag_px": 34,
+              "correlation": -0.06167270306192282
+            },
+            {
+              "lag_px": 35,
+              "correlation": -0.06174411589828144
+            },
+            {
+              "lag_px": 36,
+              "correlation": -0.05519304510708932
+            }
+          ]
+        }
+      }
+    },
+    {
+      "frame": 7500,
+      "time_s": 250.0,
+      "roi_xyxy": [
+        300,
+        500,
+        1800,
+        1130
+      ],
+      "axes": {
+        "x": {
+          "peak_in_8_to_18_px": {
+            "lag_px": 13,
+            "correlation": 0.6311085964374737
+          },
+          "correlations": [
+            {
+              "lag_px": 2,
+              "correlation": 0.05574423766045045
+            },
+            {
+              "lag_px": 3,
+              "correlation": -0.08310433759707149
+            },
+            {
+              "lag_px": 4,
+              "correlation": -0.11529062703729161
+            },
+            {
+              "lag_px": 5,
+              "correlation": -0.12788040180678326
+            },
+            {
+              "lag_px": 6,
+              "correlation": -0.12789470322661525
+            },
+            {
+              "lag_px": 7,
+              "correlation": -0.1281472111249881
+            },
+            {
+              "lag_px": 8,
+              "correlation": -0.1265010414240549
+            },
+            {
+              "lag_px": 9,
+              "correlation": -0.12559856779853412
+            },
+            {
+              "lag_px": 10,
+              "correlation": -0.08572953301294814
+            },
+            {
+              "lag_px": 11,
+              "correlation": 0.030187950808727746
+            },
+            {
+              "lag_px": 12,
+              "correlation": 0.3958853078476803
+            },
+            {
+              "lag_px": 13,
+              "correlation": 0.6311085964374737
+            },
+            {
+              "lag_px": 14,
+              "correlation": 0.3265598733807125
+            },
+            {
+              "lag_px": 15,
+              "correlation": -0.02863423777761009
+            },
+            {
+              "lag_px": 16,
+              "correlation": -0.09241812177719941
+            },
+            {
+              "lag_px": 17,
+              "correlation": -0.12714284749061303
+            },
+            {
+              "lag_px": 18,
+              "correlation": -0.12763018561954048
+            },
+            {
+              "lag_px": 19,
+              "correlation": -0.12867278405895266
+            },
+            {
+              "lag_px": 20,
+              "correlation": -0.12861203600617502
+            },
+            {
+              "lag_px": 21,
+              "correlation": -0.12885890739248057
+            },
+            {
+              "lag_px": 22,
+              "correlation": -0.11474435191864522
+            },
+            {
+              "lag_px": 23,
+              "correlation": -0.0748010385391828
+            },
+            {
+              "lag_px": 24,
+              "correlation": 0.0734551976004084
+            },
+            {
+              "lag_px": 25,
+              "correlation": 0.37609886076992166
+            },
+            {
+              "lag_px": 26,
+              "correlation": 0.5462609058087815
+            },
+            {
+              "lag_px": 27,
+              "correlation": 0.22043703142813742
+            },
+            {
+              "lag_px": 28,
+              "correlation": -0.0325763918111852
+            },
+            {
+              "lag_px": 29,
+              "correlation": -0.09582396984604989
+            },
+            {
+              "lag_px": 30,
+              "correlation": -0.11990961528921383
+            },
+            {
+              "lag_px": 31,
+              "correlation": -0.12918439260170733
+            },
+            {
+              "lag_px": 32,
+              "correlation": -0.12936969136757842
+            },
+            {
+              "lag_px": 33,
+              "correlation": -0.12942157213515434
+            },
+            {
+              "lag_px": 34,
+              "correlation": -0.128132470795368
+            },
+            {
+              "lag_px": 35,
+              "correlation": -0.1223881942497968
+            },
+            {
+              "lag_px": 36,
+              "correlation": -0.0695581387563334
+            }
+          ]
+        },
+        "y": {
+          "peak_in_8_to_18_px": {
+            "lag_px": 13,
+            "correlation": 0.352732372677732
+          },
+          "correlations": [
+            {
+              "lag_px": 2,
+              "correlation": 0.05393108917250476
+            },
+            {
+              "lag_px": 3,
+              "correlation": -0.07398215662009955
+            },
+            {
+              "lag_px": 4,
+              "correlation": -0.08459770255831749
+            },
+            {
+              "lag_px": 5,
+              "correlation": -0.09128247682539309
+            },
+            {
+              "lag_px": 6,
+              "correlation": -0.0913531361332161
+            },
+            {
+              "lag_px": 7,
+              "correlation": -0.09171505014987419
+            },
+            {
+              "lag_px": 8,
+              "correlation": -0.09130664313890896
+            },
+            {
+              "lag_px": 9,
+              "correlation": -0.09128017843166439
+            },
+            {
+              "lag_px": 10,
+              "correlation": -0.06744631898935093
+            },
+            {
+              "lag_px": 11,
+              "correlation": 0.013600504457829626
+            },
+            {
+              "lag_px": 12,
+              "correlation": 0.24237344683277745
+            },
+            {
+              "lag_px": 13,
+              "correlation": 0.352732372677732
+            },
+            {
+              "lag_px": 14,
+              "correlation": 0.17404229784222405
+            },
+            {
+              "lag_px": 15,
+              "correlation": -0.026370598352298314
+            },
+            {
+              "lag_px": 16,
+              "correlation": -0.07539443472621543
+            },
+            {
+              "lag_px": 17,
+              "correlation": -0.0886772041753969
+            },
+            {
+              "lag_px": 18,
+              "correlation": -0.0890964850807042
+            },
+            {
+              "lag_px": 19,
+              "correlation": -0.0906904073510261
+            },
+            {
+              "lag_px": 20,
+              "correlation": -0.09035581992178907
+            },
+            {
+              "lag_px": 21,
+              "correlation": -0.09051948027341596
+            },
+            {
+              "lag_px": 22,
+              "correlation": -0.08743145655069195
+            },
+            {
+              "lag_px": 23,
+              "correlation": -0.07636005395623094
+            },
+            {
+              "lag_px": 24,
+              "correlation": 0.023446355683661498
+            },
+            {
+              "lag_px": 25,
+              "correlation": 0.17846095547840518
+            },
+            {
+              "lag_px": 26,
+              "correlation": 0.2695194186218727
+            },
+            {
+              "lag_px": 27,
+              "correlation": 0.10831039548258849
+            },
+            {
+              "lag_px": 28,
+              "correlation": -0.0388001783485727
+            },
+            {
+              "lag_px": 29,
+              "correlation": -0.07853406345687552
+            },
+            {
+              "lag_px": 30,
+              "correlation": -0.08752296104076457
+            },
+            {
+              "lag_px": 31,
+              "correlation": -0.09002497812536596
+            },
+            {
+              "lag_px": 32,
+              "correlation": -0.09018463108768571
+            },
+            {
+              "lag_px": 33,
+              "correlation": -0.0902443661642513
+            },
+            {
+              "lag_px": 34,
+              "correlation": -0.08803837809373757
+            },
+            {
+              "lag_px": 35,
+              "correlation": -0.08613380317854064
+            },
+            {
+              "lag_px": 36,
+              "correlation": -0.05716211469458092
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "hypothesis_check": {
+    "recording_pixel_period": "Three sampled frames have 12 px x/y peaks; two later samples have 13 px peaks. Coarse appearance around 12-13 recording pixels is corroborated, not a uniform exact grid.",
+    "native_canvas": "2312/12=192.67 and 1294/12=107.83. This supports an about-192x108 coarse appearance only. Fractional recording scale, interpolation, and close-up asset scale prevent exact native-canvas proof."
+  },
+  "head_measurements": [
+    {
+      "frame": 3000,
+      "time_s": 100,
+      "method": "Warm dark-brown fill mask inside manually selected head ROI x900:1350,y580:800: R-B>12,R-G>3,maxRGB<120. Fill extent only, not complete head outline.",
+      "fill_bbox_xyxy": [
+        996,
+        602,
+        1230,
+        778
+      ],
+      "fill_width_recording_px": 234,
+      "fill_width_at_12px_per_cell": 19.5,
+      "interpretation": "About 20 logical-looking cells across hair fill; full head silhouette is wider. 20-22 cells is an approximate visual scale, not recovered sprite dimensions."
+    }
+  ],
+  "limits": [
+    "UI and subtitles use different apparent density; excluded from period estimate.",
+    "Camera scaling and recorded browser/display resizing may introduce different periods.",
+    "Screen recording has blur/compression and visible overlays; exact source palette/grid cannot be reconstructed.",
+    "Five representative frames are a sample, not proof of every frame."
+  ]
+}

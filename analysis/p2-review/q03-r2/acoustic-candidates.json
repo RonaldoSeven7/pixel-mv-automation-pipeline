@@ -1,0 +1,254 @@
+{
+  "method": "Fresh supplied-text attention/DTW alignment on two independent recordings; L07 uses saved user 13-char text. No L17 time transfer.",
+  "command": [
+    "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffmpeg.exe",
+    "-v",
+    "error",
+    "-i",
+    "D:\\桌面文件\\新建文件夹 (2)\\song.mp3",
+    "-ar",
+    "16000",
+    "-ac",
+    "1",
+    "-f",
+    "f32le",
+    "-"
+  ],
+  "analysis_gain_db": 19,
+  "lines": [
+    {
+      "line_id": "L07",
+      "crop": [
+        45.94,
+        54.22
+      ],
+      "characters": 13,
+      "chars": [
+        {
+          "line_id": "L07",
+          "char_index": 0,
+          "start": 45.94,
+          "end": 47.3,
+          "probability": 0.7052952647209167,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 1,
+          "start": 47.3,
+          "end": 47.84,
+          "probability": 0.10842204838991165,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 2,
+          "start": 47.84,
+          "end": 48.25,
+          "probability": 0.38775140047073364,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L07",
+          "char_index": 3,
+          "start": 48.25,
+          "end": 48.66,
+          "probability": 0.38775140047073364,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L07",
+          "char_index": 4,
+          "start": 48.66,
+          "end": 49.16,
+          "probability": 0.006134832743555307,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 5,
+          "start": 49.16,
+          "end": 49.78,
+          "probability": 0.22758245468139648,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 6,
+          "start": 49.78,
+          "end": 50.46,
+          "probability": 0.4893134096637368,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 7,
+          "start": 50.46,
+          "end": 50.7,
+          "probability": 0.9550881683826447,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 8,
+          "start": 50.7,
+          "end": 51.1,
+          "probability": 0.9288454055786133,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 9,
+          "start": 51.1,
+          "end": 51.86,
+          "probability": 0.7943389117717743,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 10,
+          "start": 51.86,
+          "end": 52.28,
+          "probability": 0.9979922771453857,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 11,
+          "start": 52.28,
+          "end": 52.62,
+          "probability": 0.4115542406216264,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L07",
+          "char_index": 12,
+          "start": 52.62,
+          "end": 53.1,
+          "probability": 0.9721600711345673,
+          "subdivided_word": false
+        }
+      ]
+    },
+    {
+      "line_id": "L17",
+      "crop": [
+        117.82,
+        126.98
+      ],
+      "characters": 13,
+      "chars": [
+        {
+          "line_id": "L17",
+          "char_index": 0,
+          "start": 117.82,
+          "end": 120.0,
+          "probability": 0.400043785572052,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 1,
+          "start": 120.0,
+          "end": 120.62,
+          "probability": 0.12694410979747772,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 2,
+          "start": 120.62,
+          "end": 120.98,
+          "probability": 0.42437776923179626,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L17",
+          "char_index": 3,
+          "start": 120.98,
+          "end": 121.34,
+          "probability": 0.42437776923179626,
+          "subdivided_word": true
+        },
+        {
+          "line_id": "L17",
+          "char_index": 4,
+          "start": 121.34,
+          "end": 121.84,
+          "probability": 0.030224833637475967,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 5,
+          "start": 121.84,
+          "end": 122.46,
+          "probability": 0.4710937738418579,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 6,
+          "start": 122.46,
+          "end": 123.08,
+          "probability": 0.3826973354443908,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 7,
+          "start": 123.08,
+          "end": 123.34,
+          "probability": 0.9037859439849854,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 8,
+          "start": 123.34,
+          "end": 123.92,
+          "probability": 0.8888134360313416,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 9,
+          "start": 123.92,
+          "end": 124.54,
+          "probability": 0.9419877827167511,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 10,
+          "start": 124.54,
+          "end": 124.94,
+          "probability": 0.9978117346763611,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 11,
+          "start": 124.94,
+          "end": 125.22,
+          "probability": 0.4097074316814542,
+          "subdivided_word": false
+        },
+        {
+          "line_id": "L17",
+          "char_index": 12,
+          "start": 125.22,
+          "end": 125.7,
+          "probability": 0.9796010255813599,
+          "subdivided_word": false
+        }
+      ]
+    }
+  ],
+  "seconds": 8.328,
+  "approved": false,
+  "limits": [
+    "Supplied-text alignment does not prove text correctness.",
+    "Adjacent onset/duration checks must reject collapsed intervals; confidence is not calibrated timing certainty."
+  ]
+}

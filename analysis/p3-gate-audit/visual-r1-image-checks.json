@@ -1,0 +1,127 @@
+{
+  "scope": "First static visual audit only; no animation or human acceptance claim",
+  "images": [
+    {
+      "path": "scenes/front-1080.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "0df18d56e53138e005e50919b4f441bf52fd06187cf7c64d47b5ffd1914d08c8",
+      "integer_scale": 5,
+      "uniform_nearest_neighbour_blocks": true,
+      "colours": 26
+    },
+    {
+      "path": "scenes/studio-1080.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "e5e72d619bc7225f9a13e42990a35b14df3bc3aace9797b9c2d55f864329bcef",
+      "integer_scale": 5,
+      "uniform_nearest_neighbour_blocks": true,
+      "colours": 26
+    },
+    {
+      "path": "scenes/darkroom-1080.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "1628e1543264f5042c453d253da67138706a4e6fec5762c09d6d6cc38750469c",
+      "integer_scale": 5,
+      "uniform_nearest_neighbour_blocks": true,
+      "colours": 23
+    },
+    {
+      "path": "scenes/bridge-1080.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "e41787b10e0e78ae6b4196676d0640bdf96dc9c27bb9b7a17ebb15be9997b37c",
+      "integer_scale": 5,
+      "uniform_nearest_neighbour_blocks": true,
+      "colours": 26
+    },
+    {
+      "path": "scenes/roof-1080.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "f9acf05854f2d83847f5ddcb4a680436a0d9cb9756bd0fb6a34402110af16699",
+      "integer_scale": 5,
+      "uniform_nearest_neighbour_blocks": true,
+      "colours": 26
+    },
+    {
+      "path": "characters/character-sheet-1080.png",
+      "size": [
+        1920,
+        2160
+      ],
+      "sha256": "ca2da23fbfe281582543f14afb6bbf3f4c1b8015b3b3cf60fc8eb63544dfb305",
+      "integer_scale": 5,
+      "uniform_nearest_neighbour_blocks": true,
+      "colours": 17
+    },
+    {
+      "path": "titles/title-A-1080.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "685f7f665d85e700c686b50a4de5e47b55e5ae7fdfac41483ba63c3a42bfc73d",
+      "integer_scale": 5,
+      "uniform_nearest_neighbour_blocks": true,
+      "colours": 16
+    },
+    {
+      "path": "titles/title-B-1080.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "37e50a287979673e235fda35e0cbb684ff8a6d3b917f43e254c10e24513d92eb",
+      "integer_scale": 5,
+      "uniform_nearest_neighbour_blocks": true,
+      "colours": 21
+    },
+    {
+      "path": "subtitles/bright-chorus-1080.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "00e2d9a9394548e0f246ba89fc64a2b536cb5bb228ccf2f5abc714b1cb4cabea",
+      "integer_scale": 5,
+      "uniform_nearest_neighbour_blocks": true,
+      "colours": 26
+    },
+    {
+      "path": "subtitles/dark-verse-1080.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "aef1efd54eaf1a5d567e431b2b8646d23b2e60b9c3b340d7e80294bbc16c3c85",
+      "integer_scale": 5,
+      "uniform_nearest_neighbour_blocks": true,
+      "colours": 23
+    },
+    {
+      "path": "grid-B-480-1080.png",
+      "size": [
+        1920,
+        1080
+      ],
+      "sha256": "56b156d071ac5182cfb004a16bb1a38dbcb5b535069b8b295c8052b311dd58c9",
+      "integer_scale": 4,
+      "uniform_nearest_neighbour_blocks": true,
+      "colours": 26
+    }
+  ],
+  "all_uniform_nearest_neighbour": true
+}

@@ -1,0 +1,22 @@
+{
+  "created_utc": "2026-11-04T06:40:20.550044+00:00",
+  "all_pass": true,
+  "checks": {
+    "28_contiguous_shots": true,
+    "P3_story_source_unchanged": true,
+    "all_source_actions_times_scenes_preserved": true,
+    "five_shot_sizes": true,
+    "28_distinct_composition_recipes": true,
+    "all_keyframes_inside_shot": true,
+    "all_keyframes_native_scale1": true,
+    "all_closeups_require_independent_art": true,
+    "all_action_phases_cover_shot": true,
+    "preview23_6366s_three_shots": true,
+    "all_camera_coordinates_integer": true,
+    "GATE2_unapproved": true,
+    "all_8_scenes_3_dynamics": true,
+    "preview_contacts_have_native_integer_anchors": true
+  },
+  "scope": "Formal plan structure and source preservation, not motion/art acceptance",
+  "shots_sha256": "f757c9dbdfa1eea8de199374628f65782295f9b684cec4a6cb16b33252faabd9"
+}

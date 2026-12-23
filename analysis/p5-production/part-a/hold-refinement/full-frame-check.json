@@ -1,0 +1,111 @@
+{
+  "scope": "Every global-aligned base RGB frame in S04/S09; no change to thresholds, timing, lyric source or other functions",
+  "all_pass": true,
+  "changed_functions": [
+    "_S04",
+    "_S09"
+  ],
+  "module_sha256": "3c4eb74710b2dacfd653d3a76e95325018c9bf4988697ae74684cbd92531927a",
+  "reports": [
+    {
+      "shot": "S04",
+      "global_start": 705,
+      "global_end_exclusive": 923,
+      "frames": 218,
+      "max_identical_rgb_run": 7,
+      "longest_run_global": [
+        705,
+        711
+      ],
+      "hand_target_error_max": 0,
+      "samples": [
+        {
+          "global_frame": 705,
+          "local_frame": 1,
+          "sha256": "95faf7514631fa4d82d439d9c8d5d746edafe843fab9bdf72702cfcd68e6120c",
+          "phase": "anticipation"
+        },
+        {
+          "global_frame": 729,
+          "local_frame": 25,
+          "sha256": "cb043852e7b9e8da906e353098e04c1cce2e69cb5687322687f2dc03f69a16f8",
+          "phase": "anticipation"
+        },
+        {
+          "global_frame": 753,
+          "local_frame": 49,
+          "sha256": "f977528a63ace331311e494795318a988e35dc54d13ce37f92da080a44dda46b",
+          "phase": "process"
+        },
+        {
+          "global_frame": 814,
+          "local_frame": 110,
+          "sha256": "33b87a804e932509275fc75c2395e6e18ef473f265b59196126b8b26f348f06f",
+          "phase": "process"
+        },
+        {
+          "global_frame": 903,
+          "local_frame": 199,
+          "sha256": "3f1c92cb8f429c00a1315106c08c0e878c04302fc5c02b4721fee25f67b66191",
+          "phase": "settle"
+        },
+        {
+          "global_frame": 922,
+          "local_frame": 218,
+          "sha256": "517bb752b6dabcba6fda424679127cd146c31969976c24186b9e50d72c36a80c",
+          "phase": "settle"
+        }
+      ]
+    },
+    {
+      "shot": "S09",
+      "global_start": 1850,
+      "global_end_exclusive": 2082,
+      "frames": 232,
+      "max_identical_rgb_run": 13,
+      "longest_run_global": [
+        1864,
+        1876
+      ],
+      "hand_target_error_max": 0,
+      "samples": [
+        {
+          "global_frame": 1850,
+          "local_frame": 0,
+          "sha256": "f2e34ddc055ffa87adef24aec605ad170f62425bd73f26fbb36ef0785f514e6f",
+          "phase": "anticipation"
+        },
+        {
+          "global_frame": 1874,
+          "local_frame": 24,
+          "sha256": "a8e0a3d82a54565604cc780926f6f905c7eb0c857e273c44f6702a5069c9c086",
+          "phase": "anticipation"
+        },
+        {
+          "global_frame": 1898,
+          "local_frame": 48,
+          "sha256": "750ea71e64635ad41258ec817f940897cd35346131ba984c3b73c1aafec7dea2",
+          "phase": "process"
+        },
+        {
+          "global_frame": 1966,
+          "local_frame": 116,
+          "sha256": "6e9119b0da6581efe50e4c699d2e53e5e81794a08d9df20643fe73ae38268013",
+          "phase": "process"
+        },
+        {
+          "global_frame": 2062,
+          "local_frame": 212,
+          "sha256": "239a97dafa0344e2736e0d6bce2f3426c7563975913172f8b43c0ac8be9ebdfc",
+          "phase": "settle"
+        },
+        {
+          "global_frame": 2081,
+          "local_frame": 231,
+          "sha256": "17800d151d64df167d2d65c830d677a283d2b9deaaa88d247e6ebda6c6bc2972",
+          "phase": "settle"
+        }
+      ]
+    }
+  ]
+}

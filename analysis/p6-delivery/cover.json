@@ -1,0 +1,11 @@
+{
+  "file": "final/cover.png",
+  "source": "render/p5-r1/versions/0acb6b5e69558a17/mv-r1-gain19.mp4",
+  "frame_index": 5355,
+  "nominal_time_s": 178.5,
+  "shot": "S24",
+  "width": 1920,
+  "height": 1080,
+  "sha256": "6e07daf5783276558818333519343a03cabc7fc27e744befc8988522e6de5a02",
+  "choice": "Both faces and bridge/tripod are visible. Actual encoded frame."
+}

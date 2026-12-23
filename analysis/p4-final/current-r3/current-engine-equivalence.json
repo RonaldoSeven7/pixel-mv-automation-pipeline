@@ -1,0 +1,20 @@
+{
+  "scope": "Current source and saved rasters reproduce every native frame; old sample encoder fingerprint retained because raster bytes are unchanged",
+  "all_pass": true,
+  "clips": {
+    "sample": {
+      "frames_verified": 709,
+      "current_code_bad_frames": [],
+      "saved_native_bad_frames": [],
+      "current_engine_sha256": "8180612526f6c7189ad28dc2511f70a65146d34ce0c4a577fd56556c0cde7a57",
+      "video_sha256": "89e88bf7eae08613464452c411243805311742d625703259812596ea08146aa8"
+    },
+    "opening": {
+      "frames_verified": 268,
+      "current_code_bad_frames": [],
+      "saved_native_bad_frames": [],
+      "current_engine_sha256": "8180612526f6c7189ad28dc2511f70a65146d34ce0c4a577fd56556c0cde7a57",
+      "video_sha256": "87a3c2adee49ba32c736b7a5298a672f58e66ecf543111f539ff5f0d08928365"
+    }
+  }
+}

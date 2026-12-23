@@ -1,0 +1,62 @@
+{
+  "timestamp_utc": "2026-11-02T06:49:07.642835+00:00",
+  "scope": "P0 deliverables, not production or aesthetic acceptance",
+  "checks": {
+    "authority_matches_attachment": true,
+    "old_project_unchanged": true,
+    "three_source_assets_unchanged": true,
+    "existing_temp_names_sizes_preserved": true,
+    "required_toolchain_tests_exit_zero": true,
+    "synthetic_30fps_60frames": true,
+    "canvas_nearest_grid": true,
+    "old_render_executed": true,
+    "determinism_three_samples": true,
+    "old_qa_rerun_all11": true,
+    "cache_defect_reproduced": true,
+    "nine_contact_sheets": true,
+    "57_exact_encoded_frames": true,
+    "no_gates_approved": true,
+    "no_new_film": true,
+    "six_root_documents": true,
+    "nine_module_decisions": true,
+    "document_links_resolve": true
+  },
+  "all_pass": true,
+  "broken_links": [],
+  "expected_defects": [
+    "npm-cli guessed path missing; no installation attempted",
+    "old cache negative fixture deliberately missing MP4 and incorrectly accepted by old renderer"
+  ],
+  "root_documents": [
+    {
+      "path": "README.md",
+      "bytes": 1908,
+      "sha256": "0e5fb7f1dc3979cf72bfa1c43e188d9c31fca4e8414a17ba413c8fef63d5d87a"
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "bytes": 2367,
+      "sha256": "5f4f1b265debcb2d79986369fadfad23089a99fa9963a45374d1e25fbc0495d7"
+    },
+    {
+      "path": "HANDOFF.md",
+      "bytes": 5775,
+      "sha256": "51b715543e5a59983f43d737a16bb1c820eed7027dc55f07b7267744a1e03973"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "bytes": 1036,
+      "sha256": "8713264020e10698732fbfd30517ecd2ab387f66e958b5997d5eb986d6ec554d"
+    },
+    {
+      "path": "ART_DIRECTION.md",
+      "bytes": 2922,
+      "sha256": "eb7b09c9bba1b1f9d3af952e64cee00e7ff71d2a59565c08de5fb485bbaa882d"
+    },
+    {
+      "path": "QUALITY_REPORT.md",
+      "bytes": 2977,
+      "sha256": "de7bfdc3ebfd2e09e6c6f3ba167de1730c65272b69ab5d78a043b97fbeed6762"
+    }
+  ]
+}

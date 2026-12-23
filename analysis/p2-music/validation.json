@@ -1,0 +1,70 @@
+{
+  "checks": {
+    "all_commands_exit0": true,
+    "source_protected_sha_equal": true,
+    "metering": true,
+    "decoded_length": true,
+    "half_tempo_close66": true,
+    "grid_phase_med_lt_20ms": true,
+    "profile_image_loaded": true
+  },
+  "all_pass": true,
+  "scope": "Music-only evidence, no lyric/voice boundary acceptance",
+  "files": [
+    {
+      "name": "analyze_music.py",
+      "sha256": "622d1b4a4ad650e0e0dbdbc93b829c88e3a32d922e47b50de18883d83edcd1d7",
+      "bytes": 9760
+    },
+    {
+      "name": "media-metering.json",
+      "sha256": "f0f6c77b7b69eeb2d5ef07bde6099a8d6ad202246798287c1e714097b1ed4ca9",
+      "bytes": 424
+    },
+    {
+      "name": "music-addendum.json",
+      "sha256": "66380c557bb3e4944746100bbabd3e65c99d9c02da2fe96cc49fc0c1f0c7a8e0",
+      "bytes": 80794
+    },
+    {
+      "name": "music-envelopes.json",
+      "sha256": "17a283c16144f90ee5777d3ae82aea9df3a7a2f3bcfdafbf5eb34c0fb9efcad0",
+      "bytes": 196197
+    },
+    {
+      "name": "music-profile.png",
+      "sha256": "31be2b24354375e0eadf64b194b8a7628365220675c0911df4a333473cd5e665",
+      "bytes": 84422
+    },
+    {
+      "name": "music-verification.json",
+      "sha256": "d15cca06a5a6fb5c92e299237628ed287542cba65a4bbbe7dce1ffc778519ffc",
+      "bytes": 63281
+    },
+    {
+      "name": "music_addendum.py",
+      "sha256": "39ce8f19daebb7526cfa5b4e1d3648fe94ed74f9ea69ad54b4bf8c5d22ce06c7",
+      "bytes": 5395
+    },
+    {
+      "name": "probe.json",
+      "sha256": "1c98baa02d4aba44c88d2a69d5af0e6b3d35f38f7b46b55541f6633bc492e77a",
+      "bytes": 1674
+    },
+    {
+      "name": "README.md",
+      "sha256": "dbe220b495b9508164d9fb015667cd8b28afc3c0e07a95284f189dfa3d2a2f19",
+      "bytes": 4401
+    },
+    {
+      "name": "upstream-auto.json",
+      "sha256": "f860569b97d1fca5eeb7a9f3eb63cb016a7bd5ca39e133d8f627839f1088fd1f",
+      "bytes": 10262
+    },
+    {
+      "name": "upstream-hint66.json",
+      "sha256": "4ae3885da4b6c864ee60937eeb04fdb0234e71fe2e3a3977958166b9a1093f0e",
+      "bytes": 7134
+    }
+  ]
+}

@@ -1,0 +1,928 @@
+{
+  "overview": [
+    {
+      "requested_s": 0,
+      "time_s": 0.0,
+      "frame_zero_based": 0,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0000.png"
+    },
+    {
+      "requested_s": 5,
+      "time_s": 5.0,
+      "frame_zero_based": 120,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0120.png"
+    },
+    {
+      "requested_s": 14,
+      "time_s": 14.0,
+      "frame_zero_based": 336,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0336.png"
+    },
+    {
+      "requested_s": 30.5,
+      "time_s": 30.5,
+      "frame_zero_based": 732,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0732.png"
+    },
+    {
+      "requested_s": 34.5,
+      "time_s": 34.5,
+      "frame_zero_based": 828,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0828.png"
+    },
+    {
+      "requested_s": 42.5,
+      "time_s": 42.5,
+      "frame_zero_based": 1020,
+      "path": "analysis\\p0-old-audit\\frames\\frame-1020.png"
+    },
+    {
+      "requested_s": 54,
+      "time_s": 54.0,
+      "frame_zero_based": 1296,
+      "path": "analysis\\p0-old-audit\\frames\\frame-1296.png"
+    },
+    {
+      "requested_s": 68,
+      "time_s": 68.0,
+      "frame_zero_based": 1632,
+      "path": "analysis\\p0-old-audit\\frames\\frame-1632.png"
+    },
+    {
+      "requested_s": 78,
+      "time_s": 78.0,
+      "frame_zero_based": 1872,
+      "path": "analysis\\p0-old-audit\\frames\\frame-1872.png"
+    },
+    {
+      "requested_s": 93.5,
+      "time_s": 93.5,
+      "frame_zero_based": 2244,
+      "path": "analysis\\p0-old-audit\\frames\\frame-2244.png"
+    },
+    {
+      "requested_s": 109,
+      "time_s": 109.0,
+      "frame_zero_based": 2616,
+      "path": "analysis\\p0-old-audit\\frames\\frame-2616.png"
+    },
+    {
+      "requested_s": 114.25,
+      "time_s": 114.25,
+      "frame_zero_based": 2742,
+      "path": "analysis\\p0-old-audit\\frames\\frame-2742.png"
+    },
+    {
+      "requested_s": 121,
+      "time_s": 121.0,
+      "frame_zero_based": 2904,
+      "path": "analysis\\p0-old-audit\\frames\\frame-2904.png"
+    },
+    {
+      "requested_s": 136,
+      "time_s": 136.0,
+      "frame_zero_based": 3264,
+      "path": "analysis\\p0-old-audit\\frames\\frame-3264.png"
+    },
+    {
+      "requested_s": 147,
+      "time_s": 147.0,
+      "frame_zero_based": 3528,
+      "path": "analysis\\p0-old-audit\\frames\\frame-3528.png"
+    },
+    {
+      "requested_s": 166,
+      "time_s": 166.0,
+      "frame_zero_based": 3984,
+      "path": "analysis\\p0-old-audit\\frames\\frame-3984.png"
+    },
+    {
+      "requested_s": 174,
+      "time_s": 174.0,
+      "frame_zero_based": 4176,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4176.png"
+    },
+    {
+      "requested_s": 180,
+      "time_s": 180.0,
+      "frame_zero_based": 4320,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4320.png"
+    },
+    {
+      "requested_s": 192,
+      "time_s": 192.0,
+      "frame_zero_based": 4608,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4608.png"
+    },
+    {
+      "requested_s": 200,
+      "time_s": 200.0,
+      "frame_zero_based": 4800,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4800.png"
+    },
+    {
+      "requested_s": 205.5,
+      "time_s": 205.5,
+      "frame_zero_based": 4932,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4932.png"
+    }
+  ],
+  "transitions": [
+    {
+      "requested_s": 30.625,
+      "time_s": 30.625,
+      "frame_zero_based": 735,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0735.png"
+    },
+    {
+      "requested_s": 30.875,
+      "time_s": 30.875,
+      "frame_zero_based": 741,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0741.png"
+    },
+    {
+      "requested_s": 31.125,
+      "time_s": 31.125,
+      "frame_zero_based": 747,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0747.png"
+    },
+    {
+      "requested_s": 36.167,
+      "time_s": 36.166666666666664,
+      "frame_zero_based": 868,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0868.png"
+    },
+    {
+      "requested_s": 36.417,
+      "time_s": 36.416666666666664,
+      "frame_zero_based": 874,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0874.png"
+    },
+    {
+      "requested_s": 36.667,
+      "time_s": 36.666666666666664,
+      "frame_zero_based": 880,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0880.png"
+    },
+    {
+      "requested_s": 112,
+      "time_s": 112.0,
+      "frame_zero_based": 2688,
+      "path": "analysis\\p0-old-audit\\frames\\frame-2688.png"
+    },
+    {
+      "requested_s": 112.125,
+      "time_s": 112.125,
+      "frame_zero_based": 2691,
+      "path": "analysis\\p0-old-audit\\frames\\frame-2691.png"
+    },
+    {
+      "requested_s": 112.333,
+      "time_s": 112.33333333333333,
+      "frame_zero_based": 2696,
+      "path": "analysis\\p0-old-audit\\frames\\frame-2696.png"
+    },
+    {
+      "requested_s": 114.125,
+      "time_s": 114.125,
+      "frame_zero_based": 2739,
+      "path": "analysis\\p0-old-audit\\frames\\frame-2739.png"
+    },
+    {
+      "requested_s": 114.20833,
+      "time_s": 114.20833333333333,
+      "frame_zero_based": 2741,
+      "path": "analysis\\p0-old-audit\\frames\\frame-2741.png"
+    },
+    {
+      "requested_s": 114.333,
+      "time_s": 114.33333333333333,
+      "frame_zero_based": 2744,
+      "path": "analysis\\p0-old-audit\\frames\\frame-2744.png"
+    },
+    {
+      "requested_s": 176.9583,
+      "time_s": 176.95833333333334,
+      "frame_zero_based": 4247,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4247.png"
+    },
+    {
+      "requested_s": 177.125,
+      "time_s": 177.125,
+      "frame_zero_based": 4251,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4251.png"
+    },
+    {
+      "requested_s": 177.333,
+      "time_s": 177.33333333333334,
+      "frame_zero_based": 4256,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4256.png"
+    },
+    {
+      "requested_s": 195.1667,
+      "time_s": 195.16666666666666,
+      "frame_zero_based": 4684,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4684.png"
+    },
+    {
+      "requested_s": 195.2917,
+      "time_s": 195.29166666666666,
+      "frame_zero_based": 4687,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4687.png"
+    },
+    {
+      "requested_s": 195.4167,
+      "time_s": 195.41666666666666,
+      "frame_zero_based": 4690,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4690.png"
+    }
+  ],
+  "opening_ending": [
+    {
+      "requested_s": 0,
+      "time_s": 0.0,
+      "frame_zero_based": 0,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0000.png"
+    },
+    {
+      "requested_s": 1.5,
+      "time_s": 1.5,
+      "frame_zero_based": 36,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0036.png"
+    },
+    {
+      "requested_s": 4,
+      "time_s": 4.0,
+      "frame_zero_based": 96,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0096.png"
+    },
+    {
+      "requested_s": 8.875,
+      "time_s": 8.875,
+      "frame_zero_based": 213,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0213.png"
+    },
+    {
+      "requested_s": 187.125,
+      "time_s": 187.125,
+      "frame_zero_based": 4491,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4491.png"
+    },
+    {
+      "requested_s": 192,
+      "time_s": 192.0,
+      "frame_zero_based": 4608,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4608.png"
+    },
+    {
+      "requested_s": 195.333,
+      "time_s": 195.33333333333334,
+      "frame_zero_based": 4688,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4688.png"
+    },
+    {
+      "requested_s": 200,
+      "time_s": 200.0,
+      "frame_zero_based": 4800,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4800.png"
+    },
+    {
+      "requested_s": 205.625,
+      "time_s": 205.625,
+      "frame_zero_based": 4935,
+      "path": "analysis\\p0-old-audit\\frames\\frame-4935.png"
+    }
+  ],
+  "head_turn": [
+    {
+      "requested_s": 33.9583,
+      "time_s": 33.958333333333336,
+      "frame_zero_based": 815,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0815.png"
+    },
+    {
+      "requested_s": 33.999966666666666,
+      "time_s": 34.0,
+      "frame_zero_based": 816,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0816.png"
+    },
+    {
+      "requested_s": 34.04163333333334,
+      "time_s": 34.041666666666664,
+      "frame_zero_based": 817,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0817.png"
+    },
+    {
+      "requested_s": 34.0833,
+      "time_s": 34.083333333333336,
+      "frame_zero_based": 818,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0818.png"
+    },
+    {
+      "requested_s": 34.124966666666666,
+      "time_s": 34.125,
+      "frame_zero_based": 819,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0819.png"
+    },
+    {
+      "requested_s": 34.16663333333334,
+      "time_s": 34.166666666666664,
+      "frame_zero_based": 820,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0820.png"
+    },
+    {
+      "requested_s": 34.2083,
+      "time_s": 34.208333333333336,
+      "frame_zero_based": 821,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0821.png"
+    },
+    {
+      "requested_s": 34.249966666666666,
+      "time_s": 34.25,
+      "frame_zero_based": 822,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0822.png"
+    },
+    {
+      "requested_s": 34.29163333333334,
+      "time_s": 34.291666666666664,
+      "frame_zero_based": 823,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0823.png"
+    },
+    {
+      "requested_s": 34.3333,
+      "time_s": 34.333333333333336,
+      "frame_zero_based": 824,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0824.png"
+    },
+    {
+      "requested_s": 34.374966666666666,
+      "time_s": 34.375,
+      "frame_zero_based": 825,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0825.png"
+    },
+    {
+      "requested_s": 34.41663333333334,
+      "time_s": 34.416666666666664,
+      "frame_zero_based": 826,
+      "path": "analysis\\p0-old-audit\\frames\\frame-0826.png"
+    }
+  ],
+  "grid": {
+    "raw_frame": "rerender/smoke-r901/S09-0.png",
+    "time_s": 40.58,
+    "background_5x5": {
+      "region": [
+        0,
+        0,
+        1920,
+        900
+      ],
+      "blocks": 69120,
+      "nonuniform_blocks": 0,
+      "nonuniform_percent": 0.0
+    },
+    "subtitle_band_5x5": {
+      "region": [
+        0,
+        935,
+        1920,
+        1040
+      ],
+      "blocks": 8064,
+      "nonuniform_blocks": 1472,
+      "nonuniform_percent": 18.254
+    },
+    "interpretation": "5x5 output blocks are constant in background, but not in text. Does not prove base-art pixel cells retain constant width under internal fractional zoom."
+  },
+  "motion_summary": [
+    {
+      "shot": "S01",
+      "frames": 116,
+      "start_s": 0,
+      "end_s": 4.791666666666667,
+      "worlds": [
+        "bridge-new"
+      ],
+      "zoom_min": 1.15,
+      "zoom_max": 1.517063492063492,
+      "adjacent_actor_pairs": 115,
+      "identical_actor_pose_pairs": 65,
+      "same_pose_but_changed_world_camera_pairs": 65
+    },
+    {
+      "shot": "S02",
+      "frames": 86,
+      "start_s": 4.833333333333333,
+      "end_s": 8.375,
+      "worlds": [
+        "room-old"
+      ],
+      "zoom_min": 1.2202707749766573,
+      "zoom_max": 1.50796918767507,
+      "adjacent_actor_pairs": 85,
+      "identical_actor_pose_pairs": 48,
+      "same_pose_but_changed_world_camera_pairs": 48
+    },
+    {
+      "shot": "S03",
+      "frames": 168,
+      "start_s": 8.416666666666666,
+      "end_s": 15.375,
+      "worlds": [
+        "bookstore"
+      ],
+      "zoom_min": 1.241285714285714,
+      "zoom_max": 1.7780714285714285,
+      "adjacent_actor_pairs": 167,
+      "identical_actor_pose_pairs": 83,
+      "same_pose_but_changed_world_camera_pairs": 83
+    },
+    {
+      "shot": "S04",
+      "frames": 81,
+      "start_s": 15.416666666666666,
+      "end_s": 18.75,
+      "worlds": [
+        "cafe"
+      ],
+      "zoom_min": 1.2513392857142855,
+      "zoom_max": 1.5191964285714286,
+      "adjacent_actor_pairs": 80,
+      "identical_actor_pose_pairs": 36,
+      "same_pose_but_changed_world_camera_pairs": 36
+    },
+    {
+      "shot": "S05",
+      "frames": 108,
+      "start_s": 18.791666666666668,
+      "end_s": 23.25,
+      "worlds": [
+        "bookstore"
+      ],
+      "zoom_min": 1.2324629629629629,
+      "zoom_max": 1.579222222222222,
+      "adjacent_actor_pairs": 107,
+      "identical_actor_pose_pairs": 90,
+      "same_pose_but_changed_world_camera_pairs": 90
+    },
+    {
+      "shot": "S06",
+      "frames": 176,
+      "start_s": 23.291666666666668,
+      "end_s": 30.583333333333332,
+      "worlds": [
+        "bridge-old"
+      ],
+      "zoom_min": 1.2524591280653952,
+      "zoom_max": 1.8187057220708445,
+      "adjacent_actor_pairs": 175,
+      "identical_actor_pose_pairs": 68,
+      "same_pose_but_changed_world_camera_pairs": 68
+    },
+    {
+      "shot": "S07",
+      "frames": 137,
+      "start_s": 30.625,
+      "end_s": 36.291666666666664,
+      "worlds": [
+        "office-old"
+      ],
+      "zoom_min": 1.3020614035087719,
+      "zoom_max": 1.769312865497076,
+      "adjacent_actor_pairs": 136,
+      "identical_actor_pose_pairs": 122,
+      "same_pose_but_changed_world_camera_pairs": 122
+    },
+    {
+      "shot": "S08",
+      "frames": 82,
+      "start_s": 36.333333333333336,
+      "end_s": 39.708333333333336,
+      "worlds": [
+        "bridge-old"
+      ],
+      "zoom_min": 1.252616279069768,
+      "zoom_max": 1.517514534883721,
+      "adjacent_actor_pairs": 81,
+      "identical_actor_pose_pairs": 20,
+      "same_pose_but_changed_world_camera_pairs": 20
+    },
+    {
+      "shot": "S09",
+      "frames": 168,
+      "start_s": 39.75,
+      "end_s": 46.708333333333336,
+      "worlds": [
+        "bridge-old"
+      ],
+      "zoom_min": 1.5207285714285712,
+      "zoom_max": 2.027692857142857,
+      "adjacent_actor_pairs": 167,
+      "identical_actor_pose_pairs": 92,
+      "same_pose_but_changed_world_camera_pairs": 92
+    },
+    {
+      "shot": "S10",
+      "frames": 161,
+      "start_s": 46.75,
+      "end_s": 53.416666666666664,
+      "worlds": [
+        "cafe"
+      ],
+      "zoom_min": 1.2008083832335328,
+      "zoom_max": 1.7397305389221553,
+      "adjacent_actor_pairs": 160,
+      "identical_actor_pose_pairs": 27,
+      "same_pose_but_changed_world_camera_pairs": 27
+    },
+    {
+      "shot": "S11",
+      "frames": 70,
+      "start_s": 53.458333333333336,
+      "end_s": 56.333333333333336,
+      "worlds": [
+        "cafe"
+      ],
+      "zoom_min": 1.5532819634703197,
+      "zoom_max": 1.7994292237442922,
+      "adjacent_actor_pairs": 69,
+      "identical_actor_pose_pairs": 27,
+      "same_pose_but_changed_world_camera_pairs": 27
+    },
+    {
+      "shot": "S12",
+      "frames": 123,
+      "start_s": 56.375,
+      "end_s": 61.458333333333336,
+      "worlds": [
+        "office-old"
+      ],
+      "zoom_min": 1.4027810077519376,
+      "zoom_max": 1.8066892764857885,
+      "adjacent_actor_pairs": 122,
+      "identical_actor_pose_pairs": 28,
+      "same_pose_but_changed_world_camera_pairs": 28
+    },
+    {
+      "shot": "S13",
+      "frames": 156,
+      "start_s": 61.5,
+      "end_s": 67.95833333333333,
+      "worlds": [
+        "cafe"
+      ],
+      "zoom_min": 1.4,
+      "zoom_max": 1.9098684210526315,
+      "adjacent_actor_pairs": 155,
+      "identical_actor_pose_pairs": 93,
+      "same_pose_but_changed_world_camera_pairs": 93
+    },
+    {
+      "shot": "S14",
+      "frames": 100,
+      "start_s": 68,
+      "end_s": 72.125,
+      "worlds": [
+        "bus-stop"
+      ],
+      "zoom_min": null,
+      "zoom_max": null,
+      "adjacent_actor_pairs": 99,
+      "identical_actor_pose_pairs": 20,
+      "same_pose_but_changed_world_camera_pairs": 0
+    },
+    {
+      "shot": "S15",
+      "frames": 116,
+      "start_s": 72.16666666666667,
+      "end_s": 76.95833333333333,
+      "worlds": [
+        "bus-stop"
+      ],
+      "zoom_min": null,
+      "zoom_max": null,
+      "adjacent_actor_pairs": 115,
+      "identical_actor_pose_pairs": 62,
+      "same_pose_but_changed_world_camera_pairs": 0
+    },
+    {
+      "shot": "S16",
+      "frames": 123,
+      "start_s": 77,
+      "end_s": 82.08333333333333,
+      "worlds": [
+        "bus-stop"
+      ],
+      "zoom_min": null,
+      "zoom_max": null,
+      "adjacent_actor_pairs": 122,
+      "identical_actor_pose_pairs": 25,
+      "same_pose_but_changed_world_camera_pairs": 0
+    },
+    {
+      "shot": "S17",
+      "frames": 172,
+      "start_s": 82.125,
+      "end_s": 89.25,
+      "worlds": [
+        "bridge-old"
+      ],
+      "zoom_min": 1.3519553072625703,
+      "zoom_max": 1.9092178770949717,
+      "adjacent_actor_pairs": 171,
+      "identical_actor_pose_pairs": 126,
+      "same_pose_but_changed_world_camera_pairs": 126
+    },
+    {
+      "shot": "S18",
+      "frames": 172,
+      "start_s": 89.29166666666667,
+      "end_s": 96.41666666666667,
+      "worlds": [
+        "airport"
+      ],
+      "zoom_min": 1.3624324953445066,
+      "zoom_max": 1.9097439478584732,
+      "adjacent_actor_pairs": 171,
+      "identical_actor_pose_pairs": 80,
+      "same_pose_but_changed_world_camera_pairs": 80
+    },
+    {
+      "shot": "S19",
+      "frames": 103,
+      "start_s": 96.45833333333333,
+      "end_s": 100.70833333333333,
+      "worlds": [
+        "airport"
+      ],
+      "zoom_min": 1.22,
+      "zoom_max": 1.22,
+      "adjacent_actor_pairs": 102,
+      "identical_actor_pose_pairs": 9,
+      "same_pose_but_changed_world_camera_pairs": 9
+    },
+    {
+      "shot": "S20",
+      "frames": 105,
+      "start_s": 100.75,
+      "end_s": 105.08333333333333,
+      "worlds": [
+        "plane"
+      ],
+      "zoom_min": 1.182460136674259,
+      "zoom_max": 1.7154897494305228,
+      "adjacent_actor_pairs": 104,
+      "identical_actor_pose_pairs": 99,
+      "same_pose_but_changed_world_camera_pairs": 99
+    },
+    {
+      "shot": "S21",
+      "frames": 92,
+      "start_s": 105.125,
+      "end_s": 108.91666666666667,
+      "worlds": [
+        "bridge-old"
+      ],
+      "zoom_min": 1.5604078947368418,
+      "zoom_max": 1.869728070175439,
+      "adjacent_actor_pairs": 91,
+      "identical_actor_pose_pairs": 59,
+      "same_pose_but_changed_world_camera_pairs": 59
+    },
+    {
+      "shot": "S22",
+      "frames": 76,
+      "start_s": 108.95833333333333,
+      "end_s": 112.08333333333333,
+      "worlds": [
+        "office-new"
+      ],
+      "zoom_min": 1.2231341719077562,
+      "zoom_max": 1.478637316561845,
+      "adjacent_actor_pairs": 75,
+      "identical_actor_pose_pairs": 42,
+      "same_pose_but_changed_world_camera_pairs": 42
+    },
+    {
+      "shot": "S23",
+      "frames": 168,
+      "start_s": 112.125,
+      "end_s": 119.08333333333333,
+      "worlds": [
+        "bridge-old",
+        "room-old"
+      ],
+      "zoom_min": 1.6017857142857148,
+      "zoom_max": 2.098809523809524,
+      "adjacent_actor_pairs": 167,
+      "identical_actor_pose_pairs": 111,
+      "same_pose_but_changed_world_camera_pairs": 111
+    },
+    {
+      "shot": "S24",
+      "frames": 192,
+      "start_s": 119.125,
+      "end_s": 127.08333333333333,
+      "worlds": [
+        "bus-stop"
+      ],
+      "zoom_min": 1.0009375000000003,
+      "zoom_max": 1.299375,
+      "adjacent_actor_pairs": 191,
+      "identical_actor_pose_pairs": 33,
+      "same_pose_but_changed_world_camera_pairs": 33
+    },
+    {
+      "shot": "S25",
+      "frames": 168,
+      "start_s": 127.125,
+      "end_s": 134.08333333333334,
+      "worlds": [
+        "office-new"
+      ],
+      "zoom_min": 1.5119586894586898,
+      "zoom_max": 2.057127255460589,
+      "adjacent_actor_pairs": 167,
+      "identical_actor_pose_pairs": 122,
+      "same_pose_but_changed_world_camera_pairs": 122
+    },
+    {
+      "shot": "S26",
+      "frames": 150,
+      "start_s": 134.125,
+      "end_s": 140.33333333333334,
+      "worlds": [
+        "cafe"
+      ],
+      "zoom_min": 1.350560897435897,
+      "zoom_max": 2.0470085470085464,
+      "adjacent_actor_pairs": 149,
+      "identical_actor_pose_pairs": 100,
+      "same_pose_but_changed_world_camera_pairs": 100
+    },
+    {
+      "shot": "S27",
+      "frames": 107,
+      "start_s": 140.375,
+      "end_s": 144.79166666666666,
+      "worlds": [
+        "street-new"
+      ],
+      "zoom_min": 1.2812107623318374,
+      "zoom_max": 1.6377130044843047,
+      "adjacent_actor_pairs": 106,
+      "identical_actor_pose_pairs": 40,
+      "same_pose_but_changed_world_camera_pairs": 40
+    },
+    {
+      "shot": "S28",
+      "frames": 117,
+      "start_s": 144.83333333333334,
+      "end_s": 149.66666666666666,
+      "worlds": [
+        "door-old"
+      ],
+      "zoom_min": 1.301069958847738,
+      "zoom_max": 1.688930041152262,
+      "adjacent_actor_pairs": 105,
+      "identical_actor_pose_pairs": 21,
+      "same_pose_but_changed_world_camera_pairs": 21
+    },
+    {
+      "shot": "S29",
+      "frames": 181,
+      "start_s": 149.70833333333334,
+      "end_s": 157.20833333333334,
+      "worlds": [
+        "bridge-new",
+        "bridge-old"
+      ],
+      "zoom_min": 1.3526679929266139,
+      "zoom_max": 2.058901414677278,
+      "adjacent_actor_pairs": 180,
+      "identical_actor_pose_pairs": 62,
+      "same_pose_but_changed_world_camera_pairs": 62
+    },
+    {
+      "shot": "S30",
+      "frames": 165,
+      "start_s": 157.25,
+      "end_s": 164.08333333333334,
+      "worlds": [
+        "bridge-new",
+        "bridge-old"
+      ],
+      "zoom_min": 1.2028343023255814,
+      "zoom_max": 2.248425387596901,
+      "adjacent_actor_pairs": 164,
+      "identical_actor_pose_pairs": 84,
+      "same_pose_but_changed_world_camera_pairs": 84
+    },
+    {
+      "shot": "S31",
+      "frames": 168,
+      "start_s": 164.125,
+      "end_s": 171.08333333333334,
+      "worlds": [
+        "bridge-new",
+        "bridge-old"
+      ],
+      "zoom_min": 1.202321428571429,
+      "zoom_max": 2.2484523809523824,
+      "adjacent_actor_pairs": 167,
+      "identical_actor_pose_pairs": 95,
+      "same_pose_but_changed_world_camera_pairs": 95
+    },
+    {
+      "shot": "S32",
+      "frames": 144,
+      "start_s": 171.125,
+      "end_s": 177.08333333333334,
+      "worlds": [
+        "room-new"
+      ],
+      "zoom_min": 1.6020000000000005,
+      "zoom_max": 2.0786666666666678,
+      "adjacent_actor_pairs": 0,
+      "identical_actor_pose_pairs": 0,
+      "same_pose_but_changed_world_camera_pairs": 0
+    },
+    {
+      "shot": "S33",
+      "frames": 154,
+      "start_s": 177.125,
+      "end_s": 183.5,
+      "worlds": [
+        "room-old"
+      ],
+      "zoom_min": 1.6219470404984428,
+      "zoom_max": 2.1184423676012454,
+      "adjacent_actor_pairs": 153,
+      "identical_actor_pose_pairs": 105,
+      "same_pose_but_changed_world_camera_pairs": 105
+    },
+    {
+      "shot": "S34",
+      "frames": 151,
+      "start_s": 183.54166666666666,
+      "end_s": 189.79166666666666,
+      "worlds": [
+        "room-new"
+      ],
+      "zoom_min": 1.6017195767195753,
+      "zoom_max": 2.0977513227513227,
+      "adjacent_actor_pairs": 150,
+      "identical_actor_pose_pairs": 126,
+      "same_pose_but_changed_world_camera_pairs": 126
+    },
+    {
+      "shot": "S35",
+      "frames": 131,
+      "start_s": 189.83333333333334,
+      "end_s": 195.25,
+      "worlds": [
+        "room-old"
+      ],
+      "zoom_min": 1.4010744810744824,
+      "zoom_max": 1.8375824175824176,
+      "adjacent_actor_pairs": 130,
+      "identical_actor_pose_pairs": 68,
+      "same_pose_but_changed_world_camera_pairs": 68
+    },
+    {
+      "shot": "S36",
+      "frames": 153,
+      "start_s": 195.29166666666666,
+      "end_s": 201.625,
+      "worlds": [
+        "bridge-new",
+        "bridge-old"
+      ],
+      "zoom_min": 1.4411792452830177,
+      "zoom_max": 1.9390828092243195,
+      "adjacent_actor_pairs": 152,
+      "identical_actor_pose_pairs": 34,
+      "same_pose_but_changed_world_camera_pairs": 34
+    },
+    {
+      "shot": "S37",
+      "frames": 96,
+      "start_s": 201.66666666666666,
+      "end_s": 205.625,
+      "worlds": [
+        "bridge-new",
+        "bridge-old"
+      ],
+      "zoom_min": 1.1229470265881882,
+      "zoom_max": 1.4378783573506524,
+      "adjacent_actor_pairs": 95,
+      "identical_actor_pose_pairs": 82,
+      "same_pose_but_changed_world_camera_pairs": 82
+    }
+  ],
+  "limits": [
+    "Static contact sheets are not real-time playback.",
+    "Actor equality compares recorded pose geometry only, not entire rendered pixel content.",
+    "Old motion threshold cannot separate camera/environment motion from actor motion."
+  ]
+}

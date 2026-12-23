@@ -1,0 +1,556 @@
+{
+  "client_date": "2026-11-05",
+  "created_utc": "2026-11-05T05:19:27.769718+00:00",
+  "scope": "P4 bounded previews and formal storyboard technical/preservation verification, not artistic gate acceptance",
+  "all_pass": true,
+  "checks": {
+    "gate_L_and_1_approved_2_and_3_unapproved": true,
+    "P4_grid_story_title_locked": true,
+    "approved_lyrics_and_timing_unchanged": true,
+    "25_lines239_events_retained": true,
+    "approved_P3_manifests_unchanged": true,
+    "all80_approved_P3_images_unchanged": true,
+    "approved_P3_source_assets_unchanged": true,
+    "three_protected_originals_unchanged": true,
+    "old883_files_full_SHA_unchanged": true,
+    "28_formal_contiguous_shots": true,
+    "each_formal_shot_has_actions_contacts_camera_continuity": true,
+    "28_native_and_nearest5_keyframes_current": true,
+    "contact_sheet_exists": true,
+    "28_indexed_action_strips_videos_metadata": true,
+    "unit_minimum_drawings_and_plants": true,
+    "sample_all_native_frames_current_and_saved": true,
+    "sample_receipt_video_hashes_match": true,
+    "sample_media_QA_matches_current_file": true,
+    "opening_all_native_frames_current_and_saved": true,
+    "opening_receipt_video_hashes_match": true,
+    "opening_media_QA_matches_current_file": true,
+    "media18_actual_checks_pass": true,
+    "browser18_actual_checks_pass": true,
+    "opening_enters_S02_before_first_vocal": true,
+    "opening_recalled_scene_has_memory_border": true,
+    "six_current_root_docs_P4_Gate2": true,
+    "P3_root_history_preserved": true,
+    "no_new_final_film": true,
+    "no_full_lyric_lines_in_P4_docs_code_metadata": true,
+    "server_current_P4_and_latest_media": true
+  },
+  "evidence": {
+    "protected_inputs": [
+      {
+        "path": "D:\\桌面文件\\新建文件夹 (2)\\song.mp3",
+        "sha256": "8c367351da736ce4037ce81053903ba564c1f299190d69d0dafd929906db98a1",
+        "matches_P0": true
+      },
+      {
+        "path": "D:\\桌面文件\\新建文件夹 (2)\\cankao.mp4",
+        "sha256": "038373b4279774e0b86731f6b118e51572e558bd97992c95c97612feb7ef6729",
+        "matches_P0": true
+      },
+      {
+        "path": "D:\\桌面文件\\新建文件夹 (2)\\lyrics_sheet.png",
+        "sha256": "019970e9fe3fc556f0b1706defc9ba14ec4eaee276f70a7f011fb42787094578",
+        "matches_P0": true
+      }
+    ],
+    "old_project": {
+      "before": 883,
+      "after": 883,
+      "added": [],
+      "removed": [],
+      "changed": []
+    },
+    "keyframes": [
+      {
+        "shot": "S01",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S02",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S03",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S04",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S05",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S06",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S07",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S08",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S09",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S10",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S11",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S12",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S13",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S14",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S15",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S16",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S17",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S18",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S19",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S20",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S21",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S22",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S23",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S24",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S25",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S26",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S27",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      },
+      {
+        "shot": "S28",
+        "hash_matches": true,
+        "native_size": true,
+        "palette": true,
+        "nearest5": true,
+        "current_code_reproduces": true
+      }
+    ],
+    "strips": [
+      {
+        "who": "m",
+        "action": "idle",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "m",
+        "action": "walk",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "m",
+        "action": "stop",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "m",
+        "action": "turn",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "m",
+        "action": "sit",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "m",
+        "action": "standup",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "m",
+        "action": "look_down",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "m",
+        "action": "look_up",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "m",
+        "action": "look_back",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "m",
+        "action": "reach",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "m",
+        "action": "withdraw",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "m",
+        "action": "grip",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "m",
+        "action": "tear",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "m",
+        "action": "step_up",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "f",
+        "action": "idle",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "f",
+        "action": "walk",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "f",
+        "action": "stop",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "f",
+        "action": "turn",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "f",
+        "action": "sit",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "f",
+        "action": "standup",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "f",
+        "action": "look_down",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "f",
+        "action": "look_up",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "f",
+        "action": "look_back",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "f",
+        "action": "reach",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "f",
+        "action": "withdraw",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "f",
+        "action": "grip",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "f",
+        "action": "tear",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      },
+      {
+        "who": "f",
+        "action": "step_up",
+        "indexed": true,
+        "binary_alpha": true,
+        "palette": true,
+        "files_exist": true
+      }
+    ],
+    "lyric_storage_leaks": [],
+    "root_documents": [
+      {
+        "path": "README.md",
+        "sha256": "9e7627bea16630f6cdfbaab1c5e72a93928e998133cdde733f1736fa766baf44",
+        "bytes": 2032
+      },
+      {
+        "path": "PROJECT_STATUS.md",
+        "sha256": "a6321a8a2bff3a33c7b6c898340a1d9bfdf08a22bd355b9d89d2ec9d2d604c9b",
+        "bytes": 3043
+      },
+      {
+        "path": "HANDOFF.md",
+        "sha256": "094d3d8c5126525a69a994c2ad0c81b3a75db17b6b187ca5a2ddf901610755ab",
+        "bytes": 6568
+      },
+      {
+        "path": "CHANGELOG.md",
+        "sha256": "f848b2a2b36537ae6b6fb46a02c81a1befab816d8e3129d30931774bcc537376",
+        "bytes": 6220
+      },
+      {
+        "path": "ART_DIRECTION.md",
+        "sha256": "451f0e76909f8f459a3285dcda4d08c7175e949d65c596bf20e3926b79aae91e",
+        "bytes": 4198
+      },
+      {
+        "path": "QUALITY_REPORT.md",
+        "sha256": "c7666a60d9b2f4b3d139c6531fd964b7dc2a6473329ea9e2a9b8ee5e9da04774",
+        "bytes": 4810
+      }
+    ]
+  },
+  "review_url": "http://127.0.0.1:8777/",
+  "gate2_approved": false,
+  "limitations": [
+    "No final full-film render or metrics",
+    "No human blind-view test",
+    "Final independent auxiliary review unavailable because its call hit usage limit; root visual and technical review recorded separately"
+  ]
+}

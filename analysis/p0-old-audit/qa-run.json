@@ -1,0 +1,17 @@
+{
+  "task": "qa",
+  "command": [
+    "D:\\codex\\runtimes\\python-envs\\music-mv\\Scripts\\python.exe",
+    "-B",
+    "-X",
+    "utf8",
+    "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\scripts\\p0_old_qa.py",
+    "--revision",
+    "r2"
+  ],
+  "cwd": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版",
+  "exit_code": 0,
+  "seconds": 23.437,
+  "stdout": "Full decode passed.\n# mv-r2.mp4 的节奏（0:00.00–3:25.67，按 24 帧/秒量）\n\n\n\n- 镜头数 13，切点 12 个\n\n- 每个镜头停多久：平均 15.82 秒，中位 11.75，短的一成 ≤ 5.22，长的一成 ≥ 36.15\n\n- 分布：<0.5 秒 0 个，0.5–1 0 个，1–2 0 个，2–4 1 个，≥4 12 个\n\n- 卡在拍子上的切点：5/12（±0.07 秒）；镜头中位长度约 25.3 拍\n\n- 首帧亮度 139、尾帧 172（0 黑 255 白；首尾别是纯黑、纯白）\n\n\n\n## 切点\n\n\n\n0:39.75、1:08.00、1:29.29、1:45.12、1:52.12、1:54.21、1:59.12、2:37.25、2:44.12、2:57.12、3:03.54、3:15.29\n\n\n\n## 几乎不动的段（连着 1 秒以上）\n\n\n\n没有\n\n\nD:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-old-audit\\fresh-qa\\contact-sheet-01.jpg\n\nD:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-old-audit\\fresh-qa\\contact-sheet-02.jpg\n\nD:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-old-audit\\fresh-qa\\contact-sheet-03.jpg\n\nD:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-old-audit\\fresh-qa\\contact-sheet-04.jpg\n\nD:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-old-audit\\fresh-qa\\contact-sheet-05.jpg\n\nD:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-old-audit\\fresh-qa\\contact-sheet-06.jpg\n\nD:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-old-audit\\fresh-qa\\contact-sheet-07.jpg\n\nD:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-old-audit\\fresh-qa\\contact-sheet-08.jpg\n\nD:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-old-audit\\fresh-qa\\contact-sheet-09.jpg\n\n\nD:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p0-old-audit\\fresh-qa\\lyrics-check.jpg\n\n\n{\"status\": \"passed_numeric_checks\", \"failed\": [], \"low_motion_shots\": [], \"geometry_errors\": [], \"unexpected_cuts\": []}\n",
+  "stderr": ""
+}

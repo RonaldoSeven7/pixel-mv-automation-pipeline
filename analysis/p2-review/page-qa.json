@@ -1,0 +1,33 @@
+{
+  "line_count": 25,
+  "issue_count": 7,
+  "word_count": 237,
+  "range": {
+    "status": 206,
+    "range": "bytes 1000-1099/4935939",
+    "bytes": 100
+  },
+  "playback_advances": true,
+  "seek_line_matches": true,
+  "speed": 0.7,
+  "gain": 8.912508964538574,
+  "metadata_duration": 205.662042,
+  "invalid_save": 400,
+  "mobile_no_horizontal_overflow": true,
+  "errors": [],
+  "checks": {
+    "line_count": true,
+    "issues": true,
+    "words": true,
+    "range": true,
+    "playback": true,
+    "seek": true,
+    "speed": true,
+    "gain": true,
+    "duration": true,
+    "invalid_save": true,
+    "mobile": true,
+    "no_page_errors": true
+  },
+  "all_pass": true
+}

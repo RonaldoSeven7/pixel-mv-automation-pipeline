@@ -1,0 +1,18 @@
+{
+  "response": {
+    "ok": true,
+    "checked": 0
+  },
+  "saved_metadata": {
+    "saved_utc": "2026-11-03T11:18:53.071730+00:00",
+    "checked_lines": [],
+    "changed_lines": [],
+    "text_storage": "analysis/lyrics.txt USER_PROPOSED_LINES / USER_REVIEW_NOTES",
+    "lyrics_sha256": "c43b58e2868b609d896af6a9dbdb0b4a623438a2f5482d8e17207aa28f23a30c",
+    "gate_approved": false,
+    "automated_test_only": true,
+    "restored_pretest_lyrics_sha256": "10e6ce1cc174e2c36981ef22639fc47954abea4f48320020f3a7d80aa8d809a5"
+  },
+  "roundtrip_pass": true,
+  "restored_bytes": true
+}

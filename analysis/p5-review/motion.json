@@ -1,0 +1,2443 @@
+{
+  "client_date": "2026-11-05",
+  "created_utc": "2026-11-05T13:34:00.009955+00:00",
+  "scope": "Actual native frame/motion/caption-mask/color measurements for P5, not GATE-3 or artistic approval",
+  "all_pass": true,
+  "checks": {
+    "6170_metadata_rows_indexed_contiguously": true,
+    "6170_final_native_index_entries": true,
+    "6170_base_native_index_entries": true,
+    "all_global_times_match_30fps": true,
+    "all_final_native_files_load_384x216": true,
+    "all_base_native_files_load_384x216": true,
+    "all_native_frames_in_approved_palette": true,
+    "native_RGB_hashes_match_metadata": true,
+    "noncut_measured_roots_within_5_or10px": true,
+    "measured_same_anatomical_contact_feet_below1px": true,
+    "measured_hand_target_errors_exact": true,
+    "camera_integer_xy_zoom1": true,
+    "first_last_present_and_not_black": true,
+    "no_unreviewed_exact_RGB_hold_over30frames": true,
+    "visible_caption_masks_all_measured": true,
+    "caption_reconstruction_matches_actual_PNG": true,
+    "caption_actual_mask_counts_match_metadata": true,
+    "caption_masks_do_not_touch_faces": true,
+    "caption_masks_do_not_touch_critical_actions": true,
+    "caption_boxes_well_formed": true,
+    "caption_placements_at_most3_approved": true,
+    "all28_planned_shots_present": true,
+    "each_shot_more_than_one_base_RGB_drawing": true,
+    "412_fixed_stride_color_samples": true,
+    "warm_dominant_share_at_least30pct": true,
+    "cool_dominant_share_at_most55pct": true,
+    "bright_share_at_least30pct": true
+  },
+  "thresholds": {
+    "full_actor_root_noncut_max_px": 5,
+    "independent_medium_root_noncut_max_px": 10,
+    "same_anatomical_planted_foot_strictly_below_px": 1,
+    "hand_target_exact_tolerance_px": 1e-09,
+    "exact_RGB_long_hold_frames": 30
+  },
+  "inputs": [
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\render\\p5-r1\\current.json",
+      "sha256": "a9ebd36493eba57d4159a1042210195dd3922d672e9d72e1ff02053569f67e59"
+    },
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\render\\p5-r1\\frame-metadata.json",
+      "sha256": "c752acf7fcd1302c889ab7f3d4f639b3ff5964cd02f39f3b276dda2c038747d3"
+    },
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\render\\p5-r1\\native-frames-index.json",
+      "sha256": "e926e2556aca0bab24bee0989b0a93bed19afc2cf1a6edc515eee0809921692c"
+    },
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\render\\p5-r1\\base-frames-index.json",
+      "sha256": "f9a863b79295b3cb7669d132ef0a627813b829ef7f86534fb6b952abe023c688"
+    },
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\assets\\palettes\\master-96.json",
+      "sha256": "6701673e77d87589452f638257871c67ac8e9f3797ab3dcae2b08742d200cf15"
+    },
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\scripts\\p5_engine.py",
+      "sha256": "cbaa0e2862c7f30609f68efc50b4ead46a80b8103bba1e520d73cdba96f6de7f"
+    },
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\word-timing.json",
+      "sha256": "d38f802012432ea20bbe3c43bb64b8f408ba70b061fdf54178dbbe9345bcb2f6"
+    }
+  ],
+  "measurement_coverage": {
+    "metadata_frames": 6170,
+    "root_consecutive_pairs_measured": 7398,
+    "planted_foot_consecutive_pairs_measured": 7925,
+    "hand_target_values_measured": 12779,
+    "visible_caption_frames": 4101,
+    "reconstructed_visible_caption_masks": 4101,
+    "max_measured_root_delta_px": 4.123105625617661,
+    "max_measured_contact_foot_slip_px": 0.0,
+    "max_measured_hand_target_error_px": 0.0,
+    "max_exact_RGB_run_frames": 24,
+    "unmeasured_information": {
+      "actors_missing_roots": {},
+      "actors_missing_world_roots": {
+        "S04:m": 218,
+        "S04:f": 218,
+        "S07:m": 232,
+        "S09:m": 170,
+        "S13:m": 273,
+        "S14:m": 191,
+        "S27:m": 218,
+        "S27:f": 218
+      },
+      "actor_frames_no_feet": {
+        "S03:f": 218,
+        "S04:m": 218,
+        "S04:f": 218,
+        "S06:m": 218,
+        "S07:m": 232,
+        "S09:m": 232,
+        "S13:m": 273,
+        "S14:m": 191,
+        "S15:m": 191,
+        "S15:f": 191,
+        "S16:f": 218,
+        "S17:m": 232,
+        "S17:f": 232,
+        "S18:f": 204,
+        "S19:m": 218,
+        "S19:f": 218,
+        "S24:m": 218,
+        "S24:f": 218,
+        "S27:m": 218,
+        "S27:f": 218
+      },
+      "foot_entries_missing_world_or_contact": {},
+      "actor_frames_no_hand_error_field": {
+        "S05:m": 248,
+        "S05:f": 180,
+        "S08:m": 204,
+        "S10:m": 157,
+        "S20:f": 219,
+        "S21:f": 135,
+        "S23:m": 172,
+        "S23:f": 172,
+        "S25:f": 86
+      },
+      "visible_caption_frames_missing_measurements": []
+    },
+    "missing_data_is_not_zero_error": true
+  },
+  "caption": {
+    "placements_used": [
+      "lower",
+      "upper"
+    ],
+    "mask_source": "Reconstructed native caption alpha including glyph edges/shadow/ornaments and binary reveal; verifies composited pixel identity against actual final vs base PNG",
+    "mask_engine_error": null,
+    "face_overlap_pixels_union_all_violating_frames": 0,
+    "critical_overlap_pixels_union_all_violating_frames": 0
+  },
+  "first_last": {
+    "0": {
+      "exact_rgb_black": false,
+      "mean_v": 0.3506517035826676,
+      "v_below_008_fraction": 0.0,
+      "near_black": false
+    },
+    "6169": {
+      "exact_rgb_black": false,
+      "mean_v": 0.38178397709392403,
+      "v_below_008_fraction": 0.0,
+      "near_black": false
+    }
+  },
+  "violations": {
+    "native_load": [],
+    "base_load": [],
+    "native_size": [],
+    "base_size": [],
+    "palette": [],
+    "metadata_native_hash": [],
+    "noncut_root_jumps": [],
+    "foot_contact_slips": [],
+    "hand_target_errors": [],
+    "camera": [],
+    "caption_mask": [],
+    "caption_image_mismatch": [],
+    "caption_metadata_counts": [],
+    "face_collision": [],
+    "critical_collision": [],
+    "malformed_boxes": [],
+    "time": []
+  },
+  "long_exact_RGB_holds": [],
+  "per_shot": [
+    {
+      "shot_id": "S01",
+      "frames": 269,
+      "phase_labels": {
+        "anticipation": 46,
+        "action": 94,
+        "contact": 48,
+        "consequence": 48,
+        "settle": 33
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {},
+      "actor_frames": 0,
+      "frames_with_actors": 0,
+      "frames_without_actors": 269,
+      "measured_root_pairs": 0,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 0,
+      "distinct_final_RGB_frames": 151,
+      "distinct_base_RGB_frames": 151,
+      "distinct_reported_actor_states": 0,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S02",
+      "frames": 218,
+      "phase_labels": {
+        "anticipation": 38,
+        "process": 76,
+        "contact_hold": 39,
+        "consequence": 40,
+        "settle": 25
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:reach": 218,
+        "f:reach": 170,
+        "f:walk": 24,
+        "f:stop": 24
+      },
+      "actor_frames": 436,
+      "frames_with_actors": 218,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 434,
+      "measured_contact_pairs": 818,
+      "measured_hand_targets": 872,
+      "distinct_final_RGB_frames": 106,
+      "distinct_base_RGB_frames": 90,
+      "distinct_reported_actor_states": 72,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S03",
+      "frames": 218,
+      "phase_labels": {
+        "anticipation": 38,
+        "process": 76,
+        "contact_hold": 39,
+        "consequence": 40,
+        "settle": 25
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "f:medium_reach": 218
+      },
+      "actor_frames": 218,
+      "frames_with_actors": 218,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 217,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 436,
+      "distinct_final_RGB_frames": 218,
+      "distinct_base_RGB_frames": 218,
+      "distinct_reported_actor_states": 168,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S04",
+      "frames": 218,
+      "phase_labels": {
+        "anticipation": 38,
+        "process": 76,
+        "contact_hold": 39,
+        "consequence": 40,
+        "settle": 25
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:independently_authored_insert": 218,
+        "f:independently_authored_insert": 218
+      },
+      "actor_frames": 436,
+      "frames_with_actors": 218,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 0,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 654,
+      "distinct_final_RGB_frames": 163,
+      "distinct_base_RGB_frames": 152,
+      "distinct_reported_actor_states": 155,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S05",
+      "frames": 273,
+      "phase_labels": {
+        "anticipation": 47,
+        "process": 95,
+        "contact_hold": 49,
+        "consequence": 50,
+        "settle": 32
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "f:reach": 93,
+        "m:idle": 128,
+        "f:walk": 180,
+        "m:walk": 96,
+        "m:stop": 24,
+        "m:reach": 25
+      },
+      "actor_frames": 546,
+      "frames_with_actors": 273,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 544,
+      "measured_contact_pairs": 734,
+      "measured_hand_targets": 236,
+      "distinct_final_RGB_frames": 225,
+      "distinct_base_RGB_frames": 218,
+      "distinct_reported_actor_states": 284,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S06",
+      "frames": 218,
+      "phase_labels": {
+        "anticipation": 38,
+        "process": 76,
+        "contact_hold": 39,
+        "consequence": 40,
+        "settle": 25
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:medium_reach": 218
+      },
+      "actor_frames": 218,
+      "frames_with_actors": 218,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 217,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 436,
+      "distinct_final_RGB_frames": 89,
+      "distinct_base_RGB_frames": 75,
+      "distinct_reported_actor_states": 140,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S07",
+      "frames": 232,
+      "phase_labels": {
+        "anticipation": 40,
+        "process": 81,
+        "contact_hold": 42,
+        "consequence": 42,
+        "settle": 27
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:independently_authored_insert": 232
+      },
+      "actor_frames": 232,
+      "frames_with_actors": 232,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 0,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 232,
+      "distinct_final_RGB_frames": 179,
+      "distinct_base_RGB_frames": 175,
+      "distinct_reported_actor_states": 167,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S08",
+      "frames": 204,
+      "phase_labels": {
+        "anticipation": 35,
+        "process": 72,
+        "contact_hold": 37,
+        "consequence": 37,
+        "settle": 23
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:walk": 72,
+        "m:stop": 24,
+        "m:reach": 44,
+        "m:withdraw": 34,
+        "m:turn": 30
+      },
+      "actor_frames": 204,
+      "frames_with_actors": 204,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 203,
+      "measured_contact_pairs": 295,
+      "measured_hand_targets": 0,
+      "distinct_final_RGB_frames": 204,
+      "distinct_base_RGB_frames": 204,
+      "distinct_reported_actor_states": 99,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S09",
+      "frames": 232,
+      "phase_labels": {
+        "anticipation": 40,
+        "process": 81,
+        "contact_hold": 42,
+        "consequence": 42,
+        "settle": 27
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:independently_authored_insert": 170,
+        "m:medium_reach": 62
+      },
+      "actor_frames": 232,
+      "frames_with_actors": 232,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 61,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 464,
+      "distinct_final_RGB_frames": 105,
+      "distinct_base_RGB_frames": 88,
+      "distinct_reported_actor_states": 71,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S10",
+      "frames": 205,
+      "phase_labels": {
+        "anticipation": 35,
+        "process": 72,
+        "contact_hold": 37,
+        "consequence": 37,
+        "settle": 24
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:walk": 133,
+        "m:stop": 24,
+        "m:authored_step_up": 48
+      },
+      "actor_frames": 205,
+      "frames_with_actors": 205,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 204,
+      "measured_contact_pairs": 190,
+      "measured_hand_targets": 48,
+      "distinct_final_RGB_frames": 145,
+      "distinct_base_RGB_frames": 135,
+      "distinct_reported_actor_states": 100,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S11",
+      "frames": 218,
+      "phase_labels": {
+        "anticipation": 38,
+        "process": 76,
+        "contact_hold": 39,
+        "consequence": 40,
+        "settle": 25
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:grip": 218
+      },
+      "actor_frames": 218,
+      "frames_with_actors": 218,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 217,
+      "measured_contact_pairs": 434,
+      "measured_hand_targets": 436,
+      "distinct_final_RGB_frames": 132,
+      "distinct_base_RGB_frames": 120,
+      "distinct_reported_actor_states": 44,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S12",
+      "frames": 218,
+      "phase_labels": {
+        "anticipation": 38,
+        "process": 76,
+        "contact_hold": 39,
+        "consequence": 40,
+        "settle": 25
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:grip": 163,
+        "m:turn": 55
+      },
+      "actor_frames": 218,
+      "frames_with_actors": 218,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 217,
+      "measured_contact_pairs": 434,
+      "measured_hand_targets": 436,
+      "distinct_final_RGB_frames": 133,
+      "distinct_base_RGB_frames": 120,
+      "distinct_reported_actor_states": 39,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S13",
+      "frames": 273,
+      "phase_labels": {
+        "anticipation": 47,
+        "process": 95,
+        "contact_hold": 49,
+        "consequence": 50,
+        "settle": 32
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:independently_authored_insert": 273
+      },
+      "actor_frames": 273,
+      "frames_with_actors": 273,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 0,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 546,
+      "distinct_final_RGB_frames": 211,
+      "distinct_base_RGB_frames": 208,
+      "distinct_reported_actor_states": 128,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S14",
+      "frames": 191,
+      "phase_labels": {
+        "anticipation": 32,
+        "action": 67,
+        "contact": 35,
+        "consequence": 34,
+        "settle": 23
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:UNREPORTED": 191
+      },
+      "actor_frames": 191,
+      "frames_with_actors": 191,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 0,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 191,
+      "distinct_final_RGB_frames": 112,
+      "distinct_base_RGB_frames": 112,
+      "distinct_reported_actor_states": 27,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S15",
+      "frames": 191,
+      "phase_labels": {
+        "anticipation": 32,
+        "action": 67,
+        "contact": 34,
+        "consequence": 35,
+        "settle": 23
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:medium_reach": 191,
+        "f:medium_reach": 191
+      },
+      "actor_frames": 382,
+      "frames_with_actors": 191,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 380,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 764,
+      "distinct_final_RGB_frames": 58,
+      "distinct_base_RGB_frames": 58,
+      "distinct_reported_actor_states": 192,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S16",
+      "frames": 218,
+      "phase_labels": {
+        "anticipation": 37,
+        "action": 76,
+        "contact": 39,
+        "consequence": 40,
+        "settle": 26
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "f:medium_reach": 218
+      },
+      "actor_frames": 218,
+      "frames_with_actors": 218,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 217,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 436,
+      "distinct_final_RGB_frames": 218,
+      "distinct_base_RGB_frames": 218,
+      "distinct_reported_actor_states": 109,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S17",
+      "frames": 232,
+      "phase_labels": {
+        "anticipation": 39,
+        "action": 81,
+        "contact": 42,
+        "consequence": 42,
+        "settle": 28
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:medium_reach": 232,
+        "f:medium_reach": 232
+      },
+      "actor_frames": 464,
+      "frames_with_actors": 232,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 462,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 928,
+      "distinct_final_RGB_frames": 87,
+      "distinct_base_RGB_frames": 72,
+      "distinct_reported_actor_states": 232,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S18",
+      "frames": 204,
+      "phase_labels": {
+        "anticipation": 34,
+        "action": 72,
+        "contact": 37,
+        "consequence": 37,
+        "settle": 24
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "f:medium_reach": 204
+      },
+      "actor_frames": 204,
+      "frames_with_actors": 204,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 203,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 408,
+      "distinct_final_RGB_frames": 87,
+      "distinct_base_RGB_frames": 68,
+      "distinct_reported_actor_states": 102,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S19",
+      "frames": 218,
+      "phase_labels": {
+        "anticipation": 37,
+        "action": 77,
+        "contact": 39,
+        "consequence": 39,
+        "settle": 26
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:medium_reach": 218,
+        "f:medium_reach": 218
+      },
+      "actor_frames": 436,
+      "frames_with_actors": 218,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 434,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 872,
+      "distinct_final_RGB_frames": 107,
+      "distinct_base_RGB_frames": 95,
+      "distinct_reported_actor_states": 264,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S20",
+      "frames": 219,
+      "phase_labels": {
+        "anticipation": 38,
+        "action": 76,
+        "contact": 39,
+        "consequence": 39,
+        "settle": 27
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:reach": 99,
+        "f:grip": 99,
+        "m:look_back": 27,
+        "f:look_back": 27,
+        "m:walk": 93,
+        "f:walk": 93
+      },
+      "actor_frames": 438,
+      "frames_with_actors": 219,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 436,
+      "measured_contact_pairs": 664,
+      "measured_hand_targets": 318,
+      "distinct_final_RGB_frames": 130,
+      "distinct_base_RGB_frames": 121,
+      "distinct_reported_actor_states": 147,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S21",
+      "frames": 272,
+      "phase_labels": {
+        "anticipation": 46,
+        "action": 95,
+        "contact": 50,
+        "consequence": 49,
+        "settle": 32
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:walk": 111,
+        "f:walk": 111,
+        "m:stop": 24,
+        "f:stop": 12,
+        "f:turn": 12,
+        "m:reach": 63,
+        "f:look_back": 137,
+        "m:step_up": 74
+      },
+      "actor_frames": 544,
+      "frames_with_actors": 272,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 542,
+      "measured_contact_pairs": 761,
+      "measured_hand_targets": 546,
+      "distinct_final_RGB_frames": 178,
+      "distinct_base_RGB_frames": 169,
+      "distinct_reported_actor_states": 195,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S22",
+      "frames": 219,
+      "phase_labels": {
+        "anticipation": 37,
+        "action": 77,
+        "contact": 39,
+        "consequence": 39,
+        "settle": 27
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:reach": 219,
+        "f:look_back": 219
+      },
+      "actor_frames": 438,
+      "frames_with_actors": 219,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 436,
+      "measured_contact_pairs": 872,
+      "measured_hand_targets": 876,
+      "distinct_final_RGB_frames": 142,
+      "distinct_base_RGB_frames": 130,
+      "distinct_reported_actor_states": 56,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S23",
+      "frames": 218,
+      "phase_labels": {
+        "anticipation": 37,
+        "action": 76,
+        "contact": 39,
+        "consequence": 40,
+        "settle": 26
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:look_up": 46,
+        "f:look_back": 130,
+        "m:walk_anticipation": 12,
+        "f:walk_anticipation": 12,
+        "m:walk": 64,
+        "f:walk": 64,
+        "m:stop": 12,
+        "f:stop": 12,
+        "m:idle": 84
+      },
+      "actor_frames": 436,
+      "frames_with_actors": 218,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 434,
+      "measured_contact_pairs": 678,
+      "measured_hand_targets": 92,
+      "distinct_final_RGB_frames": 141,
+      "distinct_base_RGB_frames": 134,
+      "distinct_reported_actor_states": 122,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S24",
+      "frames": 218,
+      "phase_labels": {
+        "anticipation": 37,
+        "action": 76,
+        "contact": 39,
+        "consequence": 40,
+        "settle": 26
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:medium_reach": 218,
+        "f:medium_reach": 218
+      },
+      "actor_frames": 436,
+      "frames_with_actors": 218,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 434,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 872,
+      "distinct_final_RGB_frames": 127,
+      "distinct_base_RGB_frames": 127,
+      "distinct_reported_actor_states": 218,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S25",
+      "frames": 218,
+      "phase_labels": {
+        "anticipation": 37,
+        "action": 76,
+        "contact": 40,
+        "consequence": 39,
+        "settle": 26
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:reach": 144,
+        "f:reach": 132,
+        "f:turn": 12,
+        "m:walk": 32,
+        "f:walk": 32,
+        "m:stop": 12,
+        "f:stop": 12,
+        "m:step_down": 30,
+        "f:step_down": 30
+      },
+      "actor_frames": 436,
+      "frames_with_actors": 218,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 434,
+      "measured_contact_pairs": 701,
+      "measured_hand_targets": 350,
+      "distinct_final_RGB_frames": 134,
+      "distinct_base_RGB_frames": 134,
+      "distinct_reported_actor_states": 118,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S26",
+      "frames": 218,
+      "phase_labels": {
+        "anticipation": 37,
+        "action": 77,
+        "contact": 39,
+        "consequence": 39,
+        "settle": 26
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:reach": 218,
+        "f:look_back": 218
+      },
+      "actor_frames": 436,
+      "frames_with_actors": 218,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 434,
+      "measured_contact_pairs": 868,
+      "measured_hand_targets": 654,
+      "distinct_final_RGB_frames": 69,
+      "distinct_base_RGB_frames": 69,
+      "distinct_reported_actor_states": 96,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S27",
+      "frames": 218,
+      "phase_labels": {
+        "anticipation": 37,
+        "action": 77,
+        "contact": 39,
+        "consequence": 39,
+        "settle": 26
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:UNREPORTED": 218,
+        "f:UNREPORTED": 218
+      },
+      "actor_frames": 436,
+      "frames_with_actors": 218,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 0,
+      "measured_contact_pairs": 0,
+      "measured_hand_targets": 436,
+      "distinct_final_RGB_frames": 56,
+      "distinct_base_RGB_frames": 56,
+      "distinct_reported_actor_states": 92,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    },
+    {
+      "shot_id": "S28",
+      "frames": 120,
+      "phase_labels": {
+        "anticipation": 21,
+        "action": 42,
+        "contact": 21,
+        "consequence": 22,
+        "settle": 14
+      },
+      "actual_action_labels": {},
+      "actor_action_labels": {
+        "m:reach": 120,
+        "f:look_back": 120
+      },
+      "actor_frames": 240,
+      "frames_with_actors": 120,
+      "frames_without_actors": 0,
+      "measured_root_pairs": 238,
+      "measured_contact_pairs": 476,
+      "measured_hand_targets": 240,
+      "distinct_final_RGB_frames": 55,
+      "distinct_base_RGB_frames": 55,
+      "distinct_reported_actor_states": 41,
+      "limits": "RGB variation may be environmental; phase/action labels and actor states are metadata, not independent artistic proof."
+    }
+  ],
+  "transition_extra_samples": [
+    {
+      "index": 264,
+      "file": "render/p5-r1/shot-cache/S01/20fba68aea9f38d8/native/000264.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 265,
+      "file": "render/p5-r1/shot-cache/S01/20fba68aea9f38d8/native/000265.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 266,
+      "file": "render/p5-r1/shot-cache/S01/20fba68aea9f38d8/native/000266.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 267,
+      "file": "render/p5-r1/shot-cache/S01/20fba68aea9f38d8/native/000267.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 268,
+      "file": "render/p5-r1/shot-cache/S01/20fba68aea9f38d8/native/000268.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 269,
+      "file": "render/p5-r1/shot-cache/S02/4d86dbfa3165f478/native/000269.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 270,
+      "file": "render/p5-r1/shot-cache/S02/4d86dbfa3165f478/native/000270.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 271,
+      "file": "render/p5-r1/shot-cache/S02/4d86dbfa3165f478/native/000271.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 272,
+      "file": "render/p5-r1/shot-cache/S02/4d86dbfa3165f478/native/000272.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 273,
+      "file": "render/p5-r1/shot-cache/S02/4d86dbfa3165f478/native/000273.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 274,
+      "file": "render/p5-r1/shot-cache/S02/4d86dbfa3165f478/native/000274.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 482,
+      "file": "render/p5-r1/shot-cache/S02/4d86dbfa3165f478/native/000482.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 483,
+      "file": "render/p5-r1/shot-cache/S02/4d86dbfa3165f478/native/000483.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 484,
+      "file": "render/p5-r1/shot-cache/S02/4d86dbfa3165f478/native/000484.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 485,
+      "file": "render/p5-r1/shot-cache/S02/4d86dbfa3165f478/native/000485.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 486,
+      "file": "render/p5-r1/shot-cache/S02/4d86dbfa3165f478/native/000486.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 487,
+      "file": "render/p5-r1/shot-cache/S03/543fe0b5dbbf3f46/native/000487.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 488,
+      "file": "render/p5-r1/shot-cache/S03/543fe0b5dbbf3f46/native/000488.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 489,
+      "file": "render/p5-r1/shot-cache/S03/543fe0b5dbbf3f46/native/000489.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 490,
+      "file": "render/p5-r1/shot-cache/S03/543fe0b5dbbf3f46/native/000490.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 491,
+      "file": "render/p5-r1/shot-cache/S03/543fe0b5dbbf3f46/native/000491.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 492,
+      "file": "render/p5-r1/shot-cache/S03/543fe0b5dbbf3f46/native/000492.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 700,
+      "file": "render/p5-r1/shot-cache/S03/543fe0b5dbbf3f46/native/000700.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 701,
+      "file": "render/p5-r1/shot-cache/S03/543fe0b5dbbf3f46/native/000701.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 702,
+      "file": "render/p5-r1/shot-cache/S03/543fe0b5dbbf3f46/native/000702.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 703,
+      "file": "render/p5-r1/shot-cache/S03/543fe0b5dbbf3f46/native/000703.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 704,
+      "file": "render/p5-r1/shot-cache/S03/543fe0b5dbbf3f46/native/000704.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 705,
+      "file": "render/p5-r1/shot-cache/S04/a0a95b05694e21c0/native/000705.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 706,
+      "file": "render/p5-r1/shot-cache/S04/a0a95b05694e21c0/native/000706.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 707,
+      "file": "render/p5-r1/shot-cache/S04/a0a95b05694e21c0/native/000707.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 708,
+      "file": "render/p5-r1/shot-cache/S04/a0a95b05694e21c0/native/000708.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 709,
+      "file": "render/p5-r1/shot-cache/S04/a0a95b05694e21c0/native/000709.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 710,
+      "file": "render/p5-r1/shot-cache/S04/a0a95b05694e21c0/native/000710.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 918,
+      "file": "render/p5-r1/shot-cache/S04/a0a95b05694e21c0/native/000918.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 919,
+      "file": "render/p5-r1/shot-cache/S04/a0a95b05694e21c0/native/000919.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 920,
+      "file": "render/p5-r1/shot-cache/S04/a0a95b05694e21c0/native/000920.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 921,
+      "file": "render/p5-r1/shot-cache/S04/a0a95b05694e21c0/native/000921.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 922,
+      "file": "render/p5-r1/shot-cache/S04/a0a95b05694e21c0/native/000922.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 923,
+      "file": "render/p5-r1/shot-cache/S05/8d1c8f28bb79dda8/native/000923.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 924,
+      "file": "render/p5-r1/shot-cache/S05/8d1c8f28bb79dda8/native/000924.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 925,
+      "file": "render/p5-r1/shot-cache/S05/8d1c8f28bb79dda8/native/000925.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 926,
+      "file": "render/p5-r1/shot-cache/S05/8d1c8f28bb79dda8/native/000926.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 927,
+      "file": "render/p5-r1/shot-cache/S05/8d1c8f28bb79dda8/native/000927.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 928,
+      "file": "render/p5-r1/shot-cache/S05/8d1c8f28bb79dda8/native/000928.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1191,
+      "file": "render/p5-r1/shot-cache/S05/8d1c8f28bb79dda8/native/001191.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1192,
+      "file": "render/p5-r1/shot-cache/S05/8d1c8f28bb79dda8/native/001192.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1193,
+      "file": "render/p5-r1/shot-cache/S05/8d1c8f28bb79dda8/native/001193.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1194,
+      "file": "render/p5-r1/shot-cache/S05/8d1c8f28bb79dda8/native/001194.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1195,
+      "file": "render/p5-r1/shot-cache/S05/8d1c8f28bb79dda8/native/001195.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1196,
+      "file": "render/p5-r1/shot-cache/S06/ae6705ad323e0e4a/native/001196.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1197,
+      "file": "render/p5-r1/shot-cache/S06/ae6705ad323e0e4a/native/001197.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1198,
+      "file": "render/p5-r1/shot-cache/S06/ae6705ad323e0e4a/native/001198.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1199,
+      "file": "render/p5-r1/shot-cache/S06/ae6705ad323e0e4a/native/001199.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1200,
+      "file": "render/p5-r1/shot-cache/S06/ae6705ad323e0e4a/native/001200.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1201,
+      "file": "render/p5-r1/shot-cache/S06/ae6705ad323e0e4a/native/001201.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1409,
+      "file": "render/p5-r1/shot-cache/S06/ae6705ad323e0e4a/native/001409.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1410,
+      "file": "render/p5-r1/shot-cache/S06/ae6705ad323e0e4a/native/001410.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1411,
+      "file": "render/p5-r1/shot-cache/S06/ae6705ad323e0e4a/native/001411.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1412,
+      "file": "render/p5-r1/shot-cache/S06/ae6705ad323e0e4a/native/001412.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1413,
+      "file": "render/p5-r1/shot-cache/S06/ae6705ad323e0e4a/native/001413.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1414,
+      "file": "render/p5-r1/shot-cache/S07/688d9c726451ba7e/native/001414.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1415,
+      "file": "render/p5-r1/shot-cache/S07/688d9c726451ba7e/native/001415.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1416,
+      "file": "render/p5-r1/shot-cache/S07/688d9c726451ba7e/native/001416.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1417,
+      "file": "render/p5-r1/shot-cache/S07/688d9c726451ba7e/native/001417.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1418,
+      "file": "render/p5-r1/shot-cache/S07/688d9c726451ba7e/native/001418.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1419,
+      "file": "render/p5-r1/shot-cache/S07/688d9c726451ba7e/native/001419.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1641,
+      "file": "render/p5-r1/shot-cache/S07/688d9c726451ba7e/native/001641.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1642,
+      "file": "render/p5-r1/shot-cache/S07/688d9c726451ba7e/native/001642.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1643,
+      "file": "render/p5-r1/shot-cache/S07/688d9c726451ba7e/native/001643.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1644,
+      "file": "render/p5-r1/shot-cache/S07/688d9c726451ba7e/native/001644.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1645,
+      "file": "render/p5-r1/shot-cache/S07/688d9c726451ba7e/native/001645.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1646,
+      "file": "render/p5-r1/shot-cache/S08/6a9a6e3d396efbd8/native/001646.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1647,
+      "file": "render/p5-r1/shot-cache/S08/6a9a6e3d396efbd8/native/001647.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1648,
+      "file": "render/p5-r1/shot-cache/S08/6a9a6e3d396efbd8/native/001648.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1649,
+      "file": "render/p5-r1/shot-cache/S08/6a9a6e3d396efbd8/native/001649.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1650,
+      "file": "render/p5-r1/shot-cache/S08/6a9a6e3d396efbd8/native/001650.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1651,
+      "file": "render/p5-r1/shot-cache/S08/6a9a6e3d396efbd8/native/001651.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1845,
+      "file": "render/p5-r1/shot-cache/S08/6a9a6e3d396efbd8/native/001845.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1846,
+      "file": "render/p5-r1/shot-cache/S08/6a9a6e3d396efbd8/native/001846.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1847,
+      "file": "render/p5-r1/shot-cache/S08/6a9a6e3d396efbd8/native/001847.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1848,
+      "file": "render/p5-r1/shot-cache/S08/6a9a6e3d396efbd8/native/001848.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1849,
+      "file": "render/p5-r1/shot-cache/S08/6a9a6e3d396efbd8/native/001849.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1850,
+      "file": "render/p5-r1/shot-cache/S09/caf9cd039f17bcb2/native/001850.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1851,
+      "file": "render/p5-r1/shot-cache/S09/caf9cd039f17bcb2/native/001851.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1852,
+      "file": "render/p5-r1/shot-cache/S09/caf9cd039f17bcb2/native/001852.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1853,
+      "file": "render/p5-r1/shot-cache/S09/caf9cd039f17bcb2/native/001853.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1854,
+      "file": "render/p5-r1/shot-cache/S09/caf9cd039f17bcb2/native/001854.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 1855,
+      "file": "render/p5-r1/shot-cache/S09/caf9cd039f17bcb2/native/001855.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2077,
+      "file": "render/p5-r1/shot-cache/S09/caf9cd039f17bcb2/native/002077.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2078,
+      "file": "render/p5-r1/shot-cache/S09/caf9cd039f17bcb2/native/002078.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2079,
+      "file": "render/p5-r1/shot-cache/S09/caf9cd039f17bcb2/native/002079.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2080,
+      "file": "render/p5-r1/shot-cache/S09/caf9cd039f17bcb2/native/002080.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2081,
+      "file": "render/p5-r1/shot-cache/S09/caf9cd039f17bcb2/native/002081.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2082,
+      "file": "render/p5-r1/shot-cache/S10/3b977805418572a8/native/002082.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2083,
+      "file": "render/p5-r1/shot-cache/S10/3b977805418572a8/native/002083.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2084,
+      "file": "render/p5-r1/shot-cache/S10/3b977805418572a8/native/002084.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2085,
+      "file": "render/p5-r1/shot-cache/S10/3b977805418572a8/native/002085.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2086,
+      "file": "render/p5-r1/shot-cache/S10/3b977805418572a8/native/002086.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2087,
+      "file": "render/p5-r1/shot-cache/S10/3b977805418572a8/native/002087.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2282,
+      "file": "render/p5-r1/shot-cache/S10/3b977805418572a8/native/002282.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2283,
+      "file": "render/p5-r1/shot-cache/S10/3b977805418572a8/native/002283.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2284,
+      "file": "render/p5-r1/shot-cache/S10/3b977805418572a8/native/002284.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2285,
+      "file": "render/p5-r1/shot-cache/S10/3b977805418572a8/native/002285.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2286,
+      "file": "render/p5-r1/shot-cache/S10/3b977805418572a8/native/002286.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2287,
+      "file": "render/p5-r1/shot-cache/S11/123f4541a3eeb11e/native/002287.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2288,
+      "file": "render/p5-r1/shot-cache/S11/123f4541a3eeb11e/native/002288.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2289,
+      "file": "render/p5-r1/shot-cache/S11/123f4541a3eeb11e/native/002289.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2290,
+      "file": "render/p5-r1/shot-cache/S11/123f4541a3eeb11e/native/002290.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2291,
+      "file": "render/p5-r1/shot-cache/S11/123f4541a3eeb11e/native/002291.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2292,
+      "file": "render/p5-r1/shot-cache/S11/123f4541a3eeb11e/native/002292.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2500,
+      "file": "render/p5-r1/shot-cache/S11/123f4541a3eeb11e/native/002500.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2501,
+      "file": "render/p5-r1/shot-cache/S11/123f4541a3eeb11e/native/002501.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2502,
+      "file": "render/p5-r1/shot-cache/S11/123f4541a3eeb11e/native/002502.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2503,
+      "file": "render/p5-r1/shot-cache/S11/123f4541a3eeb11e/native/002503.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2504,
+      "file": "render/p5-r1/shot-cache/S11/123f4541a3eeb11e/native/002504.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2505,
+      "file": "render/p5-r1/shot-cache/S12/6b4df626552f144b/native/002505.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2506,
+      "file": "render/p5-r1/shot-cache/S12/6b4df626552f144b/native/002506.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2507,
+      "file": "render/p5-r1/shot-cache/S12/6b4df626552f144b/native/002507.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2508,
+      "file": "render/p5-r1/shot-cache/S12/6b4df626552f144b/native/002508.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2509,
+      "file": "render/p5-r1/shot-cache/S12/6b4df626552f144b/native/002509.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2510,
+      "file": "render/p5-r1/shot-cache/S12/6b4df626552f144b/native/002510.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2718,
+      "file": "render/p5-r1/shot-cache/S12/6b4df626552f144b/native/002718.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2719,
+      "file": "render/p5-r1/shot-cache/S12/6b4df626552f144b/native/002719.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2720,
+      "file": "render/p5-r1/shot-cache/S12/6b4df626552f144b/native/002720.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2721,
+      "file": "render/p5-r1/shot-cache/S12/6b4df626552f144b/native/002721.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2722,
+      "file": "render/p5-r1/shot-cache/S12/6b4df626552f144b/native/002722.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2723,
+      "file": "render/p5-r1/shot-cache/S13/1fa6558e587e10d7/native/002723.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2724,
+      "file": "render/p5-r1/shot-cache/S13/1fa6558e587e10d7/native/002724.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2725,
+      "file": "render/p5-r1/shot-cache/S13/1fa6558e587e10d7/native/002725.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2726,
+      "file": "render/p5-r1/shot-cache/S13/1fa6558e587e10d7/native/002726.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2727,
+      "file": "render/p5-r1/shot-cache/S13/1fa6558e587e10d7/native/002727.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2728,
+      "file": "render/p5-r1/shot-cache/S13/1fa6558e587e10d7/native/002728.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2991,
+      "file": "render/p5-r1/shot-cache/S13/1fa6558e587e10d7/native/002991.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2992,
+      "file": "render/p5-r1/shot-cache/S13/1fa6558e587e10d7/native/002992.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2993,
+      "file": "render/p5-r1/shot-cache/S13/1fa6558e587e10d7/native/002993.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2994,
+      "file": "render/p5-r1/shot-cache/S13/1fa6558e587e10d7/native/002994.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2995,
+      "file": "render/p5-r1/shot-cache/S13/1fa6558e587e10d7/native/002995.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2996,
+      "file": "render/p5-r1/shot-cache/S14/48c78314b2286fb8/native/002996.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2997,
+      "file": "render/p5-r1/shot-cache/S14/48c78314b2286fb8/native/002997.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2998,
+      "file": "render/p5-r1/shot-cache/S14/48c78314b2286fb8/native/002998.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 2999,
+      "file": "render/p5-r1/shot-cache/S14/48c78314b2286fb8/native/002999.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3000,
+      "file": "render/p5-r1/shot-cache/S14/48c78314b2286fb8/native/003000.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3001,
+      "file": "render/p5-r1/shot-cache/S14/48c78314b2286fb8/native/003001.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3182,
+      "file": "render/p5-r1/shot-cache/S14/48c78314b2286fb8/native/003182.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3183,
+      "file": "render/p5-r1/shot-cache/S14/48c78314b2286fb8/native/003183.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3184,
+      "file": "render/p5-r1/shot-cache/S14/48c78314b2286fb8/native/003184.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3185,
+      "file": "render/p5-r1/shot-cache/S14/48c78314b2286fb8/native/003185.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3186,
+      "file": "render/p5-r1/shot-cache/S14/48c78314b2286fb8/native/003186.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3187,
+      "file": "render/p5-r1/shot-cache/S15/9164927fe9a85cf8/native/003187.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3188,
+      "file": "render/p5-r1/shot-cache/S15/9164927fe9a85cf8/native/003188.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3189,
+      "file": "render/p5-r1/shot-cache/S15/9164927fe9a85cf8/native/003189.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3190,
+      "file": "render/p5-r1/shot-cache/S15/9164927fe9a85cf8/native/003190.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3191,
+      "file": "render/p5-r1/shot-cache/S15/9164927fe9a85cf8/native/003191.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3192,
+      "file": "render/p5-r1/shot-cache/S15/9164927fe9a85cf8/native/003192.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3373,
+      "file": "render/p5-r1/shot-cache/S15/9164927fe9a85cf8/native/003373.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3374,
+      "file": "render/p5-r1/shot-cache/S15/9164927fe9a85cf8/native/003374.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3375,
+      "file": "render/p5-r1/shot-cache/S15/9164927fe9a85cf8/native/003375.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3376,
+      "file": "render/p5-r1/shot-cache/S15/9164927fe9a85cf8/native/003376.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3377,
+      "file": "render/p5-r1/shot-cache/S15/9164927fe9a85cf8/native/003377.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3378,
+      "file": "render/p5-r1/shot-cache/S16/7acfba934878c9eb/native/003378.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3379,
+      "file": "render/p5-r1/shot-cache/S16/7acfba934878c9eb/native/003379.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3380,
+      "file": "render/p5-r1/shot-cache/S16/7acfba934878c9eb/native/003380.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3381,
+      "file": "render/p5-r1/shot-cache/S16/7acfba934878c9eb/native/003381.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3382,
+      "file": "render/p5-r1/shot-cache/S16/7acfba934878c9eb/native/003382.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3383,
+      "file": "render/p5-r1/shot-cache/S16/7acfba934878c9eb/native/003383.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3591,
+      "file": "render/p5-r1/shot-cache/S16/7acfba934878c9eb/native/003591.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3592,
+      "file": "render/p5-r1/shot-cache/S16/7acfba934878c9eb/native/003592.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3593,
+      "file": "render/p5-r1/shot-cache/S16/7acfba934878c9eb/native/003593.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3594,
+      "file": "render/p5-r1/shot-cache/S16/7acfba934878c9eb/native/003594.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3595,
+      "file": "render/p5-r1/shot-cache/S16/7acfba934878c9eb/native/003595.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3596,
+      "file": "render/p5-r1/shot-cache/S17/39fb1c337055ee42/native/003596.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3597,
+      "file": "render/p5-r1/shot-cache/S17/39fb1c337055ee42/native/003597.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3598,
+      "file": "render/p5-r1/shot-cache/S17/39fb1c337055ee42/native/003598.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3599,
+      "file": "render/p5-r1/shot-cache/S17/39fb1c337055ee42/native/003599.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3600,
+      "file": "render/p5-r1/shot-cache/S17/39fb1c337055ee42/native/003600.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3601,
+      "file": "render/p5-r1/shot-cache/S17/39fb1c337055ee42/native/003601.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3823,
+      "file": "render/p5-r1/shot-cache/S17/39fb1c337055ee42/native/003823.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3824,
+      "file": "render/p5-r1/shot-cache/S17/39fb1c337055ee42/native/003824.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3825,
+      "file": "render/p5-r1/shot-cache/S17/39fb1c337055ee42/native/003825.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3826,
+      "file": "render/p5-r1/shot-cache/S17/39fb1c337055ee42/native/003826.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3827,
+      "file": "render/p5-r1/shot-cache/S17/39fb1c337055ee42/native/003827.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3828,
+      "file": "render/p5-r1/shot-cache/S18/d8c217979f11e259/native/003828.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3829,
+      "file": "render/p5-r1/shot-cache/S18/d8c217979f11e259/native/003829.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3830,
+      "file": "render/p5-r1/shot-cache/S18/d8c217979f11e259/native/003830.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3831,
+      "file": "render/p5-r1/shot-cache/S18/d8c217979f11e259/native/003831.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3832,
+      "file": "render/p5-r1/shot-cache/S18/d8c217979f11e259/native/003832.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 3833,
+      "file": "render/p5-r1/shot-cache/S18/d8c217979f11e259/native/003833.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4027,
+      "file": "render/p5-r1/shot-cache/S18/d8c217979f11e259/native/004027.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4028,
+      "file": "render/p5-r1/shot-cache/S18/d8c217979f11e259/native/004028.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4029,
+      "file": "render/p5-r1/shot-cache/S18/d8c217979f11e259/native/004029.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4030,
+      "file": "render/p5-r1/shot-cache/S18/d8c217979f11e259/native/004030.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4031,
+      "file": "render/p5-r1/shot-cache/S18/d8c217979f11e259/native/004031.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4032,
+      "file": "render/p5-r1/shot-cache/S19/0d005d37fdd02926/native/004032.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4033,
+      "file": "render/p5-r1/shot-cache/S19/0d005d37fdd02926/native/004033.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4034,
+      "file": "render/p5-r1/shot-cache/S19/0d005d37fdd02926/native/004034.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4035,
+      "file": "render/p5-r1/shot-cache/S19/0d005d37fdd02926/native/004035.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4036,
+      "file": "render/p5-r1/shot-cache/S19/0d005d37fdd02926/native/004036.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4037,
+      "file": "render/p5-r1/shot-cache/S19/0d005d37fdd02926/native/004037.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4245,
+      "file": "render/p5-r1/shot-cache/S19/0d005d37fdd02926/native/004245.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4246,
+      "file": "render/p5-r1/shot-cache/S19/0d005d37fdd02926/native/004246.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4247,
+      "file": "render/p5-r1/shot-cache/S19/0d005d37fdd02926/native/004247.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4248,
+      "file": "render/p5-r1/shot-cache/S19/0d005d37fdd02926/native/004248.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4249,
+      "file": "render/p5-r1/shot-cache/S19/0d005d37fdd02926/native/004249.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4250,
+      "file": "render/p5-r1/shot-cache/S20/d29d428f4ca8e77b/native/004250.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4251,
+      "file": "render/p5-r1/shot-cache/S20/d29d428f4ca8e77b/native/004251.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4252,
+      "file": "render/p5-r1/shot-cache/S20/d29d428f4ca8e77b/native/004252.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4253,
+      "file": "render/p5-r1/shot-cache/S20/d29d428f4ca8e77b/native/004253.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4254,
+      "file": "render/p5-r1/shot-cache/S20/d29d428f4ca8e77b/native/004254.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4255,
+      "file": "render/p5-r1/shot-cache/S20/d29d428f4ca8e77b/native/004255.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4464,
+      "file": "render/p5-r1/shot-cache/S20/d29d428f4ca8e77b/native/004464.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4465,
+      "file": "render/p5-r1/shot-cache/S20/d29d428f4ca8e77b/native/004465.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4466,
+      "file": "render/p5-r1/shot-cache/S20/d29d428f4ca8e77b/native/004466.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4467,
+      "file": "render/p5-r1/shot-cache/S20/d29d428f4ca8e77b/native/004467.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4468,
+      "file": "render/p5-r1/shot-cache/S20/d29d428f4ca8e77b/native/004468.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4469,
+      "file": "render/p5-r1/shot-cache/S21/017cb53a33d59dfb/native/004469.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4470,
+      "file": "render/p5-r1/shot-cache/S21/017cb53a33d59dfb/native/004470.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4471,
+      "file": "render/p5-r1/shot-cache/S21/017cb53a33d59dfb/native/004471.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4472,
+      "file": "render/p5-r1/shot-cache/S21/017cb53a33d59dfb/native/004472.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4473,
+      "file": "render/p5-r1/shot-cache/S21/017cb53a33d59dfb/native/004473.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4474,
+      "file": "render/p5-r1/shot-cache/S21/017cb53a33d59dfb/native/004474.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4736,
+      "file": "render/p5-r1/shot-cache/S21/017cb53a33d59dfb/native/004736.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4737,
+      "file": "render/p5-r1/shot-cache/S21/017cb53a33d59dfb/native/004737.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4738,
+      "file": "render/p5-r1/shot-cache/S21/017cb53a33d59dfb/native/004738.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4739,
+      "file": "render/p5-r1/shot-cache/S21/017cb53a33d59dfb/native/004739.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4740,
+      "file": "render/p5-r1/shot-cache/S21/017cb53a33d59dfb/native/004740.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4741,
+      "file": "render/p5-r1/shot-cache/S22/e7ab857206825878/native/004741.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4742,
+      "file": "render/p5-r1/shot-cache/S22/e7ab857206825878/native/004742.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4743,
+      "file": "render/p5-r1/shot-cache/S22/e7ab857206825878/native/004743.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4744,
+      "file": "render/p5-r1/shot-cache/S22/e7ab857206825878/native/004744.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4745,
+      "file": "render/p5-r1/shot-cache/S22/e7ab857206825878/native/004745.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4746,
+      "file": "render/p5-r1/shot-cache/S22/e7ab857206825878/native/004746.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4955,
+      "file": "render/p5-r1/shot-cache/S22/e7ab857206825878/native/004955.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4956,
+      "file": "render/p5-r1/shot-cache/S22/e7ab857206825878/native/004956.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4957,
+      "file": "render/p5-r1/shot-cache/S22/e7ab857206825878/native/004957.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4958,
+      "file": "render/p5-r1/shot-cache/S22/e7ab857206825878/native/004958.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4959,
+      "file": "render/p5-r1/shot-cache/S22/e7ab857206825878/native/004959.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4960,
+      "file": "render/p5-r1/shot-cache/S23/c4cb0d0ea1ebe69c/native/004960.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4961,
+      "file": "render/p5-r1/shot-cache/S23/c4cb0d0ea1ebe69c/native/004961.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4962,
+      "file": "render/p5-r1/shot-cache/S23/c4cb0d0ea1ebe69c/native/004962.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4963,
+      "file": "render/p5-r1/shot-cache/S23/c4cb0d0ea1ebe69c/native/004963.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4964,
+      "file": "render/p5-r1/shot-cache/S23/c4cb0d0ea1ebe69c/native/004964.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 4965,
+      "file": "render/p5-r1/shot-cache/S23/c4cb0d0ea1ebe69c/native/004965.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5173,
+      "file": "render/p5-r1/shot-cache/S23/c4cb0d0ea1ebe69c/native/005173.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5174,
+      "file": "render/p5-r1/shot-cache/S23/c4cb0d0ea1ebe69c/native/005174.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5175,
+      "file": "render/p5-r1/shot-cache/S23/c4cb0d0ea1ebe69c/native/005175.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5176,
+      "file": "render/p5-r1/shot-cache/S23/c4cb0d0ea1ebe69c/native/005176.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5177,
+      "file": "render/p5-r1/shot-cache/S23/c4cb0d0ea1ebe69c/native/005177.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5178,
+      "file": "render/p5-r1/shot-cache/S24/0fa5323430ee7ef3/native/005178.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5179,
+      "file": "render/p5-r1/shot-cache/S24/0fa5323430ee7ef3/native/005179.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5180,
+      "file": "render/p5-r1/shot-cache/S24/0fa5323430ee7ef3/native/005180.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5181,
+      "file": "render/p5-r1/shot-cache/S24/0fa5323430ee7ef3/native/005181.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5182,
+      "file": "render/p5-r1/shot-cache/S24/0fa5323430ee7ef3/native/005182.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5183,
+      "file": "render/p5-r1/shot-cache/S24/0fa5323430ee7ef3/native/005183.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5391,
+      "file": "render/p5-r1/shot-cache/S24/0fa5323430ee7ef3/native/005391.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5392,
+      "file": "render/p5-r1/shot-cache/S24/0fa5323430ee7ef3/native/005392.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5393,
+      "file": "render/p5-r1/shot-cache/S24/0fa5323430ee7ef3/native/005393.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5394,
+      "file": "render/p5-r1/shot-cache/S24/0fa5323430ee7ef3/native/005394.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5395,
+      "file": "render/p5-r1/shot-cache/S24/0fa5323430ee7ef3/native/005395.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5396,
+      "file": "render/p5-r1/shot-cache/S25/a7815659013586f0/native/005396.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5397,
+      "file": "render/p5-r1/shot-cache/S25/a7815659013586f0/native/005397.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5398,
+      "file": "render/p5-r1/shot-cache/S25/a7815659013586f0/native/005398.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5399,
+      "file": "render/p5-r1/shot-cache/S25/a7815659013586f0/native/005399.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5400,
+      "file": "render/p5-r1/shot-cache/S25/a7815659013586f0/native/005400.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5401,
+      "file": "render/p5-r1/shot-cache/S25/a7815659013586f0/native/005401.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5609,
+      "file": "render/p5-r1/shot-cache/S25/a7815659013586f0/native/005609.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5610,
+      "file": "render/p5-r1/shot-cache/S25/a7815659013586f0/native/005610.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5611,
+      "file": "render/p5-r1/shot-cache/S25/a7815659013586f0/native/005611.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5612,
+      "file": "render/p5-r1/shot-cache/S25/a7815659013586f0/native/005612.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5613,
+      "file": "render/p5-r1/shot-cache/S25/a7815659013586f0/native/005613.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5614,
+      "file": "render/p5-r1/shot-cache/S26/573cd1db1833e696/native/005614.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5615,
+      "file": "render/p5-r1/shot-cache/S26/573cd1db1833e696/native/005615.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5616,
+      "file": "render/p5-r1/shot-cache/S26/573cd1db1833e696/native/005616.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5617,
+      "file": "render/p5-r1/shot-cache/S26/573cd1db1833e696/native/005617.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5618,
+      "file": "render/p5-r1/shot-cache/S26/573cd1db1833e696/native/005618.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5619,
+      "file": "render/p5-r1/shot-cache/S26/573cd1db1833e696/native/005619.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5827,
+      "file": "render/p5-r1/shot-cache/S26/573cd1db1833e696/native/005827.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5828,
+      "file": "render/p5-r1/shot-cache/S26/573cd1db1833e696/native/005828.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5829,
+      "file": "render/p5-r1/shot-cache/S26/573cd1db1833e696/native/005829.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5830,
+      "file": "render/p5-r1/shot-cache/S26/573cd1db1833e696/native/005830.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5831,
+      "file": "render/p5-r1/shot-cache/S26/573cd1db1833e696/native/005831.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5832,
+      "file": "render/p5-r1/shot-cache/S27/7f13cf12686c2dc8/native/005832.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5833,
+      "file": "render/p5-r1/shot-cache/S27/7f13cf12686c2dc8/native/005833.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5834,
+      "file": "render/p5-r1/shot-cache/S27/7f13cf12686c2dc8/native/005834.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5835,
+      "file": "render/p5-r1/shot-cache/S27/7f13cf12686c2dc8/native/005835.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5836,
+      "file": "render/p5-r1/shot-cache/S27/7f13cf12686c2dc8/native/005836.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 5837,
+      "file": "render/p5-r1/shot-cache/S27/7f13cf12686c2dc8/native/005837.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 6045,
+      "file": "render/p5-r1/shot-cache/S27/7f13cf12686c2dc8/native/006045.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 6046,
+      "file": "render/p5-r1/shot-cache/S27/7f13cf12686c2dc8/native/006046.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 6047,
+      "file": "render/p5-r1/shot-cache/S27/7f13cf12686c2dc8/native/006047.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 6048,
+      "file": "render/p5-r1/shot-cache/S27/7f13cf12686c2dc8/native/006048.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 6049,
+      "file": "render/p5-r1/shot-cache/S27/7f13cf12686c2dc8/native/006049.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 6050,
+      "file": "render/p5-r1/shot-cache/S28/3d305edb179e3d02/native/006050.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 6051,
+      "file": "render/p5-r1/shot-cache/S28/3d305edb179e3d02/native/006051.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 6052,
+      "file": "render/p5-r1/shot-cache/S28/3d305edb179e3d02/native/006052.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 6053,
+      "file": "render/p5-r1/shot-cache/S28/3d305edb179e3d02/native/006053.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 6054,
+      "file": "render/p5-r1/shot-cache/S28/3d305edb179e3d02/native/006054.png",
+      "included_in_color_proportions": false
+    },
+    {
+      "index": 6055,
+      "file": "render/p5-r1/shot-cache/S28/3d305edb179e3d02/native/006055.png",
+      "included_in_color_proportions": false
+    }
+  ],
+  "color_summary": {
+    "created_utc": "2026-11-05T13:34:00.009955+00:00",
+    "source": "Actual final native PNG frames, subtitles included; pre-H264",
+    "method": "P1 HSV rule on full 384x216 picture; PIL HSV 8-bit. Warm H<=70 or H>=330; cool 150<=H<=300; S weighting where V>0.08; dominant iff share>=0.5 and lead>=0.1. Bright iff full-frame mean V>0.45, not perceptual luminance.",
+    "sample_rule": "Exactly index=15*k, 30fps. Transition extra samples excluded from color proportions.",
+    "sample_count": 412,
+    "expected_sample_count": 412,
+    "warm_dominant_pct": 38.592233009708735,
+    "cool_dominant_pct": 31.067961165048544,
+    "mixed_pct": 30.339805825242717,
+    "bright_meanV_above045_pct": 91.99029126213593,
+    "mean_v": 0.6105795288724271,
+    "mean_s": 0.23153968946573444,
+    "targets": {
+      "warm_pct_min": 30,
+      "cool_pct_max": 55,
+      "bright_pct_min": 30
+    }
+  },
+  "gate3_approved": false,
+  "limits": [
+    "Missing actor feet or target fields are explicitly unmeasured; measured checks apply only to observed pairs/targets",
+    "Actor/phase labels do not establish natural movement or narrative readability",
+    "A detected jump or long hold is reported without asserting an exception is reasonable",
+    "Palette measured before lossy video encoding; media codec/audio checks are separate"
+  ]
+}

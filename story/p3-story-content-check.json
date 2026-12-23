@@ -1,0 +1,21 @@
+{
+  "scope": "P3 content/metadata consistency after requested micro-revisions; no human visual or motion certification",
+  "all_pass": true,
+  "checks": {
+    "all_required_shot_fields": true,
+    "pure_wordless_shots_have_no_lyric_ids": true,
+    "all25_line_ids_valid": true,
+    "all28_shots_are_proposals": true,
+    "all_shots_have_causal_node": true,
+    "S01_layout_matches_titleA": true,
+    "S01_no_chemical_redevelopment": true,
+    "S04_explicit_camera_handover": true,
+    "S08_no_phantom_camera": true,
+    "no_full_lyric_lines_in_story": true
+  },
+  "lyric_leaks": [],
+  "story_data_sha256": "260e93ab49948b141264aa1cc340d5f3dfb2e8e5e77b9ac7a79b1ddc47c09320",
+  "shot_count": 28,
+  "end": 205.662041,
+  "gate1_approved": false
+}

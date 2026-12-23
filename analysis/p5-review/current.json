@@ -1,0 +1,7 @@
+{
+  "revision": "p5-r1-media-r2",
+  "media": "analysis/p5-review/r2/media-qa.json",
+  "motion": "analysis/p5-review/motion.json",
+  "environment": "analysis/p5-review/environment.json",
+  "review_manifest": "analysis/p5-review/review-manifest.json"
+}

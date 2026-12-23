@@ -1,0 +1,27 @@
+{
+  "all_pass": true,
+  "checks": {
+    "full_duration_6170_over30": true,
+    "chapters28": true,
+    "actual_shot_images28": true,
+    "real_full_movie_playback": true,
+    "level_switch_keeps_position": true,
+    "chapter_seeks_to_real_time": true,
+    "contact_page_switch": true,
+    "all_current_images_load": true,
+    "contact_zoom_opens": true,
+    "contact_zoom_closes": true,
+    "movie_range206": true,
+    "independent_srt_available": true,
+    "path_escape_rejected": true,
+    "approval_write_rejected": true,
+    "stage5_gate3_boundary": true,
+    "no_user_approval_written": true,
+    "mobile_no_horizontal_overflow": true,
+    "no_javascript_errors": true,
+    "no_unexpected_http_failure": true
+  },
+  "errors": [],
+  "http_failures": [],
+  "scope": "Actual local GATE-3 review page and media interactions; no user acceptance or writes"
+}

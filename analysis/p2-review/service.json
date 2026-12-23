@@ -1,0 +1,9 @@
+{
+  "url": "http://127.0.0.1:8775/",
+  "bind": "127.0.0.1",
+  "listener_pid": 57560,
+  "launcher_pid": 42652,
+  "purpose": "GATE-L local listening review only",
+  "root": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版",
+  "not_a_production_render": true
+}

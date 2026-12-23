@@ -1,0 +1,829 @@
+{
+  "created_utc": "2026-11-04T06:27:49.940352+00:00",
+  "client_date": "2026-11-04",
+  "scope": "P3 creative/static submission checks, user GATE-L preservation, browser and original-source protection. No artistic or animation approval.",
+  "all_pass": true,
+  "checks": {
+    "gate_L_explicitly_approved_and_current_P3": true,
+    "all25_lines239_chars_retained": true,
+    "approved_TXT_SRT_bytes_unchanged": true,
+    "approved_timing_values_unchanged": true,
+    "all239_events_approved_by_user_reference": true,
+    "four_directions_eight_reasoned_scores": true,
+    "new_direction_D_recommended_not_approved": true,
+    "archive_has_other_three_directions": true,
+    "twelve_concrete_causal_nodes": true,
+    "twentyeight_contiguous_shots_full_duration": true,
+    "every_shot_required_fields_and_reading": true,
+    "five_sizes_no_unexplained_run_over3": true,
+    "eight_scenes_three_layers_motion_plans": true,
+    "all25_line_ids_covered_and_wordless_empty": true,
+    "repeat_has_different_action_and_time_view": true,
+    "80_studies_all_manifest_and_palette_checks": true,
+    "26_indexed_original_assets_binary_transparency": true,
+    "two_characters_three_views_eight_poses": true,
+    "title2x4_actual_native_files": true,
+    "subtitles3x4_actual_native_files": true,
+    "independent_photo_and_three_narrative_states_exist": true,
+    "ten_section_colour_script_covers_song": true,
+    "96_master_colours_no_duplicates": true,
+    "browser19_checks_pass_no_user_writes": true,
+    "font_original_sha_and_licenses_present": true,
+    "font_expanded_report_present": true,
+    "old883_files_unchanged": true,
+    "three_protected_inputs_unchanged": true,
+    "all6_root_docs_and_P2_history_preserved": true,
+    "no_P4_video_or_final_film": true,
+    "gate1_submitted_unapproved_gate2_gate3_unapproved": true,
+    "gate1_no_implicit_grid_or_story_lock": true,
+    "current_server_story_matches_disk": true,
+    "approved_lyric_history_page_frozen": true,
+    "final_visual_review_records_scope": true,
+    "no_full_lyric_lines_in_P3_documents_metadata_code": true
+  },
+  "lyric_storage_leaks": [],
+  "protected_inputs": [
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\song.mp3",
+      "sha256": "8c367351da736ce4037ce81053903ba564c1f299190d69d0dafd929906db98a1",
+      "matches_P0": true
+    },
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\cankao.mp4",
+      "sha256": "038373b4279774e0b86731f6b118e51572e558bd97992c95c97612feb7ef6729",
+      "matches_P0": true
+    },
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\lyrics_sheet.png",
+      "sha256": "019970e9fe3fc556f0b1706defc9ba14ec4eaee276f70a7f011fb42787094578",
+      "matches_P0": true
+    }
+  ],
+  "old_files": 883,
+  "png_checks": [
+    {
+      "path": "art/p3-r1/characters/character-sheet-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/characters/character-sheet.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/characters/f-closeup-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/characters/f-closeup.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/characters/m-closeup-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/characters/m-closeup.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/colour-script-timed.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/colour-script.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/grid-A-384-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/grid-A-384.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/grid-B-480-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/grid-B-480.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/keyframes/climax-bridge-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/keyframes/climax-bridge.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/keyframes/ending-roof-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/keyframes/ending-roof.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/keyframes/first-bridge-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/keyframes/first-bridge.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/props/watermarked-photo-closeup-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/props/watermarked-photo-closeup.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/bridge-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/bridge.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/darkroom-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/darkroom.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/front-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/front.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/riverside-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/riverside.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/roof-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/roof.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/shelter-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/shelter.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/stairwell-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/stairwell.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/studio-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/scenes/studio.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/bright-chorus-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/bright-chorus.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/bright-memory-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/bright-memory.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/bright-verse-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/bright-verse.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/cool-chorus-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/cool-chorus.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/cool-memory-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/cool-memory.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/cool-verse-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/cool-verse.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/dark-chorus-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/dark-chorus.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/dark-memory-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/dark-memory.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/dark-verse-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/dark-verse.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/warm-chorus-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/warm-chorus.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/warm-memory-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/warm-memory.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/warm-verse-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/subtitles/warm-verse.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/bright-A-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/bright-A.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/bright-B-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/bright-B.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/cool-A-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/cool-A.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/cool-B-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/cool-B.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/dark-A-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/dark-A.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/dark-B-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/dark-B.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/title-A-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/title-A.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/title-B-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/title-B.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/warm-A-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/warm-A.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/warm-B-1080.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    },
+    {
+      "path": "art/p3-r1/titles/warm-B.png",
+      "matches_manifest": true,
+      "palette_ok": true,
+      "nearest_pair_ok": true
+    }
+  ],
+  "indexed_asset_checks": [
+    {
+      "path": "assets/characters/f-back.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/f-front.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/f-pose-calm.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/f-pose-hold.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/f-pose-listen.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/f-pose-reach.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/f-pose-sad.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/f-pose-smile.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/f-pose-surprise.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/f-pose-tear.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/f-side.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/m-back.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/m-front.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/m-pose-calm.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/m-pose-hold.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/m-pose-listen.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/m-pose-reach.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/m-pose-sad.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/m-pose-smile.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/m-pose-surprise.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/m-pose-tear.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/characters/m-side.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/props/camera.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/props/old-photo-closeup.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/titles/title-A.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    },
+    {
+      "path": "assets/titles/title-B.png",
+      "indexed": true,
+      "binary_alpha": true,
+      "palette_ok": true
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "PROJECT_STATUS.md",
+      "sha256": "1aaa485387fcc1a231d3ac197451d695be2f646c00b90bd8e5b13ae3bed55189",
+      "bytes": 2730
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "ec3f29c996129e415f8bbed6ee4bde2de61482b5a1f0137a3e645e4093afa511",
+      "bytes": 5137
+    },
+    {
+      "path": "ART_DIRECTION.md",
+      "sha256": "b613f6f6c109326dfeca34bf29413a59886003eef92356839a3c6a96aebf8881",
+      "bytes": 4857
+    },
+    {
+      "path": "QUALITY_REPORT.md",
+      "sha256": "44c5cd0004aef1230650474ddae0e7a5ef88923c9c6d3e0b0cbf74c414f33f4a",
+      "bytes": 2969
+    },
+    {
+      "path": "README.md",
+      "sha256": "2499759765090477c332e4c44291296d0d972eed5759852e59bdfc692654206e",
+      "bytes": 1994
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "57e62670adb916794c1cdecc3a1d1bfa4e7e0018af8c53dec27e370e7b1c16b8",
+      "bytes": 4868
+    },
+    {
+      "path": "docs/stage-state.json",
+      "sha256": "b7b29178302da67c67ed3200893735668c78b73509a2c6d3c1342af320c07cfc",
+      "bytes": 1874
+    },
+    {
+      "path": "docs/p3-gate1-submission.json",
+      "sha256": "51b9dd5221ec65ab7e6a1a129cc7835120aee6baed93770544a9794e04c6bc48",
+      "bytes": 900
+    },
+    {
+      "path": "story/story-data.json",
+      "sha256": "ab48186b98f3da2c7f7ae802998f7423d528f0f74ca84e80b369126ce8541ab6",
+      "bytes": 123117
+    },
+    {
+      "path": "story/story.md",
+      "sha256": "74edcc391376f88ec4fc537a871536faa1c469b7a15740282bd9045646f2fb16",
+      "bytes": 14021
+    },
+    {
+      "path": "story/causal-chain.md",
+      "sha256": "2bbd581ce3972709f20e25c468438a6377da0d3d7dbd7ac6d20c1960c6044c28",
+      "bytes": 4173
+    },
+    {
+      "path": "story/continuity.md",
+      "sha256": "5cd0863da4e846b50286bd99d474db3f7903eb0d16bbe25fb4253b097c6f86c3",
+      "bytes": 21112
+    },
+    {
+      "path": "story/storyboard.md",
+      "sha256": "f3a06821d7bd2d12a95f2cdbbcb35b8a5c1d0aba66830e4ce358db4282c53e02",
+      "bytes": 46747
+    },
+    {
+      "path": "story/shot-list.md",
+      "sha256": "3d4f7c1c994b00d953dd90676cf13e0f420e181257cbe932ba75dc0a4a412adf",
+      "bytes": 6438
+    },
+    {
+      "path": "story/transition-plan.md",
+      "sha256": "d09dab6d9e58cfc8f1ebf10dfa575adcf00b4f42eabec93be0bb3bb913a1b947",
+      "bytes": 12090
+    },
+    {
+      "path": "assets/LICENSES.md",
+      "sha256": "8a93416b1075116eff74a0260eea751060ddf5962373ba419a6c182f6395722a",
+      "bytes": 4221
+    },
+    {
+      "path": "assets/p3-source-manifest.json",
+      "sha256": "1306e73d0ef2d10ac4d3a50bc4bcad888a689e411adec33f8ed496691aa4e793",
+      "bytes": 4886
+    },
+    {
+      "path": "scripts/p3_art.py",
+      "sha256": "779e539ac9436803e13c2e330a877555ec3135601f0fda338e1c680e9745c7a3",
+      "bytes": 37672
+    },
+    {
+      "path": "scripts/serve_gate1.py",
+      "sha256": "49cca35947f521a1ea54d859b2436a7555f3a52540c33a02b060b6b30e18e770",
+      "bytes": 2605
+    },
+    {
+      "path": "art/p3-r1/review/index.html",
+      "sha256": "93e287b4ce7cd856bcdf8bb3d7e18e1ea6bec3b73cf783fa153eab15ef374049",
+      "bytes": 19347
+    },
+    {
+      "path": "art/p3-r1/review/browser-qa.json",
+      "sha256": "e5ae63837dd6beff9beea19e25bb52da6e7d3715403829f4353072ca967073b0",
+      "bytes": 891
+    },
+    {
+      "path": "art/p3-r1/manifest.json",
+      "sha256": "c20b4dbc9f7a9357f5de2f24a3c0c79c4e8a0c5d40957b86d6e8836538f01d88",
+      "bytes": 22626
+    },
+    {
+      "path": "analysis/p3-gate-audit/final-visual-review.md",
+      "sha256": "83d511d41cf78522a4f1b4a5afc67ca471f2b26329ce5979fe8c6ee34c7c763e",
+      "bytes": 2290
+    }
+  ],
+  "gate1_approved": false,
+  "review_url": "http://127.0.0.1:8776/",
+  "remaining_P4_requirements": [
+    "Formal full-story keyframes/contact sheet",
+    "Character action strips and 30fps tests",
+    "15-30s representative animation and independent opening preview",
+    "Human silent-view reading and real motion/prop continuity verification"
+  ],
+  "documentation_amendment": "Clarified that final corrected-art review was by the root after initial independent review; technical checks unchanged. Updated quality-report digest."
+}

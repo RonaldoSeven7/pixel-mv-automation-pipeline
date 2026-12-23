@@ -1,0 +1,737 @@
+{
+  "revision": "q03-r2",
+  "lines": {
+    "L07": {
+      "characters": 13,
+      "grid": [
+        [
+          12,
+          3,
+          0.5
+        ],
+        [
+          12,
+          3.5,
+          0.5
+        ],
+        [
+          12,
+          4,
+          0.5
+        ],
+        [
+          12,
+          4.5,
+          0.5
+        ],
+        [
+          13,
+          1,
+          0.5
+        ],
+        [
+          13,
+          1.5,
+          0.5
+        ],
+        [
+          13,
+          2.5,
+          0.25
+        ],
+        [
+          13,
+          2.75,
+          0.25
+        ],
+        [
+          13,
+          3,
+          1
+        ],
+        [
+          13,
+          4,
+          0.5
+        ],
+        [
+          13,
+          4.5,
+          0.25
+        ],
+        [
+          13,
+          4.75,
+          0.5
+        ],
+        [
+          14,
+          1.25,
+          0.75
+        ]
+      ],
+      "events": [
+        {
+          "line_id": "L07",
+          "char_index": 0,
+          "bar": 12,
+          "beat": 3,
+          "duration_beats": 0.5,
+          "score_start": 47.1186,
+          "score_end": 47.57315,
+          "acoustic_start": 45.94,
+          "acoustic_end": 47.3,
+          "acoustic_probability": 0.7052952647209167,
+          "acoustic_delta_s": -1.1786,
+          "start": 47.1186,
+          "end": 47.57315,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review",
+            "user_text_first_pass_reconstruction_pending_listening"
+          ],
+          "approved": false,
+          "grid_position_origin": "first_pass_audio_reconstruction_for_user_text",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L07",
+          "char_index": 1,
+          "bar": 12,
+          "beat": 3.5,
+          "duration_beats": 0.5,
+          "score_start": 47.57315,
+          "score_end": 48.0277,
+          "acoustic_start": 47.3,
+          "acoustic_end": 47.84,
+          "acoustic_probability": 0.10842204838991165,
+          "acoustic_delta_s": -0.27315,
+          "start": 47.57315,
+          "end": 48.0277,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review",
+            "user_text_first_pass_reconstruction_pending_listening"
+          ],
+          "approved": false,
+          "grid_position_origin": "first_pass_audio_reconstruction_for_user_text",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L07",
+          "char_index": 2,
+          "bar": 12,
+          "beat": 4,
+          "duration_beats": 0.5,
+          "score_start": 48.0277,
+          "score_end": 48.48225,
+          "acoustic_start": 47.84,
+          "acoustic_end": 48.25,
+          "acoustic_probability": 0.38775140047073364,
+          "acoustic_delta_s": -0.1877,
+          "start": 48.0277,
+          "end": 48.48225,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review",
+            "user_text_first_pass_reconstruction_pending_listening"
+          ],
+          "approved": false,
+          "grid_position_origin": "first_pass_audio_reconstruction_for_user_text",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L07",
+          "char_index": 3,
+          "bar": 12,
+          "beat": 4.5,
+          "duration_beats": 0.5,
+          "score_start": 48.48225,
+          "score_end": 48.9368,
+          "acoustic_start": 48.25,
+          "acoustic_end": 48.66,
+          "acoustic_probability": 0.38775140047073364,
+          "acoustic_delta_s": -0.23225,
+          "start": 48.48225,
+          "end": 48.9368,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review",
+            "user_text_first_pass_reconstruction_pending_listening"
+          ],
+          "approved": false,
+          "grid_position_origin": "first_pass_audio_reconstruction_for_user_text",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L07",
+          "char_index": 4,
+          "bar": 13,
+          "beat": 1,
+          "duration_beats": 0.5,
+          "score_start": 48.9368,
+          "score_end": 49.39135,
+          "acoustic_start": 48.66,
+          "acoustic_end": 49.16,
+          "acoustic_probability": 0.006134832743555307,
+          "acoustic_delta_s": -0.2768,
+          "start": 48.9368,
+          "end": 49.39135,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review",
+            "user_text_first_pass_reconstruction_pending_listening"
+          ],
+          "approved": false,
+          "grid_position_origin": "first_pass_audio_reconstruction_for_user_text",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L07",
+          "char_index": 5,
+          "bar": 13,
+          "beat": 1.5,
+          "duration_beats": 0.5,
+          "score_start": 49.39135,
+          "score_end": 49.8459,
+          "acoustic_start": 49.16,
+          "acoustic_end": 49.78,
+          "acoustic_probability": 0.22758245468139648,
+          "acoustic_delta_s": -0.23135,
+          "start": 49.39135,
+          "end": 49.8459,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review",
+            "user_text_first_pass_reconstruction_pending_listening"
+          ],
+          "approved": false,
+          "grid_position_origin": "first_pass_audio_reconstruction_for_user_text",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L07",
+          "char_index": 6,
+          "bar": 13,
+          "beat": 2.5,
+          "duration_beats": 0.25,
+          "score_start": 50.30045,
+          "score_end": 50.52772,
+          "acoustic_start": 49.78,
+          "acoustic_end": 50.46,
+          "acoustic_probability": 0.4893134096637368,
+          "acoustic_delta_s": -0.52045,
+          "start": 50.30045,
+          "end": 50.46,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review",
+            "user_text_first_pass_reconstruction_pending_listening"
+          ],
+          "approved": false,
+          "grid_position_origin": "first_pass_audio_reconstruction_for_user_text",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L07",
+          "char_index": 7,
+          "bar": 13,
+          "beat": 2.75,
+          "duration_beats": 0.25,
+          "score_start": 50.52772,
+          "score_end": 50.755,
+          "acoustic_start": 50.46,
+          "acoustic_end": 50.7,
+          "acoustic_probability": 0.9550881683826447,
+          "acoustic_delta_s": -0.06772,
+          "start": 50.46,
+          "end": 50.7,
+          "time_source": "bounded_acoustic_correction",
+          "review_flags": [
+            "user_text_first_pass_reconstruction_pending_listening"
+          ],
+          "approved": false,
+          "grid_position_origin": "first_pass_audio_reconstruction_for_user_text",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L07",
+          "char_index": 8,
+          "bar": 13,
+          "beat": 3,
+          "duration_beats": 1,
+          "score_start": 50.755,
+          "score_end": 51.6641,
+          "acoustic_start": 50.7,
+          "acoustic_end": 51.1,
+          "acoustic_probability": 0.9288454055786133,
+          "acoustic_delta_s": -0.055,
+          "start": 50.7,
+          "end": 51.6641,
+          "time_source": "bounded_acoustic_correction",
+          "review_flags": [
+            "user_text_first_pass_reconstruction_pending_listening"
+          ],
+          "approved": false,
+          "grid_position_origin": "first_pass_audio_reconstruction_for_user_text",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L07",
+          "char_index": 9,
+          "bar": 13,
+          "beat": 4,
+          "duration_beats": 0.5,
+          "score_start": 51.6641,
+          "score_end": 52.11865,
+          "acoustic_start": 51.1,
+          "acoustic_end": 51.86,
+          "acoustic_probability": 0.7943389117717743,
+          "acoustic_delta_s": -0.5641,
+          "start": 51.6641,
+          "end": 52.11865,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review",
+            "user_text_first_pass_reconstruction_pending_listening"
+          ],
+          "approved": false,
+          "grid_position_origin": "first_pass_audio_reconstruction_for_user_text",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L07",
+          "char_index": 10,
+          "bar": 13,
+          "beat": 4.5,
+          "duration_beats": 0.25,
+          "score_start": 52.11865,
+          "score_end": 52.34592,
+          "acoustic_start": 51.86,
+          "acoustic_end": 52.28,
+          "acoustic_probability": 0.9979922771453857,
+          "acoustic_delta_s": -0.25865,
+          "start": 52.11865,
+          "end": 52.28,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review",
+            "user_text_first_pass_reconstruction_pending_listening"
+          ],
+          "approved": false,
+          "grid_position_origin": "first_pass_audio_reconstruction_for_user_text",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L07",
+          "char_index": 11,
+          "bar": 13,
+          "beat": 4.75,
+          "duration_beats": 0.5,
+          "score_start": 52.34593,
+          "score_end": 52.80047,
+          "acoustic_start": 52.28,
+          "acoustic_end": 52.62,
+          "acoustic_probability": 0.4115542406216264,
+          "acoustic_delta_s": -0.06593,
+          "start": 52.28,
+          "end": 52.62,
+          "time_source": "bounded_acoustic_correction",
+          "review_flags": [
+            "user_text_first_pass_reconstruction_pending_listening"
+          ],
+          "approved": false,
+          "grid_position_origin": "first_pass_audio_reconstruction_for_user_text",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L07",
+          "char_index": 12,
+          "bar": 14,
+          "beat": 1.25,
+          "duration_beats": 0.75,
+          "score_start": 52.80047,
+          "score_end": 53.4823,
+          "acoustic_start": 52.62,
+          "acoustic_end": 53.1,
+          "acoustic_probability": 0.9721600711345673,
+          "acoustic_delta_s": -0.18048,
+          "start": 52.62,
+          "end": 53.4823,
+          "time_source": "bounded_acoustic_correction",
+          "review_flags": [
+            "user_text_first_pass_reconstruction_pending_listening"
+          ],
+          "approved": false,
+          "grid_position_origin": "first_pass_audio_reconstruction_for_user_text",
+          "revision": "q03-r2"
+        }
+      ],
+      "basis": "first_pass_audio_reconstruction_for_user_text"
+    },
+    "L17": {
+      "characters": 13,
+      "grid": [
+        [
+          32,
+          3,
+          0.5
+        ],
+        [
+          32,
+          3.5,
+          0.5
+        ],
+        [
+          32,
+          4.5,
+          0.25
+        ],
+        [
+          32,
+          4.75,
+          0.25
+        ],
+        [
+          33,
+          1,
+          0.5
+        ],
+        [
+          33,
+          1.5,
+          0.5
+        ],
+        [
+          33,
+          2.5,
+          0.25
+        ],
+        [
+          33,
+          2.75,
+          0.25
+        ],
+        [
+          33,
+          3,
+          1
+        ],
+        [
+          33,
+          4,
+          0.5
+        ],
+        [
+          33,
+          4.5,
+          0.25
+        ],
+        [
+          33,
+          4.75,
+          0.25
+        ],
+        [
+          34,
+          1,
+          1
+        ]
+      ],
+      "events": [
+        {
+          "line_id": "L17",
+          "char_index": 0,
+          "bar": 32,
+          "beat": 3,
+          "duration_beats": 0.5,
+          "score_start": 119.8466,
+          "score_end": 120.30115,
+          "acoustic_start": 117.82,
+          "acoustic_end": 120.0,
+          "acoustic_probability": 0.400043785572052,
+          "acoustic_delta_s": -2.0266,
+          "start": 119.8466,
+          "end": 120.30115,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review"
+          ],
+          "approved": false,
+          "grid_position_origin": "original_second_pass_score",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L17",
+          "char_index": 1,
+          "bar": 32,
+          "beat": 3.5,
+          "duration_beats": 0.5,
+          "score_start": 120.30115,
+          "score_end": 120.7557,
+          "acoustic_start": 120.0,
+          "acoustic_end": 120.62,
+          "acoustic_probability": 0.12694410979747772,
+          "acoustic_delta_s": -0.30115,
+          "start": 120.30115,
+          "end": 120.7557,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review"
+          ],
+          "approved": false,
+          "grid_position_origin": "original_second_pass_score",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L17",
+          "char_index": 2,
+          "bar": 32,
+          "beat": 4.5,
+          "duration_beats": 0.25,
+          "score_start": 121.21025,
+          "score_end": 121.43753,
+          "acoustic_start": 120.62,
+          "acoustic_end": 120.98,
+          "acoustic_probability": 0.42437776923179626,
+          "acoustic_delta_s": -0.59025,
+          "start": 121.21025,
+          "end": 121.43753,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review"
+          ],
+          "approved": false,
+          "grid_position_origin": "original_second_pass_score",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L17",
+          "char_index": 3,
+          "bar": 32,
+          "beat": 4.75,
+          "duration_beats": 0.25,
+          "score_start": 121.43753,
+          "score_end": 121.6648,
+          "acoustic_start": 120.98,
+          "acoustic_end": 121.34,
+          "acoustic_probability": 0.42437776923179626,
+          "acoustic_delta_s": -0.45753,
+          "start": 121.43753,
+          "end": 121.6648,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review"
+          ],
+          "approved": false,
+          "grid_position_origin": "original_second_pass_score",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L17",
+          "char_index": 4,
+          "bar": 33,
+          "beat": 1,
+          "duration_beats": 0.5,
+          "score_start": 121.6648,
+          "score_end": 122.11935,
+          "acoustic_start": 121.34,
+          "acoustic_end": 121.84,
+          "acoustic_probability": 0.030224833637475967,
+          "acoustic_delta_s": -0.3248,
+          "start": 121.6648,
+          "end": 122.11935,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review"
+          ],
+          "approved": false,
+          "grid_position_origin": "original_second_pass_score",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L17",
+          "char_index": 5,
+          "bar": 33,
+          "beat": 1.5,
+          "duration_beats": 0.5,
+          "score_start": 122.11935,
+          "score_end": 122.5739,
+          "acoustic_start": 121.84,
+          "acoustic_end": 122.46,
+          "acoustic_probability": 0.4710937738418579,
+          "acoustic_delta_s": -0.27935,
+          "start": 122.11935,
+          "end": 122.5739,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review"
+          ],
+          "approved": false,
+          "grid_position_origin": "original_second_pass_score",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L17",
+          "char_index": 6,
+          "bar": 33,
+          "beat": 2.5,
+          "duration_beats": 0.25,
+          "score_start": 123.02845,
+          "score_end": 123.25573,
+          "acoustic_start": 122.46,
+          "acoustic_end": 123.08,
+          "acoustic_probability": 0.3826973354443908,
+          "acoustic_delta_s": -0.56845,
+          "start": 123.02845,
+          "end": 123.25572,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review"
+          ],
+          "approved": false,
+          "grid_position_origin": "original_second_pass_score",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L17",
+          "char_index": 7,
+          "bar": 33,
+          "beat": 2.75,
+          "duration_beats": 0.25,
+          "score_start": 123.25572,
+          "score_end": 123.483,
+          "acoustic_start": 123.08,
+          "acoustic_end": 123.34,
+          "acoustic_probability": 0.9037859439849854,
+          "acoustic_delta_s": -0.17572,
+          "start": 123.25572,
+          "end": 123.483,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review",
+            "neighbour_interval_collapse_rejected"
+          ],
+          "approved": false,
+          "grid_position_origin": "original_second_pass_score",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L17",
+          "char_index": 8,
+          "bar": 33,
+          "beat": 3,
+          "duration_beats": 1,
+          "score_start": 123.483,
+          "score_end": 124.3921,
+          "acoustic_start": 123.34,
+          "acoustic_end": 123.92,
+          "acoustic_probability": 0.8888134360313416,
+          "acoustic_delta_s": -0.143,
+          "start": 123.483,
+          "end": 124.3921,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review",
+            "neighbour_interval_collapse_rejected"
+          ],
+          "approved": false,
+          "grid_position_origin": "original_second_pass_score",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L17",
+          "char_index": 9,
+          "bar": 33,
+          "beat": 4,
+          "duration_beats": 0.5,
+          "score_start": 124.3921,
+          "score_end": 124.84665,
+          "acoustic_start": 123.92,
+          "acoustic_end": 124.54,
+          "acoustic_probability": 0.9419877827167511,
+          "acoustic_delta_s": -0.4721,
+          "start": 124.3921,
+          "end": 124.84665,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review"
+          ],
+          "approved": false,
+          "grid_position_origin": "original_second_pass_score",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L17",
+          "char_index": 10,
+          "bar": 33,
+          "beat": 4.5,
+          "duration_beats": 0.25,
+          "score_start": 124.84665,
+          "score_end": 125.07393,
+          "acoustic_start": 124.54,
+          "acoustic_end": 124.94,
+          "acoustic_probability": 0.9978117346763611,
+          "acoustic_delta_s": -0.30665,
+          "start": 124.84665,
+          "end": 125.07393,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review"
+          ],
+          "approved": false,
+          "grid_position_origin": "original_second_pass_score",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L17",
+          "char_index": 11,
+          "bar": 33,
+          "beat": 4.75,
+          "duration_beats": 0.25,
+          "score_start": 125.07393,
+          "score_end": 125.3012,
+          "acoustic_start": 124.94,
+          "acoustic_end": 125.22,
+          "acoustic_probability": 0.4097074316814542,
+          "acoustic_delta_s": -0.13393,
+          "start": 125.07393,
+          "end": 125.3012,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review",
+            "neighbour_interval_collapse_rejected"
+          ],
+          "approved": false,
+          "grid_position_origin": "original_second_pass_score",
+          "revision": "q03-r2"
+        },
+        {
+          "line_id": "L17",
+          "char_index": 12,
+          "bar": 34,
+          "beat": 1,
+          "duration_beats": 1,
+          "score_start": 125.3012,
+          "score_end": 126.2103,
+          "acoustic_start": 125.22,
+          "acoustic_end": 125.7,
+          "acoustic_probability": 0.9796010255813599,
+          "acoustic_delta_s": -0.0812,
+          "start": 125.3012,
+          "end": 126.2103,
+          "time_source": "score_formula",
+          "review_flags": [
+            "base_grid_retained_after_review",
+            "neighbour_interval_collapse_rejected"
+          ],
+          "approved": false,
+          "grid_position_origin": "original_second_pass_score",
+          "revision": "q03-r2"
+        }
+      ],
+      "basis": "original_second_pass_score"
+    }
+  },
+  "all_unapproved": true
+}

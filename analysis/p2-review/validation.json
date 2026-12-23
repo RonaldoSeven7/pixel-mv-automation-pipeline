@@ -1,0 +1,119 @@
+{
+  "created_utc": "2026-11-03T11:45:18.244591+00:00",
+  "client_date": "2026-11-03",
+  "scope": "P2 draft preparation and GATE-L submission, not lyric/timing artistic acceptance",
+  "all_pass": true,
+  "checks": {
+    "25_lines": true,
+    "237_chars": true,
+    "unique_char_coverage": true,
+    "all_positive_word_durations": true,
+    "score_quarter_beat_grid": true,
+    "exact_score_formula": true,
+    "monotonic_char_onsets": true,
+    "srt_25_cues_same_text": true,
+    "srt_no_overlap": true,
+    "captions_cover_candidates": true,
+    "no_captions_in_structural_wordless_intervals": true,
+    "all_candidates_pending": true,
+    "bounded_corrections_only": true,
+    "repeat_extra_two_chars_preserved": true,
+    "54_bars_14_rows": true,
+    "question_groups7": true,
+    "review_page_latest_payload": true,
+    "browser_12_checks_pass": true,
+    "save_roundtrip_pass": true,
+    "no_test_or_user_approval_created": true,
+    "protected_assets_unchanged": true,
+    "old_project_unchanged": true,
+    "gates_not_approved": true,
+    "no_new_story_or_final_film": true,
+    "no_lyric_lines_in_reports_metadata": true,
+    "required_artifacts_exist": true
+  },
+  "lyric_storage_leaks": [],
+  "artifacts": [
+    {
+      "path": "analysis/song.md",
+      "sha256": "e399e195b668f76041a4ca77d5809b429062cc918b5ef9822a3c2a8e7dd5b8dc",
+      "bytes": 7574
+    },
+    {
+      "path": "analysis/song-analysis.json",
+      "sha256": "7d3f5a64fa02b76aff55d84df422af3d9d373639813f1110a66c2a5e1a25eb40",
+      "bytes": 11013
+    },
+    {
+      "path": "analysis/lyrics.txt",
+      "sha256": "6c86b1203ab0a1bc856dbaea00b8ac7c59300d830ed6629259b0cbb6e0b38a7a",
+      "bytes": 13618
+    },
+    {
+      "path": "analysis/lyrics.srt",
+      "sha256": "b98a1ebae85497fab70f45d097be1dedc11c53a6888e142dd1eef88f34b9f41a",
+      "bytes": 1677
+    },
+    {
+      "path": "analysis/word-timing.json",
+      "sha256": "738581ab0d56213837ba65c959cb5a8d63501c0fce53453deee72a23c94eba00",
+      "bytes": 146570
+    },
+    {
+      "path": "analysis/lyrics-review.md",
+      "sha256": "fa3ad5d99ef81edf426539495cd54662aed0caac8d1f9d08ae287cacb806fbb8",
+      "bytes": 2466
+    },
+    {
+      "path": "analysis/p2-review/index.html",
+      "sha256": "33d3ba2fe7476b1209158ce6fb6c7d865308391bbed7aec5e0703f3b1e104900",
+      "bytes": 8490
+    },
+    {
+      "path": "analysis/p2-review/questions.json",
+      "sha256": "a5ee2fe707bf3551ba8a2198a4af2fccab9373f4b8de4dadcdb01492c25fc4fa",
+      "bytes": 4377
+    },
+    {
+      "path": "analysis/p2-music/README.md",
+      "sha256": "dbe220b495b9508164d9fb015667cd8b28afc3c0e07a95284f189dfa3d2a2f19",
+      "bytes": 4401
+    },
+    {
+      "path": "PROJECT_STATUS.md",
+      "sha256": "346d310e98cdf87ecdb47e77eac314f41e9634184dc37dce85b5b866a72d36c2",
+      "bytes": 3455
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "5db4f5813d1e7cbaf801225759166548560eb01aa09d1b5ee2fc19bf7e93fb8b",
+      "bytes": 8585
+    },
+    {
+      "path": "QUALITY_REPORT.md",
+      "sha256": "0f39c752cf1715cda65b202187f25561b28055fac4c86a15af9e967eafaa1b58",
+      "bytes": 6153
+    },
+    {
+      "path": "ART_DIRECTION.md",
+      "sha256": "ccbc64de77e2d4b4081650ed609d1979605425fb8dd24f2039e7c73197c049a6",
+      "bytes": 4186
+    },
+    {
+      "path": "README.md",
+      "sha256": "f032eec6de3bcd682ea3ee74ad09f9883647807062d73f2de4e72a4e026d7f02",
+      "bytes": 2640
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "932fab01f263781a0d5507a1d1c644b8983f74d376c67e6389a268f319d1383d",
+      "bytes": 2874
+    },
+    {
+      "path": "docs/stage-state.json",
+      "sha256": "382a960efbbb5b557d7fa441ee271ef0cd967de5d008f0a3533d0aaac54ee9c3",
+      "bytes": 1142
+    }
+  ],
+  "listening_limits": "No human listening certification. All word/timing candidates remain unapproved.",
+  "review_url": "http://127.0.0.1:8775/"
+}

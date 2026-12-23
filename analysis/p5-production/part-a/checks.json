@@ -1,0 +1,3703 @@
+{
+  "scope": "12 owned shots, three native deterministic samples each; not full-video or user acceptance",
+  "all_pass": true,
+  "checks": [
+    {
+      "shot": "S02",
+      "distinct3": true,
+      "samples": [
+        {
+          "progress": 0.1,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "9ce03df6f8769b811dceb6c15cb89dc3d15ca51dc28ceb798a905906ba47839b",
+          "action_phase": "anticipation",
+          "actors": [
+            {
+              "who": "m",
+              "action": "reach",
+              "frame": 22,
+              "pose_id": 3,
+              "pose_count": 8,
+              "root": [
+                177,
+                167
+              ],
+              "direction": 1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    173,
+                    166
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    181,
+                    166
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  174,
+                  141
+                ],
+                "right": [
+                  194,
+                  145
+                ]
+              },
+              "hand_target_errors": {
+                "left": 0.0,
+                "right": 0.0
+              },
+              "hand_target_reachable": {
+                "left": true,
+                "right": true
+              },
+              "knees": {
+                "left": [
+                  174,
+                  158
+                ],
+                "right": [
+                  180,
+                  158
+                ]
+              },
+              "hip": [
+                177,
+                150
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            },
+            {
+              "who": "f",
+              "action": "reach",
+              "frame": 22,
+              "pose_id": 3,
+              "pose_count": 8,
+              "root": [
+                215,
+                168
+              ],
+              "direction": -1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    219,
+                    167
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    211,
+                    167
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  232,
+                  140
+                ],
+                "right": [
+                  200,
+                  145
+                ]
+              },
+              "hand_target_errors": {
+                "left": 0.0,
+                "right": 0.0
+              },
+              "hand_target_reachable": {
+                "left": true,
+                "right": true
+              },
+              "knees": {
+                "left": [
+                  218,
+                  159
+                ],
+                "right": [
+                  212,
+                  159
+                ]
+              },
+              "hip": [
+                215,
+                151
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            }
+          ],
+          "props": [
+            {
+              "id": "wood_clip_1",
+              "owner": "F",
+              "anchor": [
+                200,
+                140
+              ],
+              "bounds": [
+                198,
+                137,
+                203,
+                143
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.5,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "4e58a5659700040128fd5d149409878a8f554367c6f27b7453fbc1ffd8643e42",
+          "action_phase": "process",
+          "actors": [
+            {
+              "who": "m",
+              "action": "reach",
+              "frame": 109,
+              "pose_id": 7,
+              "pose_count": 8,
+              "root": [
+                177,
+                167
+              ],
+              "direction": 1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    173,
+                    166
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    181,
+                    166
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  174,
+                  141
+                ],
+                "right": [
+                  196,
+                  143
+                ]
+              },
+              "hand_target_errors": {
+                "left": 0.0,
+                "right": 0.0
+              },
+              "hand_target_reachable": {
+                "left": true,
+                "right": true
+              },
+              "knees": {
+                "left": [
+                  174,
+                  158
+                ],
+                "right": [
+                  180,
+                  158
+                ]
+              },
+              "hip": [
+                177,
+                150
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            },
+            {
+              "who": "f",
+              "action": "reach",
+              "frame": 109,
+              "pose_id": 7,
+              "pose_count": 8,
+              "root": [
+                215,
+                168
+              ],
+              "direction": -1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    219,
+                    167
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    211,
+                    167
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  232,
+                  140
+                ],
+                "right": [
+                  199,
+                  142
+                ]
+              },
+              "hand_target_errors": {
+                "left": 0.0,
+                "right": 0.0
+              },
+              "hand_target_reachable": {
+                "left": true,
+                "right": true
+              },
+              "knees": {
+                "left": [
+                  218,
+                  159
+                ],
+                "right": [
+                  212,
+                  159
+                ]
+              },
+              "hip": [
+                215,
+                151
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            }
+          ],
+          "props": [
+            {
+              "id": "wood_clip_1",
+              "owner": "M",
+              "anchor": [
+                196,
+                143
+              ],
+              "bounds": [
+                194,
+                140,
+                199,
+                146
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.9,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "028d9c14f456a7c06ac985e060964e5ee8c0f04af8e0855e5992822348a665cd",
+          "action_phase": "settle",
+          "actors": [
+            {
+              "who": "m",
+              "action": "reach",
+              "frame": 196,
+              "pose_id": 7,
+              "pose_count": 8,
+              "root": [
+                177,
+                167
+              ],
+              "direction": 1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    173,
+                    166
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    181,
+                    166
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  174,
+                  141
+                ],
+                "right": [
+                  185,
+                  150
+                ]
+              },
+              "hand_target_errors": {
+                "left": 0.0,
+                "right": 0.0
+              },
+              "hand_target_reachable": {
+                "left": true,
+                "right": true
+              },
+              "knees": {
+                "left": [
+                  174,
+                  158
+                ],
+                "right": [
+                  180,
+                  158
+                ]
+              },
+              "hip": [
+                177,
+                150
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            },
+            {
+              "who": "f",
+              "action": "reach",
+              "frame": 196,
+              "pose_id": 7,
+              "pose_count": 8,
+              "root": [
+                202,
+                168
+              ],
+              "direction": -1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    206,
+                    167
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    198,
+                    167
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  213,
+                  149
+                ],
+                "right": [
+                  185,
+                  150
+                ]
+              },
+              "hand_target_errors": {
+                "left": 0.0,
+                "right": 0.0
+              },
+              "hand_target_reachable": {
+                "left": true,
+                "right": true
+              },
+              "knees": {
+                "left": [
+                  205,
+                  159
+                ],
+                "right": [
+                  199,
+                  159
+                ]
+              },
+              "hip": [
+                202,
+                151
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            }
+          ],
+          "props": [
+            {
+              "id": "wood_clip_1",
+              "owner": "M",
+              "anchor": [
+                185,
+                150
+              ],
+              "bounds": [
+                183,
+                147,
+                188,
+                153
+              ]
+            },
+            {
+              "id": "wood_clip_2",
+              "owner": "M_pocket",
+              "anchor": [
+                185,
+                150
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "S03",
+      "distinct3": true,
+      "samples": [
+        {
+          "progress": 0.1,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "3fdef2acdb2c3fe291b901ff6013bffd87731b01b570a3c121d9f4bf0a3bc466",
+          "action_phase": "anticipation",
+          "actors": [
+            {
+              "who": "f",
+              "action": "medium_reach",
+              "left": [
+                309,
+                174
+              ],
+              "right": [
+                258,
+                163
+              ],
+              "hands": {
+                "left": [
+                  309,
+                  174
+                ],
+                "right": [
+                  258,
+                  163
+                ]
+              },
+              "root": [
+                286,
+                196
+              ],
+              "hip": [
+                286,
+                178
+              ],
+              "feet": {},
+              "frame": 22,
+              "pose_id": 11,
+              "head_offset": [
+                0,
+                0
+              ],
+              "blink": false,
+              "asset_type": "independently_authored_medium",
+              "hand_target_errors": {
+                "left": 0,
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "bag_with_folded_tripod",
+              "owner": "F",
+              "anchor": [
+                258,
+                163
+              ],
+              "bounds": [
+                241,
+                163,
+                283,
+                195
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.5,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "1398ea9ba9751e392807b56302388a994c2e06b3aeb7674828d0d5e62741d1ba",
+          "action_phase": "process",
+          "actors": [
+            {
+              "who": "f",
+              "action": "medium_reach",
+              "left": [
+                276,
+                173
+              ],
+              "right": [
+                191,
+                154
+              ],
+              "hands": {
+                "left": [
+                  276,
+                  173
+                ],
+                "right": [
+                  191,
+                  154
+                ]
+              },
+              "root": [
+                253,
+                195
+              ],
+              "hip": [
+                253,
+                177
+              ],
+              "feet": {},
+              "frame": 109,
+              "pose_id": 54,
+              "head_offset": [
+                0,
+                0
+              ],
+              "blink": false,
+              "asset_type": "independently_authored_medium",
+              "hand_target_errors": {
+                "left": 0,
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "bag_with_folded_tripod",
+              "owner": "dry_floor",
+              "anchor": [
+                191,
+                154
+              ],
+              "bounds": [
+                174,
+                154,
+                216,
+                186
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.9,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "8236e807daca18e5b4a80870b516006d67ed946273b454ba85660cf08dc1a8d4",
+          "action_phase": "settle",
+          "actors": [
+            {
+              "who": "f",
+              "action": "medium_reach",
+              "left": [
+                308,
+                174
+              ],
+              "right": [
+                257,
+                163
+              ],
+              "hands": {
+                "left": [
+                  308,
+                  174
+                ],
+                "right": [
+                  257,
+                  163
+                ]
+              },
+              "root": [
+                285,
+                196
+              ],
+              "hip": [
+                285,
+                178
+              ],
+              "feet": {},
+              "frame": 196,
+              "pose_id": 98,
+              "head_offset": [
+                0,
+                -1
+              ],
+              "blink": false,
+              "asset_type": "independently_authored_medium",
+              "hand_target_errors": {
+                "left": 0,
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "bag_with_folded_tripod",
+              "owner": "F",
+              "anchor": [
+                257,
+                163
+              ],
+              "bounds": [
+                240,
+                163,
+                282,
+                195
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "S04",
+      "distinct3": true,
+      "samples": [
+        {
+          "progress": 0.1,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "87a2d7e86ad54b22b6736b77492f2562baf6f21f760b088e8c319f5ed9f51a97",
+          "action_phase": "anticipation",
+          "actors": [
+            {
+              "who": "m",
+              "action": "independently_authored_insert",
+              "hands": {
+                "right": [
+                  125,
+                  121
+                ]
+              },
+              "feet": {},
+              "root": [
+                0,
+                0
+              ],
+              "asset_type": "independently_authored_insert",
+              "hand_target_errors": {
+                "right": 0
+              }
+            },
+            {
+              "who": "f",
+              "action": "independently_authored_insert",
+              "hands": {
+                "left": [
+                  231,
+                  146
+                ],
+                "right": [
+                  161,
+                  103
+                ]
+              },
+              "feet": {},
+              "root": [
+                0,
+                0
+              ],
+              "asset_type": "independently_authored_insert",
+              "hand_target_errors": {
+                "left": 0,
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "camera",
+              "owner": "M",
+              "anchor": [
+                125,
+                121
+              ],
+              "bounds": [
+                96,
+                85,
+                166,
+                130
+              ]
+            },
+            {
+              "id": "old_photo",
+              "owner": "F_left",
+              "anchor": [
+                231,
+                146
+              ],
+              "bounds": [
+                219,
+                103,
+                336,
+                187
+              ]
+            },
+            {
+              "id": "camera_strap",
+              "owner": "camera",
+              "anchor": [
+                161,
+                103
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.5,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "33b0c227dcdbd0d7794378138d2eff1dd97c97b34395743fd2aebc792aee327f",
+          "action_phase": "process",
+          "actors": [
+            {
+              "who": "m",
+              "action": "independently_authored_insert",
+              "hands": {
+                "right": [
+                  90,
+                  103
+                ]
+              },
+              "feet": {},
+              "root": [
+                0,
+                0
+              ],
+              "asset_type": "independently_authored_insert",
+              "hand_target_errors": {
+                "right": 0
+              }
+            },
+            {
+              "who": "f",
+              "action": "independently_authored_insert",
+              "hands": {
+                "left": [
+                  244,
+                  134
+                ],
+                "right": [
+                  126,
+                  85
+                ]
+              },
+              "feet": {},
+              "root": [
+                0,
+                0
+              ],
+              "asset_type": "independently_authored_insert",
+              "hand_target_errors": {
+                "left": 0,
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "camera",
+              "owner": "M",
+              "anchor": [
+                90,
+                103
+              ],
+              "bounds": [
+                61,
+                67,
+                131,
+                112
+              ]
+            },
+            {
+              "id": "old_photo",
+              "owner": "F_left",
+              "anchor": [
+                244,
+                134
+              ],
+              "bounds": [
+                232,
+                91,
+                349,
+                175
+              ]
+            },
+            {
+              "id": "camera_strap",
+              "owner": "camera",
+              "anchor": [
+                126,
+                85
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.9,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "3a747fcb2f456dff99460226b15d90d58e464de7e6ce061568621a8b4e74a33a",
+          "action_phase": "settle",
+          "actors": [
+            {
+              "who": "m",
+              "action": "independently_authored_insert",
+              "hands": {
+                "right": [
+                  126,
+                  120
+                ]
+              },
+              "feet": {},
+              "root": [
+                0,
+                0
+              ],
+              "asset_type": "independently_authored_insert",
+              "hand_target_errors": {
+                "right": 0
+              }
+            },
+            {
+              "who": "f",
+              "action": "independently_authored_insert",
+              "hands": {
+                "left": [
+                  247,
+                  132
+                ],
+                "right": [
+                  217,
+                  133
+                ]
+              },
+              "feet": {},
+              "root": [
+                0,
+                0
+              ],
+              "asset_type": "independently_authored_insert",
+              "hand_target_errors": {
+                "left": 0,
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "camera",
+              "owner": "dry_table",
+              "anchor": [
+                126,
+                120
+              ],
+              "bounds": [
+                97,
+                84,
+                167,
+                129
+              ]
+            },
+            {
+              "id": "old_photo",
+              "owner": "F_left",
+              "anchor": [
+                247,
+                132
+              ],
+              "bounds": [
+                235,
+                89,
+                352,
+                173
+              ]
+            },
+            {
+              "id": "camera_strap",
+              "owner": "F_right",
+              "anchor": [
+                217,
+                133
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "S05",
+      "distinct3": true,
+      "samples": [
+        {
+          "progress": 0.1,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "dc1cc501e11a3af3039db3f57bf69cde2417694fb76a3f296a43b87f86e5fce8",
+          "action_phase": "anticipation",
+          "actors": [
+            {
+              "who": "f",
+              "action": "reach",
+              "frame": 27,
+              "pose_id": 0,
+              "pose_count": 8,
+              "root": [
+                146,
+                153
+              ],
+              "direction": 1,
+              "orientation": "front",
+              "feet": {
+                "left": {
+                  "point": [
+                    142,
+                    152
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    150,
+                    152
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  136,
+                  137
+                ],
+                "right": [
+                  151,
+                  137
+                ]
+              },
+              "hand_target_errors": {
+                "right": 0.0,
+                "left": 0.0
+              },
+              "hand_target_reachable": {
+                "right": true,
+                "left": true
+              },
+              "knees": {
+                "left": [
+                  143,
+                  144
+                ],
+                "right": [
+                  149,
+                  144
+                ]
+              },
+              "hip": [
+                146,
+                136
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            },
+            {
+              "who": "m",
+              "action": "idle",
+              "frame": 27,
+              "pose_id": 2,
+              "pose_count": 6,
+              "root": [
+                92,
+                149
+              ],
+              "direction": 1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    88,
+                    148
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    96,
+                    148
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  84,
+                  134
+                ],
+                "right": [
+                  99,
+                  134
+                ]
+              },
+              "hand_target_errors": {},
+              "hand_target_reachable": {},
+              "knees": {
+                "left": [
+                  89,
+                  139
+                ],
+                "right": [
+                  95,
+                  139
+                ]
+              },
+              "hip": [
+                92,
+                131
+              ],
+              "head_offset": [
+                0,
+                -1
+              ],
+              "body_offset": [
+                0,
+                -1
+              ],
+              "secondary_offset": -1,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            }
+          ],
+          "props": [
+            {
+              "id": "camera",
+              "owner": "F_left",
+              "anchor": [
+                136,
+                137
+              ]
+            },
+            {
+              "id": "old_photo",
+              "owner": "F_right",
+              "anchor": [
+                151,
+                137
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.5,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "1e0238ef22e1977bb50fbc27b689fc6728138294a939e39addb725740ec1ecc6",
+          "action_phase": "process",
+          "actors": [
+            {
+              "who": "f",
+              "action": "walk",
+              "frame": 86,
+              "pose_id": 3,
+              "pose_count": 8,
+              "root": [
+                191,
+                153
+              ],
+              "direction": 1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    193,
+                    151
+                  ],
+                  "contact": false
+                },
+                "right": {
+                  "point": [
+                    190,
+                    152
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  183,
+                  137
+                ],
+                "right": [
+                  198,
+                  137
+                ]
+              },
+              "hand_target_errors": {},
+              "hand_target_reachable": {},
+              "knees": {
+                "left": [
+                  194,
+                  141
+                ],
+                "right": [
+                  192,
+                  143
+                ]
+              },
+              "hip": [
+                191,
+                135
+              ],
+              "head_offset": [
+                0,
+                -1
+              ],
+              "body_offset": [
+                0,
+                -1
+              ],
+              "secondary_offset": 1,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false,
+              "output_pose_rate": 30
+            },
+            {
+              "who": "m",
+              "action": "walk",
+              "frame": 8,
+              "pose_id": 4,
+              "pose_count": 8,
+              "root": [
+                98,
+                149
+              ],
+              "direction": 1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    100,
+                    148
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    96,
+                    148
+                  ],
+                  "contact": false
+                }
+              },
+              "hands": {
+                "left": [
+                  89,
+                  134
+                ],
+                "right": [
+                  106,
+                  134
+                ]
+              },
+              "hand_target_errors": {},
+              "hand_target_reachable": {},
+              "knees": {
+                "left": [
+                  98,
+                  140
+                ],
+                "right": [
+                  101,
+                  138
+                ]
+              },
+              "hip": [
+                98,
+                132
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 1,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false,
+              "output_pose_rate": 15
+            }
+          ],
+          "props": [
+            {
+              "id": "camera",
+              "owner": "platform",
+              "anchor": [
+                124,
+                133
+              ]
+            },
+            {
+              "id": "old_photo",
+              "owner": "platform",
+              "anchor": [
+                144,
+                135
+              ]
+            },
+            {
+              "id": "keys",
+              "owner": "platform",
+              "anchor": [
+                157,
+                136
+              ]
+            },
+            {
+              "id": "folded_apron",
+              "owner": "platform",
+              "anchor": [
+                129,
+                142
+              ]
+            },
+            {
+              "id": "bag_with_folded_tripod",
+              "owner": "F_shoulder",
+              "anchor": [
+                186,
+                135
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.9,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "e49218fb6c140b535dab1fc4e311fc45e4ac1fc63aaf80e797198c1702939ee0",
+          "action_phase": "settle",
+          "actors": [
+            {
+              "who": "f",
+              "action": "walk",
+              "frame": 304,
+              "pose_id": 0,
+              "pose_count": 8,
+              "root": [
+                300,
+                153
+              ],
+              "direction": 1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    298,
+                    152
+                  ],
+                  "contact": false
+                },
+                "right": {
+                  "point": [
+                    302,
+                    152
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  297,
+                  138
+                ],
+                "right": [
+                  302,
+                  138
+                ]
+              },
+              "hand_target_errors": {},
+              "hand_target_reachable": {},
+              "knees": {
+                "left": [
+                  301,
+                  142
+                ],
+                "right": [
+                  302,
+                  144
+                ]
+              },
+              "hip": [
+                300,
+                136
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": -1,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false,
+              "output_pose_rate": 30
+            },
+            {
+              "who": "m",
+              "action": "stop",
+              "frame": 21,
+              "pose_id": 5,
+              "pose_count": 6,
+              "root": [
+                141,
+                149
+              ],
+              "direction": 1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    137,
+                    148
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    145,
+                    148
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  133,
+                  135
+                ],
+                "right": [
+                  148,
+                  135
+                ]
+              },
+              "hand_target_errors": {},
+              "hand_target_reachable": {},
+              "knees": {
+                "left": [
+                  138,
+                  140
+                ],
+                "right": [
+                  144,
+                  140
+                ]
+              },
+              "hip": [
+                141,
+                132
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            }
+          ],
+          "props": [
+            {
+              "id": "camera",
+              "owner": "platform",
+              "anchor": [
+                124,
+                133
+              ]
+            },
+            {
+              "id": "old_photo",
+              "owner": "platform",
+              "anchor": [
+                144,
+                135
+              ]
+            },
+            {
+              "id": "keys",
+              "owner": "platform",
+              "anchor": [
+                157,
+                136
+              ]
+            },
+            {
+              "id": "folded_apron",
+              "owner": "platform",
+              "anchor": [
+                129,
+                142
+              ]
+            },
+            {
+              "id": "bag_with_folded_tripod",
+              "owner": "F_shoulder",
+              "anchor": [
+                295,
+                135
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "S06",
+      "distinct3": true,
+      "samples": [
+        {
+          "progress": 0.1,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "132913e0922041654054095847b9feea3f133da617fe432b707c39bdf344f873",
+          "action_phase": "anticipation",
+          "actors": [
+            {
+              "who": "m",
+              "action": "medium_reach",
+              "left": [
+                91,
+                181
+              ],
+              "right": [
+                134,
+                177
+              ],
+              "hands": {
+                "left": [
+                  91,
+                  181
+                ],
+                "right": [
+                  134,
+                  177
+                ]
+              },
+              "root": [
+                105,
+                204
+              ],
+              "hip": [
+                105,
+                186
+              ],
+              "feet": {},
+              "frame": 22,
+              "pose_id": 11,
+              "head_offset": [
+                0,
+                0
+              ],
+              "blink": false,
+              "asset_type": "independently_authored_medium",
+              "hand_target_errors": {
+                "left": 0,
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "keys",
+              "owner": "M_left",
+              "anchor": [
+                91,
+                181
+              ]
+            },
+            {
+              "id": "portrait",
+              "owner": "M_right",
+              "anchor": [
+                134,
+                177
+              ],
+              "bounds": [
+                132,
+                126,
+                242,
+                205
+              ]
+            },
+            {
+              "id": "old_photo",
+              "owner": "behind_portrait",
+              "anchor": [
+                220,
+                146
+              ]
+            },
+            {
+              "id": "camera",
+              "owner": "shelf",
+              "anchor": [
+                54,
+                109
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.5,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "f59fc3dc510c150176331834041a50102d9b0151ce3d82aac86649800b6cec4e",
+          "action_phase": "process",
+          "actors": [
+            {
+              "who": "m",
+              "action": "medium_reach",
+              "left": [
+                118,
+                179
+              ],
+              "right": [
+                136,
+                175
+              ],
+              "hands": {
+                "left": [
+                  118,
+                  179
+                ],
+                "right": [
+                  136,
+                  175
+                ]
+              },
+              "root": [
+                105,
+                204
+              ],
+              "hip": [
+                105,
+                186
+              ],
+              "feet": {},
+              "frame": 109,
+              "pose_id": 54,
+              "head_offset": [
+                0,
+                0
+              ],
+              "blink": false,
+              "asset_type": "independently_authored_medium",
+              "hand_target_errors": {
+                "left": 0,
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "keys",
+              "owner": "dish",
+              "anchor": [
+                118,
+                181
+              ]
+            },
+            {
+              "id": "portrait",
+              "owner": "M_right",
+              "anchor": [
+                136,
+                175
+              ],
+              "bounds": [
+                134,
+                124,
+                244,
+                203
+              ]
+            },
+            {
+              "id": "old_photo",
+              "owner": "behind_portrait",
+              "anchor": [
+                220,
+                146
+              ]
+            },
+            {
+              "id": "camera",
+              "owner": "shelf",
+              "anchor": [
+                54,
+                109
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.9,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "770fa126eb3b8e4e25bf42c90246ad152f19c0f675ad09a84aa89ea4a771b137",
+          "action_phase": "settle",
+          "actors": [
+            {
+              "who": "m",
+              "action": "medium_reach",
+              "left": [
+                118,
+                179
+              ],
+              "right": [
+                156,
+                162
+              ],
+              "hands": {
+                "left": [
+                  118,
+                  179
+                ],
+                "right": [
+                  156,
+                  162
+                ]
+              },
+              "root": [
+                105,
+                204
+              ],
+              "hip": [
+                105,
+                186
+              ],
+              "feet": {},
+              "frame": 196,
+              "pose_id": 98,
+              "head_offset": [
+                0,
+                -1
+              ],
+              "blink": false,
+              "asset_type": "independently_authored_medium",
+              "hand_target_errors": {
+                "left": 0,
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "keys",
+              "owner": "dish",
+              "anchor": [
+                118,
+                181
+              ]
+            },
+            {
+              "id": "portrait",
+              "owner": "in_front_of_old_frame",
+              "anchor": [
+                156,
+                162
+              ],
+              "bounds": [
+                154,
+                111,
+                264,
+                190
+              ]
+            },
+            {
+              "id": "old_photo",
+              "owner": "behind_portrait",
+              "anchor": [
+                220,
+                146
+              ]
+            },
+            {
+              "id": "camera",
+              "owner": "shelf",
+              "anchor": [
+                54,
+                109
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "S07",
+      "distinct3": true,
+      "samples": [
+        {
+          "progress": 0.1,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "0e4c702991607633cc00aaa06debba5d2b3dc7b278facbf738da0817210556ad",
+          "action_phase": "anticipation",
+          "actors": [
+            {
+              "who": "m",
+              "action": "independently_authored_insert",
+              "hands": {
+                "right": [
+                  266,
+                  142
+                ]
+              },
+              "feet": {},
+              "root": [
+                0,
+                0
+              ],
+              "asset_type": "independently_authored_insert",
+              "hand_target_errors": {
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "mask_paper",
+              "owner": "table",
+              "anchor": [
+                90,
+                141
+              ],
+              "bounds": [
+                75,
+                39,
+                153,
+                181
+              ]
+            },
+            {
+              "id": "old_single_sample",
+              "owner": "table",
+              "anchor": [
+                186,
+                111
+              ],
+              "bounds": [
+                59,
+                39,
+                310,
+                185
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.5,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "341048db608828861d56e38b96b27de04132128e15244cb1d9b4c7cb7c40a5e0",
+          "action_phase": "process",
+          "actors": [
+            {
+              "who": "m",
+              "action": "independently_authored_insert",
+              "hands": {
+                "right": [
+                  174,
+                  141
+                ]
+              },
+              "feet": {},
+              "root": [
+                0,
+                0
+              ],
+              "asset_type": "independently_authored_insert",
+              "hand_target_errors": {
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "mask_paper",
+              "owner": "M_right",
+              "anchor": [
+                174,
+                141
+              ],
+              "bounds": [
+                159,
+                39,
+                237,
+                181
+              ]
+            },
+            {
+              "id": "old_single_sample",
+              "owner": "table",
+              "anchor": [
+                186,
+                111
+              ],
+              "bounds": [
+                59,
+                39,
+                310,
+                185
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.9,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "8b3bc81e68c17b874398bc924739f7f2acce81bbbcc1060b67385685bcf549a8",
+          "action_phase": "settle",
+          "actors": [
+            {
+              "who": "m",
+              "action": "independently_authored_insert",
+              "hands": {
+                "right": [
+                  306,
+                  148
+                ]
+              },
+              "feet": {},
+              "root": [
+                0,
+                0
+              ],
+              "asset_type": "independently_authored_insert",
+              "hand_target_errors": {
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "mask_paper",
+              "owner": "table",
+              "anchor": [
+                263,
+                141
+              ],
+              "bounds": [
+                248,
+                39,
+                326,
+                181
+              ]
+            },
+            {
+              "id": "old_single_sample",
+              "owner": "table",
+              "anchor": [
+                186,
+                111
+              ],
+              "bounds": [
+                59,
+                39,
+                310,
+                185
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "S08",
+      "distinct3": true,
+      "samples": [
+        {
+          "progress": 0.1,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "ebbc12cb464a65cd206e506290f2114a800d35ac774b99223a0aeb87750ba2f3",
+          "action_phase": "anticipation",
+          "actors": [
+            {
+              "who": "m",
+              "action": "walk",
+              "frame": 40,
+              "pose_id": 4,
+              "pose_count": 8,
+              "root": [
+                300,
+                170
+              ],
+              "direction": -1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    298,
+                    169
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    302,
+                    169
+                  ],
+                  "contact": false
+                }
+              },
+              "hands": {
+                "left": [
+                  309,
+                  155
+                ],
+                "right": [
+                  292,
+                  155
+                ]
+              },
+              "hand_target_errors": {},
+              "hand_target_reachable": {},
+              "knees": {
+                "left": [
+                  300,
+                  161
+                ],
+                "right": [
+                  297,
+                  159
+                ]
+              },
+              "hip": [
+                300,
+                153
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 1,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false,
+              "output_pose_rate": 30
+            }
+          ],
+          "props": []
+        },
+        {
+          "progress": 0.5,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "cb000b03b2393982e7cba24b38809b9dba694fe72e5a62961404d378147e86c0",
+          "action_phase": "process",
+          "actors": [
+            {
+              "who": "m",
+              "action": "reach",
+              "frame": 6,
+              "pose_id": 1,
+              "pose_count": 8,
+              "root": [
+                249,
+                170
+              ],
+              "direction": -1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    253,
+                    169
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    245,
+                    169
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  257,
+                  156
+                ],
+                "right": [
+                  240,
+                  155
+                ]
+              },
+              "hand_target_errors": {},
+              "hand_target_reachable": {},
+              "knees": {
+                "left": [
+                  252,
+                  161
+                ],
+                "right": [
+                  246,
+                  161
+                ]
+              },
+              "hip": [
+                249,
+                153
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            }
+          ],
+          "props": []
+        },
+        {
+          "progress": 0.9,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "f1ce248bd7ea1689e74efe7677621a9e2e55ec38074f00dcfef682a4b6ac413f",
+          "action_phase": "settle",
+          "actors": [
+            {
+              "who": "m",
+              "action": "turn",
+              "frame": 10,
+              "pose_id": 1,
+              "pose_count": 5,
+              "root": [
+                249,
+                170
+              ],
+              "direction": -1,
+              "orientation": "quarter_right",
+              "feet": {
+                "left": {
+                  "point": [
+                    253,
+                    169
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    245,
+                    169
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  257,
+                  156
+                ],
+                "right": [
+                  242,
+                  156
+                ]
+              },
+              "hand_target_errors": {},
+              "hand_target_reachable": {},
+              "knees": {
+                "left": [
+                  252,
+                  161
+                ],
+                "right": [
+                  246,
+                  161
+                ]
+              },
+              "hip": [
+                249,
+                153
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 1,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            }
+          ],
+          "props": []
+        }
+      ]
+    },
+    {
+      "shot": "S09",
+      "distinct3": true,
+      "samples": [
+        {
+          "progress": 0.1,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "2dade057d9e437f5347032c14d32eb775dd9417a8f000642022892846ef9ac1b",
+          "action_phase": "anticipation",
+          "actors": [
+            {
+              "who": "m",
+              "action": "independently_authored_insert",
+              "hands": {
+                "left": [
+                  82,
+                  171
+                ],
+                "right": [
+                  306,
+                  170
+                ]
+              },
+              "feet": {},
+              "root": [
+                0,
+                0
+              ],
+              "asset_type": "independently_authored_insert",
+              "hand_target_errors": {
+                "left": 0,
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "old_photo",
+              "owner": "M_both_hands",
+              "anchor": [
+                193,
+                109
+              ],
+              "bounds": [
+                80,
+                39,
+                304,
+                182
+              ]
+            },
+            {
+              "id": "protective_backboard",
+              "owner": "under_old_photo",
+              "anchor": [
+                196,
+                183
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.5,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "1a4abeccbcab8d6c0a80049db804580c362dc4847d34f0f755e77fbb4d39c1d7",
+          "action_phase": "process",
+          "actors": [
+            {
+              "who": "m",
+              "action": "independently_authored_insert",
+              "hands": {
+                "left": [
+                  82,
+                  160
+                ],
+                "right": [
+                  306,
+                  159
+                ]
+              },
+              "feet": {},
+              "root": [
+                0,
+                0
+              ],
+              "asset_type": "independently_authored_insert",
+              "hand_target_errors": {
+                "left": 0,
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "old_photo",
+              "owner": "M_both_hands",
+              "anchor": [
+                193,
+                98
+              ],
+              "bounds": [
+                80,
+                28,
+                304,
+                171
+              ]
+            },
+            {
+              "id": "protective_backboard",
+              "owner": "under_old_photo",
+              "anchor": [
+                196,
+                172
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.9,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "822592d987bad696904e6e3ee328c4b27365f1458184ec869d4309eba1bcc686",
+          "action_phase": "settle",
+          "actors": [
+            {
+              "who": "m",
+              "action": "medium_reach",
+              "left": [
+                187,
+                187
+              ],
+              "right": [
+                190,
+                171
+              ],
+              "hands": {
+                "left": [
+                  187,
+                  187
+                ],
+                "right": [
+                  190,
+                  171
+                ]
+              },
+              "root": [
+                177,
+                210
+              ],
+              "hip": [
+                177,
+                192
+              ],
+              "feet": {},
+              "frame": 209,
+              "pose_id": 104,
+              "head_offset": [
+                0,
+                -1
+              ],
+              "blink": false,
+              "asset_type": "independently_authored_medium",
+              "hand_target_errors": {
+                "left": 0,
+                "right": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "old_photo",
+              "owner": "M_left",
+              "anchor": [
+                187,
+                187
+              ]
+            },
+            {
+              "id": "camera",
+              "owner": "M_right",
+              "anchor": [
+                190,
+                171
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "S10",
+      "distinct3": true,
+      "samples": [
+        {
+          "progress": 0.1,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "b611af409b6e61331d72834c43575dc06f81aff7830d174c1aec256878a95ce3",
+          "action_phase": "anticipation",
+          "actors": [
+            {
+              "who": "m",
+              "action": "walk",
+              "frame": 20,
+              "pose_id": 2,
+              "pose_count": 8,
+              "root": [
+                139,
+                185
+              ],
+              "direction": 1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    140,
+                    181
+                  ],
+                  "contact": false
+                },
+                "right": {
+                  "point": [
+                    139,
+                    184
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  133,
+                  170
+                ],
+                "right": [
+                  144,
+                  170
+                ]
+              },
+              "hand_target_errors": {},
+              "hand_target_reachable": {},
+              "knees": {
+                "left": [
+                  141,
+                  173
+                ],
+                "right": [
+                  140,
+                  176
+                ]
+              },
+              "hip": [
+                139,
+                168
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false,
+              "output_pose_rate": 15
+            }
+          ],
+          "props": [
+            {
+              "id": "old_photo",
+              "owner": "M_inner_pocket",
+              "anchor": [
+                135,
+                162
+              ]
+            },
+            {
+              "id": "camera",
+              "owner": "M_chest",
+              "anchor": [
+                134,
+                161
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.5,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "0af9dd17dcdd73daecbc8d24e904438f05512ab383986858bfae613edd7d49be",
+          "action_phase": "process",
+          "actors": [
+            {
+              "who": "m",
+              "action": "stop",
+              "frame": 6,
+              "pose_id": 1,
+              "pose_count": 6,
+              "root": [
+                176,
+                185
+              ],
+              "direction": 1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    175,
+                    184
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    179,
+                    184
+                  ],
+                  "contact": false
+                }
+              },
+              "hands": {
+                "left": [
+                  170,
+                  171
+                ],
+                "right": [
+                  185,
+                  171
+                ]
+              },
+              "hand_target_errors": {},
+              "hand_target_reachable": {},
+              "knees": {
+                "left": [
+                  175,
+                  176
+                ],
+                "right": [
+                  179,
+                  176
+                ]
+              },
+              "hip": [
+                178,
+                168
+              ],
+              "head_offset": [
+                2,
+                0
+              ],
+              "body_offset": [
+                2,
+                0
+              ],
+              "secondary_offset": 1,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            }
+          ],
+          "props": [
+            {
+              "id": "old_photo",
+              "owner": "M_inner_pocket",
+              "anchor": [
+                172,
+                162
+              ]
+            },
+            {
+              "id": "camera",
+              "owner": "M_chest",
+              "anchor": [
+                171,
+                161
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.9,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "99ada10b098cffffaca79fbdda6a3c25fdd8572456236c45f7a607396a480cea",
+          "action_phase": "settle",
+          "actors": [
+            {
+              "who": "m",
+              "action": "walk",
+              "frame": 16,
+              "pose_id": 0,
+              "pose_count": 8,
+              "root": [
+                191,
+                181
+              ],
+              "direction": 1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    189,
+                    180
+                  ],
+                  "contact": false
+                },
+                "right": {
+                  "point": [
+                    193,
+                    180
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  188,
+                  166
+                ],
+                "right": [
+                  193,
+                  166
+                ]
+              },
+              "hand_target_errors": {},
+              "hand_target_reachable": {},
+              "knees": {
+                "left": [
+                  192,
+                  170
+                ],
+                "right": [
+                  193,
+                  172
+                ]
+              },
+              "hip": [
+                191,
+                164
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": -1,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false,
+              "output_pose_rate": 15
+            }
+          ],
+          "props": [
+            {
+              "id": "old_photo",
+              "owner": "M_inner_pocket",
+              "anchor": [
+                187,
+                158
+              ]
+            },
+            {
+              "id": "camera",
+              "owner": "M_chest",
+              "anchor": [
+                186,
+                157
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "S11",
+      "distinct3": true,
+      "samples": [
+        {
+          "progress": 0.1,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "a2714e45e13a89e7e9ecbc8eedf494b1a0c74b2a9f4f9ad669df60c3ee9eee9c",
+          "action_phase": "anticipation",
+          "actors": [
+            {
+              "who": "m",
+              "action": "grip",
+              "frame": 22,
+              "pose_id": 2,
+              "pose_count": 6,
+              "root": [
+                241,
+                178
+              ],
+              "direction": -1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    245,
+                    177
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    237,
+                    177
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  244,
+                  167
+                ],
+                "right": [
+                  246,
+                  157
+                ]
+              },
+              "hand_target_errors": {
+                "left": 0.0,
+                "right": 0.0
+              },
+              "hand_target_reachable": {
+                "left": true,
+                "right": true
+              },
+              "knees": {
+                "left": [
+                  244,
+                  168
+                ],
+                "right": [
+                  238,
+                  168
+                ]
+              },
+              "hip": [
+                241,
+                160
+              ],
+              "head_offset": [
+                0,
+                -1
+              ],
+              "body_offset": [
+                0,
+                -1
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            }
+          ],
+          "props": [
+            {
+              "id": "old_photo",
+              "owner": "M_left",
+              "anchor": [
+                244,
+                167
+              ],
+              "bounds": [
+                232,
+                151,
+                256,
+                167
+              ]
+            },
+            {
+              "id": "protective_backboard",
+              "owner": "under_old_photo",
+              "anchor": [
+                244,
+                168
+              ]
+            },
+            {
+              "id": "camera",
+              "owner": "M_chest",
+              "anchor": [
+                236,
+                154
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.5,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "a1b0b8eaf04ad749c631f59181367e4eb7231e008434ab870946191039b22b2c",
+          "action_phase": "process",
+          "actors": [
+            {
+              "who": "m",
+              "action": "grip",
+              "frame": 109,
+              "pose_id": 1,
+              "pose_count": 6,
+              "root": [
+                241,
+                178
+              ],
+              "direction": -1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    245,
+                    177
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    237,
+                    177
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  236,
+                  162
+                ],
+                "right": [
+                  246,
+                  157
+                ]
+              },
+              "hand_target_errors": {
+                "left": 0.0,
+                "right": 0.0
+              },
+              "hand_target_reachable": {
+                "left": true,
+                "right": true
+              },
+              "knees": {
+                "left": [
+                  244,
+                  169
+                ],
+                "right": [
+                  238,
+                  169
+                ]
+              },
+              "hip": [
+                241,
+                161
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            }
+          ],
+          "props": [
+            {
+              "id": "old_photo",
+              "owner": "M_left",
+              "anchor": [
+                236,
+                162
+              ],
+              "bounds": [
+                224,
+                146,
+                248,
+                162
+              ]
+            },
+            {
+              "id": "protective_backboard",
+              "owner": "under_old_photo",
+              "anchor": [
+                236,
+                163
+              ]
+            },
+            {
+              "id": "camera",
+              "owner": "M_chest",
+              "anchor": [
+                236,
+                154
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.9,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "55549ab29aec499e2d9235d0b74d771fb32072508cf6a70e1bbbb200c672ac6e",
+          "action_phase": "settle",
+          "actors": [
+            {
+              "who": "m",
+              "action": "grip",
+              "frame": 196,
+              "pose_id": 0,
+              "pose_count": 6,
+              "root": [
+                241,
+                178
+              ],
+              "direction": -1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    245,
+                    177
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    237,
+                    177
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  236,
+                  162
+                ],
+                "right": [
+                  241,
+                  152
+                ]
+              },
+              "hand_target_errors": {
+                "left": 0.0,
+                "right": 0.0
+              },
+              "hand_target_reachable": {
+                "left": true,
+                "right": true
+              },
+              "knees": {
+                "left": [
+                  244,
+                  169
+                ],
+                "right": [
+                  238,
+                  169
+                ]
+              },
+              "hip": [
+                241,
+                161
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            }
+          ],
+          "props": [
+            {
+              "id": "old_photo",
+              "owner": "M_left",
+              "anchor": [
+                236,
+                162
+              ],
+              "bounds": [
+                224,
+                146,
+                248,
+                162
+              ]
+            },
+            {
+              "id": "protective_backboard",
+              "owner": "under_old_photo",
+              "anchor": [
+                236,
+                163
+              ]
+            },
+            {
+              "id": "camera",
+              "owner": "M_right",
+              "anchor": [
+                241,
+                152
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "S12",
+      "distinct3": true,
+      "samples": [
+        {
+          "progress": 0.1,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "ada3e86c55f41a1a38e02c479b49a96b8f5dc11d79f74a43ff6c21ad22b4f090",
+          "action_phase": "anticipation",
+          "actors": [
+            {
+              "who": "m",
+              "action": "grip",
+              "frame": 22,
+              "pose_id": 2,
+              "pose_count": 6,
+              "root": [
+                258,
+                179
+              ],
+              "direction": -1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    262,
+                    178
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    254,
+                    178
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  266,
+                  155
+                ],
+                "right": [
+                  253,
+                  155
+                ]
+              },
+              "hand_target_errors": {
+                "right": 0.0,
+                "left": 0.0
+              },
+              "hand_target_reachable": {
+                "right": true,
+                "left": true
+              },
+              "knees": {
+                "left": [
+                  261,
+                  169
+                ],
+                "right": [
+                  255,
+                  169
+                ]
+              },
+              "hip": [
+                258,
+                161
+              ],
+              "head_offset": [
+                0,
+                -1
+              ],
+              "body_offset": [
+                0,
+                -1
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            }
+          ],
+          "props": [
+            {
+              "id": "camera",
+              "owner": "M_right",
+              "anchor": [
+                253,
+                155
+              ]
+            },
+            {
+              "id": "old_photo",
+              "owner": "M_left",
+              "anchor": [
+                266,
+                155
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.5,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "3b86d493350c1bd73bd179232ec591d867910930a1d341f3ce7a9b47d5267138",
+          "action_phase": "process",
+          "actors": [
+            {
+              "who": "m",
+              "action": "turn",
+              "frame": 109,
+              "pose_id": 0,
+              "pose_count": 5,
+              "root": [
+                258,
+                179
+              ],
+              "direction": -1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    262,
+                    178
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    254,
+                    178
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  266,
+                  155
+                ],
+                "right": [
+                  254,
+                  142
+                ]
+              },
+              "hand_target_errors": {
+                "right": 0.0,
+                "left": 0.0
+              },
+              "hand_target_reachable": {
+                "right": true,
+                "left": true
+              },
+              "knees": {
+                "left": [
+                  261,
+                  170
+                ],
+                "right": [
+                  255,
+                  170
+                ]
+              },
+              "hip": [
+                258,
+                162
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 1,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            }
+          ],
+          "props": [
+            {
+              "id": "camera",
+              "owner": "M_right",
+              "anchor": [
+                254,
+                142
+              ]
+            },
+            {
+              "id": "old_photo",
+              "owner": "M_left",
+              "anchor": [
+                266,
+                155
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.9,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "f5aa312b2428ab8a961a4c4b9f670ea859ccc5e1908ca53772b071623a25a442",
+          "action_phase": "settle",
+          "actors": [
+            {
+              "who": "m",
+              "action": "grip",
+              "frame": 196,
+              "pose_id": 0,
+              "pose_count": 6,
+              "root": [
+                258,
+                179
+              ],
+              "direction": -1,
+              "orientation": "side",
+              "feet": {
+                "left": {
+                  "point": [
+                    262,
+                    178
+                  ],
+                  "contact": true
+                },
+                "right": {
+                  "point": [
+                    254,
+                    178
+                  ],
+                  "contact": true
+                }
+              },
+              "hands": {
+                "left": [
+                  266,
+                  155
+                ],
+                "right": [
+                  253,
+                  151
+                ]
+              },
+              "hand_target_errors": {
+                "right": 0.0,
+                "left": 0.0
+              },
+              "hand_target_reachable": {
+                "right": true,
+                "left": true
+              },
+              "knees": {
+                "left": [
+                  261,
+                  170
+                ],
+                "right": [
+                  255,
+                  170
+                ]
+              },
+              "hip": [
+                258,
+                162
+              ],
+              "head_offset": [
+                0,
+                0
+              ],
+              "body_offset": [
+                0,
+                0
+              ],
+              "secondary_offset": 0,
+              "blink": false,
+              "prop": null,
+              "planted_metadata_is_actual_drawn_shoe_anchor": true,
+              "frame_hold": 2,
+              "approved_by_user": false
+            }
+          ],
+          "props": [
+            {
+              "id": "camera",
+              "owner": "M_right",
+              "anchor": [
+                253,
+                151
+              ]
+            },
+            {
+              "id": "old_photo",
+              "owner": "M_left",
+              "anchor": [
+                266,
+                155
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "shot": "S13",
+      "distinct3": true,
+      "samples": [
+        {
+          "progress": 0.1,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "2af84c04acc7b91c0cfb789dfa7b0e3a58be5a024f9e68e1076a84a05285f0c8",
+          "action_phase": "anticipation",
+          "actors": [
+            {
+              "who": "m",
+              "action": "independently_authored_insert",
+              "hands": {
+                "right": [
+                  328,
+                  203
+                ],
+                "left": [
+                  32,
+                  202
+                ]
+              },
+              "feet": {},
+              "root": [
+                252,
+                209
+              ],
+              "asset_type": "independently_authored_insert",
+              "hand_target_errors": {
+                "right": 0,
+                "left": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "old_photo",
+              "owner": "M_left_on_backboard",
+              "anchor": [
+                77,
+                166
+              ],
+              "bounds": [
+                16,
+                123,
+                138,
+                208
+              ]
+            },
+            {
+              "id": "protective_backboard",
+              "owner": "M_left",
+              "anchor": [
+                282,
+                212
+              ],
+              "bounds": [
+                12,
+                117,
+                316,
+                215
+              ]
+            },
+            {
+              "id": "tear",
+              "owner": "falling",
+              "anchor": [
+                278,
+                177
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.5,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "83e2530f2178fa3f3047313413d7c2a9522903fdd211ec699c701cd2415292ff",
+          "action_phase": "process",
+          "actors": [
+            {
+              "who": "m",
+              "action": "independently_authored_insert",
+              "hands": {
+                "right": [
+                  275,
+                  173
+                ],
+                "left": [
+                  32,
+                  202
+                ]
+              },
+              "feet": {},
+              "root": [
+                252,
+                209
+              ],
+              "asset_type": "independently_authored_insert",
+              "hand_target_errors": {
+                "right": 0,
+                "left": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "old_photo",
+              "owner": "M_left_on_backboard",
+              "anchor": [
+                77,
+                166
+              ],
+              "bounds": [
+                16,
+                123,
+                138,
+                208
+              ]
+            },
+            {
+              "id": "protective_backboard",
+              "owner": "M_left",
+              "anchor": [
+                282,
+                212
+              ],
+              "bounds": [
+                12,
+                117,
+                316,
+                215
+              ]
+            },
+            {
+              "id": "tear",
+              "owner": "falling",
+              "anchor": [
+                278,
+                177
+              ]
+            }
+          ]
+        },
+        {
+          "progress": 0.9,
+          "size_ok": true,
+          "palette_ok": true,
+          "deterministic": true,
+          "hash": "e53fbf5aca150d6f93456ec56405e37d8eef833e1a182851f94e209ea28e9b6e",
+          "action_phase": "settle",
+          "actors": [
+            {
+              "who": "m",
+              "action": "independently_authored_insert",
+              "hands": {
+                "right": [
+                  151,
+                  172
+                ],
+                "left": [
+                  32,
+                  202
+                ]
+              },
+              "feet": {},
+              "root": [
+                252,
+                209
+              ],
+              "asset_type": "independently_authored_insert",
+              "hand_target_errors": {
+                "right": 0,
+                "left": 0
+              }
+            }
+          ],
+          "props": [
+            {
+              "id": "old_photo",
+              "owner": "M_left_on_backboard",
+              "anchor": [
+                77,
+                166
+              ],
+              "bounds": [
+                16,
+                123,
+                138,
+                208
+              ]
+            },
+            {
+              "id": "protective_backboard",
+              "owner": "M_left",
+              "anchor": [
+                282,
+                212
+              ],
+              "bounds": [
+                12,
+                117,
+                316,
+                215
+              ]
+            },
+            {
+              "id": "tear",
+              "owner": "backboard_edge",
+              "anchor": [
+                278,
+                210
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "module_sha256": "349c0f9f158c4909df01f1e728e2718d391aefc1372a96155195eb15893f68eb"
+}

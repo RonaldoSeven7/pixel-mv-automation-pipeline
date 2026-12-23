@@ -1,0 +1,364 @@
+{
+  "all_pass": true,
+  "checks": {
+    "gain19_codec_dimensions_fps_frames": true,
+    "gain19_full_decode_and_hash": true,
+    "gain19_AV_within_one_frame_starts0": true,
+    "gain19_seven_windows_no_audio_offset": true,
+    "gain19_only_expected_linear_gain": true,
+    "gain19_no_reconstructed_clipping": true,
+    "original-level_codec_dimensions_fps_frames": true,
+    "original-level_full_decode_and_hash": true,
+    "original-level_AV_within_one_frame_starts0": true,
+    "original-level_seven_windows_no_audio_offset": true,
+    "original-level_only_expected_linear_gain": true,
+    "original-level_no_reconstructed_clipping": true,
+    "identical_encoded_video_two_levels": true,
+    "metered_gain19_and_original_matches_source": true,
+    "SRT_exact_approved_copy": true,
+    "encoded_video_PTS_follows_global_clock_within_one_frame": true,
+    "full_encoded_half_second_samples": true
+  },
+  "source_audio": {
+    "path": "D:\\桌面文件\\新建文件夹 (2)\\song.mp3",
+    "sha256": "8c367351da736ce4037ce81053903ba564c1f299190d69d0dafd929906db98a1",
+    "lufs": -35.2,
+    "lra": 3.8,
+    "true_peak_dbtp": -20.2
+  },
+  "variants": {
+    "gain19": {
+      "lufs": -16.2,
+      "lra": 3.8,
+      "true_peak_dbtp": -1.2,
+      "path": "render/p5-r1/versions/0acb6b5e69558a17/mv-r1-gain19.mp4",
+      "sha256_matches": true,
+      "full_decode": true,
+      "frames": 6170,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "profile": "High",
+      "pix_fmt": "yuv420p",
+      "video_duration": 205.666016,
+      "audio_duration": 205.662041,
+      "av_delta_s": 0.003975000000025375,
+      "video_start_s": 0.0,
+      "audio_start_s": 0.0,
+      "audio_sample_rate": 44100,
+      "video_stream_sha256": "SHA256=c7fe68c92e27691320750f674cede3b4bbbeecc1208d2a7632355ada72bc3262",
+      "source_alignment_windows": [
+        {
+          "start_s": 0,
+          "samples": 64000,
+          "lag_at16k_samples": 0,
+          "lag_s": 0.0,
+          "correlation": 0.9999907976640287,
+          "rms_gain_db": 18.994753884926794
+        },
+        {
+          "start_s": 40,
+          "samples": 64000,
+          "lag_at16k_samples": 0,
+          "lag_s": 0.0,
+          "correlation": 0.9999788477119533,
+          "rms_gain_db": 18.994213704619412
+        },
+        {
+          "start_s": 83,
+          "samples": 64000,
+          "lag_at16k_samples": 0,
+          "lag_s": 0.0,
+          "correlation": 0.9997561734788369,
+          "rms_gain_db": 18.977303301581617
+        },
+        {
+          "start_s": 112,
+          "samples": 64000,
+          "lag_at16k_samples": 0,
+          "lag_s": 0.0,
+          "correlation": 0.9998362235600917,
+          "rms_gain_db": 18.97992987458372
+        },
+        {
+          "start_s": 158,
+          "samples": 64000,
+          "lag_at16k_samples": 0,
+          "lag_s": 0.0,
+          "correlation": 0.9997182640653937,
+          "rms_gain_db": 18.97026256134004
+        },
+        {
+          "start_s": 187,
+          "samples": 64000,
+          "lag_at16k_samples": 0,
+          "lag_s": 0.0,
+          "correlation": 0.9999666796589725,
+          "rms_gain_db": 18.994226517458024
+        },
+        {
+          "start_s": 201,
+          "samples": 64000,
+          "lag_at16k_samples": 0,
+          "lag_s": 0.0,
+          "correlation": 0.9999803007227751,
+          "rms_gain_db": 18.99310320877596
+        }
+      ]
+    },
+    "original-level": {
+      "lufs": -35.2,
+      "lra": 3.8,
+      "true_peak_dbtp": -20.2,
+      "path": "render/p5-r1/versions/0acb6b5e69558a17/mv-r1-original-level.mp4",
+      "sha256_matches": true,
+      "full_decode": true,
+      "frames": 6170,
+      "width": 1920,
+      "height": 1080,
+      "fps": "30/1",
+      "profile": "High",
+      "pix_fmt": "yuv420p",
+      "video_duration": 205.666016,
+      "audio_duration": 205.662041,
+      "av_delta_s": 0.003975000000025375,
+      "video_start_s": 0.0,
+      "audio_start_s": 0.0,
+      "audio_sample_rate": 44100,
+      "video_stream_sha256": "SHA256=c7fe68c92e27691320750f674cede3b4bbbeecc1208d2a7632355ada72bc3262",
+      "source_alignment_windows": [
+        {
+          "start_s": 0,
+          "samples": 64000,
+          "lag_at16k_samples": 0,
+          "lag_s": 0.0,
+          "correlation": 0.9999492347755222,
+          "rms_gain_db": -0.014712402812657092
+        },
+        {
+          "start_s": 40,
+          "samples": 64000,
+          "lag_at16k_samples": 0,
+          "lag_s": 0.0,
+          "correlation": 0.9999567801050497,
+          "rms_gain_db": -0.009744450006946164
+        },
+        {
+          "start_s": 83,
+          "samples": 64000,
+          "lag_at16k_samples": 0,
+          "lag_s": 0.0,
+          "correlation": 0.9998907475514941,
+          "rms_gain_db": -0.01763173728299574
+        },
+        {
+          "start_s": 112,
+          "samples": 64000,
+          "lag_at16k_samples": 0,
+          "lag_s": 0.0,
+          "correlation": 0.9999090458764847,
+          "rms_gain_db": -0.011603322579442032
+        },
+        {
+          "start_s": 158,
+          "samples": 64000,
+          "lag_at16k_samples": 0,
+          "lag_s": 0.0,
+          "correlation": 0.9998950252217551,
+          "rms_gain_db": -0.01639905645252639
+        },
+        {
+          "start_s": 187,
+          "samples": 64000,
+          "lag_at16k_samples": 0,
+          "lag_s": 0.0,
+          "correlation": 0.9999486737906668,
+          "rms_gain_db": -0.01520477585571334
+        },
+        {
+          "start_s": 201,
+          "samples": 64000,
+          "lag_at16k_samples": 0,
+          "lag_s": 0.0,
+          "correlation": 0.999969502621364,
+          "rms_gain_db": -0.011347910986103604
+        }
+      ]
+    }
+  },
+  "encoded_video_timestamps": {
+    "frames": 6170,
+    "first": 0.0,
+    "last": 205.632682,
+    "max_global_frame_grid_error_s": 0.0006513333333373339,
+    "max_frame_interval_error_s": 0.0006513333333321228
+  },
+  "encoded_colour": {
+    "samples": 412,
+    "method": "Fixed n=15*k only; P1 PIL HSV weighted hue rule, V>0.08. Cut extras excluded from proportions. Encoded yuv420p->RGB frames, nearest downsample384216.",
+    "warm_pct": 38.592233009708735,
+    "cool_pct": 29.611650485436893,
+    "bright_meanV_over045_pct": 91.99029126213593
+  },
+  "contact_sheet": "analysis/p5-review/r2/contact-sheet.png",
+  "contact_pages": [
+    "analysis/p5-review/r2/contact-sheet-01.png",
+    "analysis/p5-review/r2/contact-sheet-02.png",
+    "analysis/p5-review/r2/contact-sheet-03.png",
+    "analysis/p5-review/r2/contact-sheet-04.png",
+    "analysis/p5-review/r2/contact-sheet-05.png",
+    "analysis/p5-review/r2/contact-sheet-06.png",
+    "analysis/p5-review/r2/contact-sheet-07.png",
+    "analysis/p5-review/r2/contact-sheet-08.png",
+    "analysis/p5-review/r2/contact-sheet-09.png",
+    "analysis/p5-review/r2/contact-sheet-10.png",
+    "analysis/p5-review/r2/contact-sheet-11.png",
+    "analysis/p5-review/r2/contact-sheet-12.png",
+    "analysis/p5-review/r2/contact-sheet-13.png",
+    "analysis/p5-review/r2/contact-sheet-14.png",
+    "analysis/p5-review/r2/contact-sheet-15.png",
+    "analysis/p5-review/r2/contact-sheet-16.png",
+    "analysis/p5-review/r2/contact-sheet-17.png",
+    "analysis/p5-review/r2/contact-sheet-18.png"
+  ],
+  "cut_pages": [
+    {
+      "entering_shot": "S02",
+      "frame": 269,
+      "file": "analysis/p5-review/r2/S02-cut.png"
+    },
+    {
+      "entering_shot": "S03",
+      "frame": 487,
+      "file": "analysis/p5-review/r2/S03-cut.png"
+    },
+    {
+      "entering_shot": "S04",
+      "frame": 705,
+      "file": "analysis/p5-review/r2/S04-cut.png"
+    },
+    {
+      "entering_shot": "S05",
+      "frame": 923,
+      "file": "analysis/p5-review/r2/S05-cut.png"
+    },
+    {
+      "entering_shot": "S06",
+      "frame": 1196,
+      "file": "analysis/p5-review/r2/S06-cut.png"
+    },
+    {
+      "entering_shot": "S07",
+      "frame": 1414,
+      "file": "analysis/p5-review/r2/S07-cut.png"
+    },
+    {
+      "entering_shot": "S08",
+      "frame": 1646,
+      "file": "analysis/p5-review/r2/S08-cut.png"
+    },
+    {
+      "entering_shot": "S09",
+      "frame": 1850,
+      "file": "analysis/p5-review/r2/S09-cut.png"
+    },
+    {
+      "entering_shot": "S10",
+      "frame": 2082,
+      "file": "analysis/p5-review/r2/S10-cut.png"
+    },
+    {
+      "entering_shot": "S11",
+      "frame": 2287,
+      "file": "analysis/p5-review/r2/S11-cut.png"
+    },
+    {
+      "entering_shot": "S12",
+      "frame": 2505,
+      "file": "analysis/p5-review/r2/S12-cut.png"
+    },
+    {
+      "entering_shot": "S13",
+      "frame": 2723,
+      "file": "analysis/p5-review/r2/S13-cut.png"
+    },
+    {
+      "entering_shot": "S14",
+      "frame": 2996,
+      "file": "analysis/p5-review/r2/S14-cut.png"
+    },
+    {
+      "entering_shot": "S15",
+      "frame": 3187,
+      "file": "analysis/p5-review/r2/S15-cut.png"
+    },
+    {
+      "entering_shot": "S16",
+      "frame": 3378,
+      "file": "analysis/p5-review/r2/S16-cut.png"
+    },
+    {
+      "entering_shot": "S17",
+      "frame": 3596,
+      "file": "analysis/p5-review/r2/S17-cut.png"
+    },
+    {
+      "entering_shot": "S18",
+      "frame": 3828,
+      "file": "analysis/p5-review/r2/S18-cut.png"
+    },
+    {
+      "entering_shot": "S19",
+      "frame": 4032,
+      "file": "analysis/p5-review/r2/S19-cut.png"
+    },
+    {
+      "entering_shot": "S20",
+      "frame": 4250,
+      "file": "analysis/p5-review/r2/S20-cut.png"
+    },
+    {
+      "entering_shot": "S21",
+      "frame": 4469,
+      "file": "analysis/p5-review/r2/S21-cut.png"
+    },
+    {
+      "entering_shot": "S22",
+      "frame": 4741,
+      "file": "analysis/p5-review/r2/S22-cut.png"
+    },
+    {
+      "entering_shot": "S23",
+      "frame": 4960,
+      "file": "analysis/p5-review/r2/S23-cut.png"
+    },
+    {
+      "entering_shot": "S24",
+      "frame": 5178,
+      "file": "analysis/p5-review/r2/S24-cut.png"
+    },
+    {
+      "entering_shot": "S25",
+      "frame": 5396,
+      "file": "analysis/p5-review/r2/S25-cut.png"
+    },
+    {
+      "entering_shot": "S26",
+      "frame": 5614,
+      "file": "analysis/p5-review/r2/S26-cut.png"
+    },
+    {
+      "entering_shot": "S27",
+      "frame": 5832,
+      "file": "analysis/p5-review/r2/S27-cut.png"
+    },
+    {
+      "entering_shot": "S28",
+      "frame": 6050,
+      "file": "analysis/p5-review/r2/S28-cut.png"
+    }
+  ],
+  "lyrics_check": "analysis/p5-review/r2/lyrics-check.png",
+  "scope": "Actual encoded full-film media and fixed-interval/cut/lyric visual evidence. Not artistic GATE-3 acceptance.",
+  "gate3_approved": false
+}

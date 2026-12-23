@@ -1,0 +1,14 @@
+{
+  "browserVersion": "156.0.8078.74",
+  "playwrightVersion": "1.62.1",
+  "canvas2d": true,
+  "gridScale": 5,
+  "gridViolations": 0,
+  "webgl": {
+    "available": true,
+    "vendor": "Google Inc. (Intel)",
+    "renderer": "ANGLE (Intel, Intel(R) UHD Graphics (0x0000A788) Direct3D11 vs_5_0 ps_5_0, D3D11)"
+  },
+  "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/156.0.0.0 Safari/537.36",
+  "errors": []
+}

@@ -1,0 +1,20 @@
+{
+  "command": [
+    "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffmpeg.exe",
+    "-v",
+    "error",
+    "-n",
+    "-i",
+    "D:\\桌面文件\\新建文件夹 (2)\\cankao.mp4",
+    "-vf",
+    "select=eq(n\\,0)+eq(n\\,300)+eq(n\\,750)+eq(n\\,1800)+eq(n\\,3000)+eq(n\\,4500)+eq(n\\,6000)+eq(n\\,7500)+eq(n\\,8095)",
+    "-fps_mode",
+    "passthrough",
+    "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p1-reference\\full-frames\\uncropped-%02d.png"
+  ],
+  "cwd": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p1-reference",
+  "seconds": 19.218,
+  "returncode": 0,
+  "stdout": "",
+  "stderr": ""
+}

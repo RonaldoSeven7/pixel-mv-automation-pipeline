@@ -1,0 +1,158 @@
+{
+  "counts": {
+    "S22": 219,
+    "S23": 218,
+    "S25": 218
+  },
+  "issues": {
+    "slips": [],
+    "jumps": [],
+    "hand_errors": []
+  },
+  "module_sha256": "bf89521bbf4dd01411f04dc1830542869d8854c4d8b136426eea80bf998c0beb",
+  "all_pass": true,
+  "frames_scanned": 655,
+  "thresholds": {
+    "root_jump_gt5px": 5,
+    "planted_same_foot_delta_must_be_lt1px": 1,
+    "hand_target_error_must_be0": 0
+  },
+  "unaffected27_samples_exact_pixel_hash_preserved": [
+    {
+      "shot": "S14",
+      "frame": 19,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S14",
+      "frame": 95,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S14",
+      "frame": 172,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S15",
+      "frame": 19,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S15",
+      "frame": 95,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S15",
+      "frame": 172,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S16",
+      "frame": 22,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S16",
+      "frame": 109,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S16",
+      "frame": 196,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S17",
+      "frame": 23,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S17",
+      "frame": 116,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S17",
+      "frame": 209,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S18",
+      "frame": 20,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S18",
+      "frame": 102,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S18",
+      "frame": 184,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S24",
+      "frame": 22,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S24",
+      "frame": 109,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S24",
+      "frame": 196,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S26",
+      "frame": 22,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S26",
+      "frame": 109,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S26",
+      "frame": 196,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S27",
+      "frame": 22,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S27",
+      "frame": 109,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S27",
+      "frame": 196,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S28",
+      "frame": 12,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S28",
+      "frame": 60,
+      "same_pixel_hash": true
+    },
+    {
+      "shot": "S28",
+      "frame": 108,
+      "same_pixel_hash": true
+    }
+  ],
+  "physical_fix": "S22 real grip higher on rod; S23 start hand at prior camera control; S25 native leg/shoe rearticulation with fixed support and visibly lifted opposite foot, no original contact flags suppressed to hide motion."
+}

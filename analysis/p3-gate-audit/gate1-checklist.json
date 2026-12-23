@@ -1,0 +1,104 @@
+{
+  "scope": "P3 preproduction completeness audit, not acceptance",
+  "authority": "docs/leiqiao-master-prompt-v3.md",
+  "gate": "GATE-1",
+  "approved": false,
+  "items": [
+    {
+      "id": "G01",
+      "title": "关卡依据",
+      "requirement": "将用户本轮“这部分完成了，全都没有问题”登记为GATE-L确认；读取最后USER保存并校验文字/逐字索引。此前8对风险可记录为用户听验接受，不能改写成自动算法已证明正确。GATE-1/2/3仍未批准。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G02",
+      "title": "四个故事方向",
+      "requirement": "至少三个真正不同方向，并有一个附录B以外新方向；本轮采用四案便于证明区别。每案写八项评分与具体理由，明确是创作判断；推荐一个，其余归story/archive。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G03",
+      "title": "被推荐故事",
+      "requirement": "story.md有主题、关系、具体冲突、人物行动与变化、结尾回响。剧情依v3，不继承旧机场/异地结尾硬限制。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G04",
+      "title": "音乐结构绑定",
+      "requirement": "覆盖0–205.662秒；40–83与112–158重复段的视角/处境/行动有可见变化；间奏与无词收束靠画面，字幕不出现。时间与已确认P2时序关联，文档只写L编号。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G05",
+      "title": "因果与无字幕理解",
+      "requirement": "causal-chain.md至少8–12个由行动表现的叙事节点。重要事件有起因→事件→后果→情绪变化；每个概览镜头有无字幕能读到的一句叙事信息。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G06",
+      "title": "镜头概览与连续性",
+      "requirement": "storyboard.md、shot-list.md、transition-plan.md、continuity.md存在。概览镜头逐条有编号、起止、音乐/小节、L编号、场景、角色、动作、情绪、构图、景别、摄影、环境细节、光影、转场、字幕样式、实现、资产、难度风险；连续性逐镜记录位置/朝向/衣物/道具/天气/时段/光源。正式逐帧细化归P4。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G07",
+      "title": "统一网格A/B",
+      "requirement": "同场景384×216×5和480×270×4原生方案，均最近邻到1920×1080，不用一个图直接改分辨率冒充。文字、角色、背景同一逻辑网格；推荐后把选择及锁定依据写ART_DIRECTION，用户未选时可标推荐待审而不可伪称用户批准。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G08",
+      "title": "原创两主角",
+      "requirement": "男女有轮廓/主色/道具辨识锚点，正侧背三向和至少8个表情或关键姿态。近景面部需独立细节资产；角色设计通过不代表动作测试已过。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G09",
+      "title": "场景美术与空间",
+      "requirement": "至少3张代表场景实图、高潮与结尾关键图；场景清单≥7个真正不同主场景、≥4套时段/天气主调；重要场景标3层景深及≥3种合理动态细节。静态图只验证设计与层次，不宣称动态完成。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G10",
+      "title": "色板与色彩剧本",
+      "requirement": "有总色板与子色板/映射方法，全片分段色彩剧本可一眼比较情绪变化。≥30%暖、≤55%冷、≥30%偏亮为后续整片目标，不能把色板或少数静态样图统计叫全片达标。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G11",
+      "title": "手绘标题两案",
+      "requirement": "两种不同构图/思路的像素标题，把故事母题融入字形；明确推荐。与前奏1.4–8.9秒绑定，不延长原曲。署名只歌名、深情版、杜宣达；不用原唱/词曲。P3呈静态设计/节奏脚本，5–10秒片头动画预览归P4。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G12",
+      "title": "字幕3×4样式板",
+      "requirement": "主歌/副歌/特殊段三变体均在明、暗、暖、冷四背景实渲，共12种组合；标题两案与署名也在四背景展示。字体同体系、色取色板、1逻辑像素描边+1偏移影、不纯黑白、装饰服从母题。最多3版位、≤14字/行、≤2行，避脸/关键动作。样式板用占位文字或运行时读取TXT，报告不复制歌词。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G13",
+      "title": "字体许可与来源",
+      "requirement": "Ark Pixel、Cubic11、Fusion Pixel、Zpix逐一查官方当前许可；assets/LICENSES.md有链接、时间、适用/限制。选定字体有许可副本、摘要、中文覆盖核验，未选字体不能含糊称都开放商用。素材清单区分原创代码绘制/字体/旧图仅对照来源。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G14",
+      "title": "旧版具体画面对照",
+      "requirement": "以P0已保存审计帧作只读证据，至少说明字幕网格、人物/场景比例、空间/光色、动作表达设计等具体新旧画面差异。静态设计改进不能冒称新动画流畅度已达标。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G15",
+      "title": "交付与检查",
+      "requirement": "可打开的统一审核入口，展示推荐故事、两标题、人物、场景、色彩剧本、字幕板和分镜概览。逐图视觉审阅；PNG尺寸/最近邻块/调色板/中文缺字/遮挡/时间覆盖等有机器记录。根六文档与stage-state同步P3待GATE-1；原输入与旧目录只读。",
+      "status": "awaiting_artifacts"
+    },
+    {
+      "id": "G16",
+      "title": "阶段边界",
+      "requirement": "GATE-1前不做高成本渲染；P3不输出全片、15–30秒复杂预览或P4动作测试视频。所有审核物标待用户验收；结束只请用户确认本GATE，不替其批准后关卡。",
+      "status": "awaiting_artifacts"
+    }
+  ]
+}

@@ -1,0 +1,347 @@
+{
+  "records": [
+    {
+      "who": "m",
+      "action": "idle",
+      "poses": 6,
+      "frames": 240,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/m/idle.mp4",
+      "strip": "assets/animation/p4-r1/m/idle-strip.png",
+      "metadata": "assets/animation/p4-r1/m/idle-metadata.json",
+      "distinct_strip_cells": 3
+    },
+    {
+      "who": "m",
+      "action": "walk",
+      "poses": 8,
+      "frames": 96,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/m/walk.mp4",
+      "strip": "assets/animation/p4-r1/m/walk-strip.png",
+      "metadata": "assets/animation/p4-r1/m/walk-metadata.json",
+      "distinct_strip_cells": 8
+    },
+    {
+      "who": "m",
+      "action": "stop",
+      "poses": 6,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/m/stop.mp4",
+      "strip": "assets/animation/p4-r1/m/stop-strip.png",
+      "metadata": "assets/animation/p4-r1/m/stop-metadata.json",
+      "distinct_strip_cells": 6
+    },
+    {
+      "who": "m",
+      "action": "turn",
+      "poses": 5,
+      "frames": 40,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/m/turn.mp4",
+      "strip": "assets/animation/p4-r1/m/turn-strip.png",
+      "metadata": "assets/animation/p4-r1/m/turn-metadata.json",
+      "distinct_strip_cells": 5
+    },
+    {
+      "who": "m",
+      "action": "sit",
+      "poses": 8,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/m/sit.mp4",
+      "strip": "assets/animation/p4-r1/m/sit-strip.png",
+      "metadata": "assets/animation/p4-r1/m/sit-metadata.json",
+      "distinct_strip_cells": 8
+    },
+    {
+      "who": "m",
+      "action": "standup",
+      "poses": 8,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/m/standup.mp4",
+      "strip": "assets/animation/p4-r1/m/standup-strip.png",
+      "metadata": "assets/animation/p4-r1/m/standup-metadata.json",
+      "distinct_strip_cells": 8
+    },
+    {
+      "who": "m",
+      "action": "look_down",
+      "poses": 6,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/m/look_down.mp4",
+      "strip": "assets/animation/p4-r1/m/look_down-strip.png",
+      "metadata": "assets/animation/p4-r1/m/look_down-metadata.json",
+      "distinct_strip_cells": 3
+    },
+    {
+      "who": "m",
+      "action": "look_up",
+      "poses": 6,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/m/look_up.mp4",
+      "strip": "assets/animation/p4-r1/m/look_up-strip.png",
+      "metadata": "assets/animation/p4-r1/m/look_up-metadata.json",
+      "distinct_strip_cells": 3
+    },
+    {
+      "who": "m",
+      "action": "look_back",
+      "poses": 5,
+      "frames": 40,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/m/look_back.mp4",
+      "strip": "assets/animation/p4-r1/m/look_back-strip.png",
+      "metadata": "assets/animation/p4-r1/m/look_back-metadata.json",
+      "distinct_strip_cells": 5
+    },
+    {
+      "who": "m",
+      "action": "reach",
+      "poses": 8,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/m/reach.mp4",
+      "strip": "assets/animation/p4-r1/m/reach-strip.png",
+      "metadata": "assets/animation/p4-r1/m/reach-metadata.json",
+      "distinct_strip_cells": 8
+    },
+    {
+      "who": "m",
+      "action": "withdraw",
+      "poses": 8,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/m/withdraw.mp4",
+      "strip": "assets/animation/p4-r1/m/withdraw-strip.png",
+      "metadata": "assets/animation/p4-r1/m/withdraw-metadata.json",
+      "distinct_strip_cells": 8
+    },
+    {
+      "who": "m",
+      "action": "grip",
+      "poses": 6,
+      "frames": 90,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/m/grip.mp4",
+      "strip": "assets/animation/p4-r1/m/grip-strip.png",
+      "metadata": "assets/animation/p4-r1/m/grip-metadata.json",
+      "distinct_strip_cells": 2
+    },
+    {
+      "who": "m",
+      "action": "tear",
+      "poses": 8,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/m/tear.mp4",
+      "strip": "assets/animation/p4-r1/m/tear-strip.png",
+      "metadata": "assets/animation/p4-r1/m/tear-metadata.json",
+      "distinct_strip_cells": 7
+    },
+    {
+      "who": "m",
+      "action": "step_up",
+      "poses": 8,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/m/step_up.mp4",
+      "strip": "assets/animation/p4-r1/m/step_up-strip.png",
+      "metadata": "assets/animation/p4-r1/m/step_up-metadata.json",
+      "distinct_strip_cells": 8
+    },
+    {
+      "who": "f",
+      "action": "idle",
+      "poses": 6,
+      "frames": 240,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/f/idle.mp4",
+      "strip": "assets/animation/p4-r1/f/idle-strip.png",
+      "metadata": "assets/animation/p4-r1/f/idle-metadata.json",
+      "distinct_strip_cells": 3
+    },
+    {
+      "who": "f",
+      "action": "walk",
+      "poses": 8,
+      "frames": 96,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/f/walk.mp4",
+      "strip": "assets/animation/p4-r1/f/walk-strip.png",
+      "metadata": "assets/animation/p4-r1/f/walk-metadata.json",
+      "distinct_strip_cells": 8
+    },
+    {
+      "who": "f",
+      "action": "stop",
+      "poses": 6,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/f/stop.mp4",
+      "strip": "assets/animation/p4-r1/f/stop-strip.png",
+      "metadata": "assets/animation/p4-r1/f/stop-metadata.json",
+      "distinct_strip_cells": 6
+    },
+    {
+      "who": "f",
+      "action": "turn",
+      "poses": 5,
+      "frames": 40,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/f/turn.mp4",
+      "strip": "assets/animation/p4-r1/f/turn-strip.png",
+      "metadata": "assets/animation/p4-r1/f/turn-metadata.json",
+      "distinct_strip_cells": 5
+    },
+    {
+      "who": "f",
+      "action": "sit",
+      "poses": 8,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/f/sit.mp4",
+      "strip": "assets/animation/p4-r1/f/sit-strip.png",
+      "metadata": "assets/animation/p4-r1/f/sit-metadata.json",
+      "distinct_strip_cells": 8
+    },
+    {
+      "who": "f",
+      "action": "standup",
+      "poses": 8,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/f/standup.mp4",
+      "strip": "assets/animation/p4-r1/f/standup-strip.png",
+      "metadata": "assets/animation/p4-r1/f/standup-metadata.json",
+      "distinct_strip_cells": 8
+    },
+    {
+      "who": "f",
+      "action": "look_down",
+      "poses": 6,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/f/look_down.mp4",
+      "strip": "assets/animation/p4-r1/f/look_down-strip.png",
+      "metadata": "assets/animation/p4-r1/f/look_down-metadata.json",
+      "distinct_strip_cells": 3
+    },
+    {
+      "who": "f",
+      "action": "look_up",
+      "poses": 6,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/f/look_up.mp4",
+      "strip": "assets/animation/p4-r1/f/look_up-strip.png",
+      "metadata": "assets/animation/p4-r1/f/look_up-metadata.json",
+      "distinct_strip_cells": 3
+    },
+    {
+      "who": "f",
+      "action": "look_back",
+      "poses": 5,
+      "frames": 40,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/f/look_back.mp4",
+      "strip": "assets/animation/p4-r1/f/look_back-strip.png",
+      "metadata": "assets/animation/p4-r1/f/look_back-metadata.json",
+      "distinct_strip_cells": 5
+    },
+    {
+      "who": "f",
+      "action": "reach",
+      "poses": 8,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/f/reach.mp4",
+      "strip": "assets/animation/p4-r1/f/reach-strip.png",
+      "metadata": "assets/animation/p4-r1/f/reach-metadata.json",
+      "distinct_strip_cells": 8
+    },
+    {
+      "who": "f",
+      "action": "withdraw",
+      "poses": 8,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/f/withdraw.mp4",
+      "strip": "assets/animation/p4-r1/f/withdraw-strip.png",
+      "metadata": "assets/animation/p4-r1/f/withdraw-metadata.json",
+      "distinct_strip_cells": 8
+    },
+    {
+      "who": "f",
+      "action": "grip",
+      "poses": 6,
+      "frames": 90,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/f/grip.mp4",
+      "strip": "assets/animation/p4-r1/f/grip-strip.png",
+      "metadata": "assets/animation/p4-r1/f/grip-metadata.json",
+      "distinct_strip_cells": 2
+    },
+    {
+      "who": "f",
+      "action": "tear",
+      "poses": 8,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/f/tear.mp4",
+      "strip": "assets/animation/p4-r1/f/tear-strip.png",
+      "metadata": "assets/animation/p4-r1/f/tear-metadata.json",
+      "distinct_strip_cells": 7
+    },
+    {
+      "who": "f",
+      "action": "step_up",
+      "poses": 8,
+      "frames": 48,
+      "fps": 30,
+      "video": "assets/animation/p4-r1/f/step_up.mp4",
+      "strip": "assets/animation/p4-r1/f/step_up-strip.png",
+      "metadata": "assets/animation/p4-r1/f/step_up-metadata.json",
+      "distinct_strip_cells": 8
+    }
+  ],
+  "validation": {
+    "scope": "P4 articulated action technical checks, not artistic/user acceptance",
+    "walk_planted_slip_max_px": 0.0,
+    "walk_slip_below1": true,
+    "blink_onsets_frames": [
+      102,
+      231,
+      345,
+      492,
+      601,
+      703,
+      832
+    ],
+    "blink_intervals_seconds": [
+      4.3,
+      3.8,
+      4.9,
+      3.6333333333333333,
+      3.4,
+      4.3
+    ],
+    "all_actions_independent_video_and_strip": true,
+    "all_strips_distinct_pose_count": false,
+    "secondary_offsets_seen": [
+      -1,
+      0,
+      1
+    ],
+    "all_pending_gate2": true
+  },
+  "interface": "draw_actor(q,x,foot,who,view,action,frame=0,prop=None,progress=None)",
+  "walk_rule": "x=base+walk_root(frame,direction); foot fixed during stance; 1px/2 output frames",
+  "source_file": "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\scripts\\p4_character.py",
+  "palette": "approved master96",
+  "approved": false
+}

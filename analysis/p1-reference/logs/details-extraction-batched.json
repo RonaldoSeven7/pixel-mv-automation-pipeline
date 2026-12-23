@@ -1,0 +1,53 @@
+[
+  {
+    "command": [
+      "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffmpeg.exe",
+      "-v",
+      "error",
+      "-n",
+      "-i",
+      "D:\\桌面文件\\新建文件夹 (2)\\cankao.mp4",
+      "-vf",
+      "crop=2312:1294:86:0,select=eq(n\\,0)+eq(n\\,3)+eq(n\\,6)+eq(n\\,9)+eq(n\\,12)+eq(n\\,15)+eq(n\\,18)+eq(n\\,21)+eq(n\\,24)+eq(n\\,27)+eq(n\\,30)+eq(n\\,480)+eq(n\\,483)+eq(n\\,486)+eq(n\\,489)+eq(n\\,492)+eq(n\\,495)+eq(n\\,498)+eq(n\\,501)+eq(n\\,504)+eq(n\\,507)+eq(n\\,510)+eq(n\\,636)+eq(n\\,641)+eq(n\\,646)+eq(n\\,1175)+eq(n\\,1180)+eq(n\\,1185)+eq(n\\,1282)+eq(n\\,1287)+eq(n\\,1292)+eq(n\\,1379)+eq(n\\,1384)+eq(n\\,1389)+eq(n\\,1681)+eq(n\\,1686)+eq(n\\,1691)+eq(n\\,1889)+eq(n\\,1894)+eq(n\\,1899)+eq(n\\,2253)+eq(n\\,2258)+eq(n\\,2263)+eq(n\\,2402)+eq(n\\,2407)+eq(n\\,2412)+eq(n\\,2667)+eq(n\\,2672)+eq(n\\,2677)+eq(n\\,2741)+eq(n\\,2746)+eq(n\\,2751)+eq(n\\,3384)+eq(n\\,3389)+eq(n\\,3394)+eq(n\\,3515)+eq(n\\,3520)+eq(n\\,3525)+eq(n\\,3539)+eq(n\\,3544),scale=1156:648:flags=neighbor",
+      "-fps_mode",
+      "passthrough",
+      "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p1-reference\\details\\frames\\b0000-%04d.png"
+    ],
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "command": [
+      "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffmpeg.exe",
+      "-v",
+      "error",
+      "-n",
+      "-i",
+      "D:\\桌面文件\\新建文件夹 (2)\\cankao.mp4",
+      "-vf",
+      "crop=2312:1294:86:0,select=eq(n\\,3549)+eq(n\\,3716)+eq(n\\,3721)+eq(n\\,3726)+eq(n\\,3760)+eq(n\\,3765)+eq(n\\,3770)+eq(n\\,4050)+eq(n\\,4051)+eq(n\\,4052)+eq(n\\,4053)+eq(n\\,4054)+eq(n\\,4055)+eq(n\\,4056)+eq(n\\,4057)+eq(n\\,4058)+eq(n\\,4059)+eq(n\\,4060)+eq(n\\,4061)+eq(n\\,4062)+eq(n\\,4063)+eq(n\\,4064)+eq(n\\,4065)+eq(n\\,4066)+eq(n\\,4067)+eq(n\\,4068)+eq(n\\,4069)+eq(n\\,4070)+eq(n\\,4071)+eq(n\\,4072)+eq(n\\,4073)+eq(n\\,4190)+eq(n\\,4195)+eq(n\\,4200)+eq(n\\,4282)+eq(n\\,4287)+eq(n\\,4292)+eq(n\\,4470)+eq(n\\,4475)+eq(n\\,4480)+eq(n\\,4589)+eq(n\\,4594)+eq(n\\,4599)+eq(n\\,4753)+eq(n\\,4758)+eq(n\\,4763)+eq(n\\,4770)+eq(n\\,4773)+eq(n\\,4776)+eq(n\\,4779)+eq(n\\,4782)+eq(n\\,4785)+eq(n\\,4788)+eq(n\\,4791)+eq(n\\,4794)+eq(n\\,4797)+eq(n\\,4800)+eq(n\\,4834)+eq(n\\,4839)+eq(n\\,4844),scale=1156:648:flags=neighbor",
+      "-fps_mode",
+      "passthrough",
+      "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p1-reference\\details\\frames\\b0060-%04d.png"
+    ],
+    "exit_code": 0,
+    "stderr": ""
+  },
+  {
+    "command": [
+      "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffmpeg.exe",
+      "-v",
+      "error",
+      "-n",
+      "-i",
+      "D:\\桌面文件\\新建文件夹 (2)\\cankao.mp4",
+      "-vf",
+      "crop=2312:1294:86:0,select=eq(n\\,4951)+eq(n\\,4956)+eq(n\\,4961)+eq(n\\,5347)+eq(n\\,5352)+eq(n\\,5357)+eq(n\\,5397)+eq(n\\,5402)+eq(n\\,5407)+eq(n\\,5812)+eq(n\\,5817)+eq(n\\,5822)+eq(n\\,5975)+eq(n\\,5980)+eq(n\\,5985)+eq(n\\,6148)+eq(n\\,6153)+eq(n\\,6158)+eq(n\\,6325)+eq(n\\,6330)+eq(n\\,6335)+eq(n\\,6385)+eq(n\\,6390)+eq(n\\,6395)+eq(n\\,6856)+eq(n\\,6861)+eq(n\\,6866)+eq(n\\,7126)+eq(n\\,7131)+eq(n\\,7136)+eq(n\\,7190)+eq(n\\,7195)+eq(n\\,7200)+eq(n\\,7268)+eq(n\\,7273)+eq(n\\,7278)+eq(n\\,7522)+eq(n\\,7527)+eq(n\\,7532)+eq(n\\,7725)+eq(n\\,7730)+eq(n\\,7735)+eq(n\\,7914)+eq(n\\,7920)+eq(n\\,7926)+eq(n\\,7932)+eq(n\\,7938)+eq(n\\,7944)+eq(n\\,7950)+eq(n\\,7956)+eq(n\\,7962)+eq(n\\,7968)+eq(n\\,8076)+eq(n\\,8090)+eq(n\\,8095),scale=1156:648:flags=neighbor",
+      "-fps_mode",
+      "passthrough",
+      "D:\\桌面文件\\新建文件夹 (2)\\泪桥_像素MV_重制版\\analysis\\p1-reference\\details\\frames\\b0120-%04d.png"
+    ],
+    "exit_code": 0,
+    "stderr": ""
+  }
+]

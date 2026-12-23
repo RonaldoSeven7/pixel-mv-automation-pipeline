@@ -1,0 +1,19 @@
+{
+  "scope": "After still-only storyboard refinements, preserve completed videos if every native frame reproduces exactly under current code",
+  "current_engine_sha256": "2da6a84aa06ea8b13e9945dee9d115b660396ce5421502a3e3d316b0ebf8ba9d",
+  "clips": {
+    "sample": {
+      "frames_verified": 709,
+      "bad_frames": [],
+      "all_native_frames_identical": true,
+      "video_sha256": "89e88bf7eae08613464452c411243805311742d625703259812596ea08146aa8"
+    },
+    "opening": {
+      "frames_verified": 268,
+      "bad_frames": [],
+      "all_native_frames_identical": true,
+      "video_sha256": "c3b4c5ac38e023214a9d2ab019d4b8a3eea279825a4b41903f4d68ac38fc0f6a"
+    }
+  },
+  "all_pass": true
+}

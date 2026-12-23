@@ -1,0 +1,25 @@
+{
+  "integrated_lufs": -35.2,
+  "lra_lu": 3.8,
+  "true_peak_dbtp": -20.2,
+  "silence_threshold_dbfs": -65,
+  "minimum_silence_s": 0.1,
+  "silence_events": [
+    {
+      "kind": "start",
+      "time_s": 0.0
+    },
+    {
+      "kind": "end",
+      "time_s": 1.394739
+    },
+    {
+      "kind": "start",
+      "time_s": 204.942721
+    },
+    {
+      "kind": "end",
+      "time_s": 205.662041
+    }
+  ]
+}

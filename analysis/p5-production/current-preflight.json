@@ -1,0 +1,89 @@
+{
+  "shots_done": [
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11",
+    "S12",
+    "S13",
+    "S14",
+    "S15",
+    "S16",
+    "S17",
+    "S18",
+    "S19",
+    "S20",
+    "S21",
+    "S22"
+  ],
+  "slip_count": 0,
+  "slips": [],
+  "jump_count": 0,
+  "jumps": [],
+  "hand_error_count": 8,
+  "hand_errors": [
+    {
+      "shot": "S22",
+      "frame": 4767,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S22",
+      "frame": 4768,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S22",
+      "frame": 4769,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S22",
+      "frame": 4770,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S22",
+      "frame": 4771,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S22",
+      "frame": 4772,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S22",
+      "frame": 4773,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S22",
+      "frame": 4774,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    }
+  ]
+}

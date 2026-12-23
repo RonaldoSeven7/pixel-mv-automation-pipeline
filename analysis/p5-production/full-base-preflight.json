@@ -1,0 +1,210 @@
+{
+  "frames": 6170,
+  "slips": [
+    {
+      "shot": "S25",
+      "frame": 5540,
+      "who": "m",
+      "foot": "right",
+      "delta": 2.0,
+      "action": "walk"
+    },
+    {
+      "shot": "S25",
+      "frame": 5540,
+      "who": "f",
+      "foot": "right",
+      "delta": 6.0,
+      "action": "walk"
+    },
+    {
+      "shot": "S25",
+      "frame": 5584,
+      "who": "m",
+      "foot": "left",
+      "delta": 8.0,
+      "action": "step_down"
+    },
+    {
+      "shot": "S25",
+      "frame": 5584,
+      "who": "m",
+      "foot": "right",
+      "delta": 5.0,
+      "action": "step_down"
+    },
+    {
+      "shot": "S25",
+      "frame": 5584,
+      "who": "f",
+      "foot": "left",
+      "delta": 8.0,
+      "action": "step_down"
+    },
+    {
+      "shot": "S25",
+      "frame": 5584,
+      "who": "f",
+      "foot": "right",
+      "delta": 5.0,
+      "action": "step_down"
+    }
+  ],
+  "jumps": [],
+  "hand_errors": [
+    {
+      "shot": "S22",
+      "frame": 4767,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S22",
+      "frame": 4768,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S22",
+      "frame": 4769,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S22",
+      "frame": 4770,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S22",
+      "frame": 4771,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S22",
+      "frame": 4772,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S22",
+      "frame": 4773,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S22",
+      "frame": 4774,
+      "who": "m",
+      "hand": "left",
+      "error": 1.0
+    },
+    {
+      "shot": "S23",
+      "frame": 4960,
+      "who": "f",
+      "hand": "left",
+      "error": 1.414214
+    },
+    {
+      "shot": "S23",
+      "frame": 4961,
+      "who": "f",
+      "hand": "left",
+      "error": 1.414214
+    },
+    {
+      "shot": "S23",
+      "frame": 4962,
+      "who": "f",
+      "hand": "left",
+      "error": 1.414214
+    },
+    {
+      "shot": "S23",
+      "frame": 4963,
+      "who": "f",
+      "hand": "left",
+      "error": 1.414214
+    },
+    {
+      "shot": "S23",
+      "frame": 4964,
+      "who": "f",
+      "hand": "left",
+      "error": 1.414214
+    },
+    {
+      "shot": "S23",
+      "frame": 4965,
+      "who": "f",
+      "hand": "left",
+      "error": 1.414214
+    },
+    {
+      "shot": "S23",
+      "frame": 4966,
+      "who": "f",
+      "hand": "left",
+      "error": 1.414214
+    },
+    {
+      "shot": "S23",
+      "frame": 4967,
+      "who": "f",
+      "hand": "left",
+      "error": 1.414214
+    },
+    {
+      "shot": "S23",
+      "frame": 4968,
+      "who": "f",
+      "hand": "left",
+      "error": 1.414214
+    },
+    {
+      "shot": "S23",
+      "frame": 4969,
+      "who": "f",
+      "hand": "left",
+      "error": 1.414214
+    },
+    {
+      "shot": "S23",
+      "frame": 4970,
+      "who": "f",
+      "hand": "left",
+      "error": 1.414214
+    },
+    {
+      "shot": "S23",
+      "frame": 4971,
+      "who": "f",
+      "hand": "left",
+      "error": 1.414214
+    },
+    {
+      "shot": "S23",
+      "frame": 4972,
+      "who": "f",
+      "hand": "left",
+      "error": 1.414214
+    },
+    {
+      "shot": "S23",
+      "frame": 4973,
+      "who": "f",
+      "hand": "left",
+      "error": 1.414214
+    }
+  ]
+}

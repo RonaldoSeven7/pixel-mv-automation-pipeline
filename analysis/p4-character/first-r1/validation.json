@@ -1,0 +1,30 @@
+{
+  "scope": "P4 articulated action technical checks, not artistic/user acceptance",
+  "walk_planted_slip_max_px": 0.0,
+  "walk_slip_below1": true,
+  "blink_onsets_frames": [
+    102,
+    231,
+    345,
+    492,
+    601,
+    703,
+    832
+  ],
+  "blink_intervals_seconds": [
+    4.3,
+    3.8,
+    4.9,
+    3.6333333333333333,
+    3.4,
+    4.3
+  ],
+  "all_actions_independent_video_and_strip": true,
+  "all_strips_distinct_pose_count": false,
+  "secondary_offsets_seen": [
+    -1,
+    0,
+    1
+  ],
+  "all_pending_gate2": true
+}

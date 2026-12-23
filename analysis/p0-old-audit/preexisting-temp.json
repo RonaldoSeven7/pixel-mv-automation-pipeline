@@ -1,0 +1,2165 @@
+{
+  "note": "Preexisting files, provenance unverified. Preserved; not accepted as P1 evidence.",
+  "files": [
+    {
+      "path": "temp/ref_frames/frame_0001.jpg",
+      "size": 31693
+    },
+    {
+      "path": "temp/ref_frames/frame_0002.jpg",
+      "size": 17575
+    },
+    {
+      "path": "temp/ref_frames/frame_0003.jpg",
+      "size": 17605
+    },
+    {
+      "path": "temp/ref_frames/frame_0004.jpg",
+      "size": 18516
+    },
+    {
+      "path": "temp/ref_frames/frame_0005.jpg",
+      "size": 18572
+    },
+    {
+      "path": "temp/ref_frames/frame_0006.jpg",
+      "size": 18498
+    },
+    {
+      "path": "temp/ref_frames/frame_0007.jpg",
+      "size": 18568
+    },
+    {
+      "path": "temp/ref_frames/frame_0008.jpg",
+      "size": 20020
+    },
+    {
+      "path": "temp/ref_frames/frame_0009.jpg",
+      "size": 20215
+    },
+    {
+      "path": "temp/ref_frames/frame_0010.jpg",
+      "size": 20090
+    },
+    {
+      "path": "temp/ref_frames/frame_0011.jpg",
+      "size": 20210
+    },
+    {
+      "path": "temp/ref_frames/frame_0012.jpg",
+      "size": 20237
+    },
+    {
+      "path": "temp/ref_frames/frame_0013.jpg",
+      "size": 20997
+    },
+    {
+      "path": "temp/ref_frames/frame_0014.jpg",
+      "size": 21091
+    },
+    {
+      "path": "temp/ref_frames/frame_0015.jpg",
+      "size": 21028
+    },
+    {
+      "path": "temp/ref_frames/frame_0016.jpg",
+      "size": 21077
+    },
+    {
+      "path": "temp/ref_frames/frame_0017.jpg",
+      "size": 21160
+    },
+    {
+      "path": "temp/ref_frames/frame_0018.jpg",
+      "size": 21277
+    },
+    {
+      "path": "temp/ref_frames/frame_0019.jpg",
+      "size": 21418
+    },
+    {
+      "path": "temp/ref_frames/frame_0020.jpg",
+      "size": 21622
+    },
+    {
+      "path": "temp/ref_frames/frame_0021.jpg",
+      "size": 21891
+    },
+    {
+      "path": "temp/ref_frames/frame_0022.jpg",
+      "size": 21871
+    },
+    {
+      "path": "temp/ref_frames/frame_0023.jpg",
+      "size": 22016
+    },
+    {
+      "path": "temp/ref_frames/frame_0024.jpg",
+      "size": 22099
+    },
+    {
+      "path": "temp/ref_frames/frame_0025.jpg",
+      "size": 22197
+    },
+    {
+      "path": "temp/ref_frames/frame_0026.jpg",
+      "size": 22163
+    },
+    {
+      "path": "temp/ref_frames/frame_0027.jpg",
+      "size": 22164
+    },
+    {
+      "path": "temp/ref_frames/frame_0028.jpg",
+      "size": 22146
+    },
+    {
+      "path": "temp/ref_frames/frame_0029.jpg",
+      "size": 22176
+    },
+    {
+      "path": "temp/ref_frames/frame_0030.jpg",
+      "size": 22179
+    },
+    {
+      "path": "temp/ref_frames/frame_0031.jpg",
+      "size": 22187
+    },
+    {
+      "path": "temp/ref_frames/frame_0032.jpg",
+      "size": 22173
+    },
+    {
+      "path": "temp/ref_frames/frame_0033.jpg",
+      "size": 22555
+    },
+    {
+      "path": "temp/ref_frames/frame_0034.jpg",
+      "size": 27284
+    },
+    {
+      "path": "temp/ref_frames/frame_0035.jpg",
+      "size": 27538
+    },
+    {
+      "path": "temp/ref_frames/frame_0036.jpg",
+      "size": 28012
+    },
+    {
+      "path": "temp/ref_frames/frame_0037.jpg",
+      "size": 28482
+    },
+    {
+      "path": "temp/ref_frames/frame_0038.jpg",
+      "size": 28564
+    },
+    {
+      "path": "temp/ref_frames/frame_0039.jpg",
+      "size": 28013
+    },
+    {
+      "path": "temp/ref_frames/frame_0040.jpg",
+      "size": 28851
+    },
+    {
+      "path": "temp/ref_frames/frame_0041.jpg",
+      "size": 28857
+    },
+    {
+      "path": "temp/ref_frames/frame_0042.jpg",
+      "size": 28551
+    },
+    {
+      "path": "temp/ref_frames/frame_0043.jpg",
+      "size": 17011
+    },
+    {
+      "path": "temp/ref_frames/frame_0044.jpg",
+      "size": 20598
+    },
+    {
+      "path": "temp/ref_frames/frame_0045.jpg",
+      "size": 20558
+    },
+    {
+      "path": "temp/ref_frames/frame_0046.jpg",
+      "size": 20876
+    },
+    {
+      "path": "temp/ref_frames/frame_0047.jpg",
+      "size": 21608
+    },
+    {
+      "path": "temp/ref_frames/frame_0048.jpg",
+      "size": 20006
+    },
+    {
+      "path": "temp/ref_frames/frame_0049.jpg",
+      "size": 20970
+    },
+    {
+      "path": "temp/ref_frames/frame_0050.jpg",
+      "size": 21016
+    },
+    {
+      "path": "temp/ref_frames/frame_0051.jpg",
+      "size": 21783
+    },
+    {
+      "path": "temp/ref_frames/frame_0052.jpg",
+      "size": 21843
+    },
+    {
+      "path": "temp/ref_frames/frame_0053.jpg",
+      "size": 22636
+    },
+    {
+      "path": "temp/ref_frames/frame_0054.jpg",
+      "size": 22202
+    },
+    {
+      "path": "temp/ref_frames/frame_0055.jpg",
+      "size": 22657
+    },
+    {
+      "path": "temp/ref_frames/frame_0056.jpg",
+      "size": 24240
+    },
+    {
+      "path": "temp/ref_frames/frame_0057.jpg",
+      "size": 34190
+    },
+    {
+      "path": "temp/ref_frames/frame_0058.jpg",
+      "size": 31091
+    },
+    {
+      "path": "temp/ref_frames/frame_0059.jpg",
+      "size": 33015
+    },
+    {
+      "path": "temp/ref_frames/frame_0060.jpg",
+      "size": 33166
+    },
+    {
+      "path": "temp/ref_frames/frame_0061.jpg",
+      "size": 35278
+    },
+    {
+      "path": "temp/ref_frames/frame_0062.jpg",
+      "size": 31110
+    },
+    {
+      "path": "temp/ref_frames/frame_0063.jpg",
+      "size": 35691
+    },
+    {
+      "path": "temp/ref_frames/frame_0064.jpg",
+      "size": 36301
+    },
+    {
+      "path": "temp/ref_frames/frame_0065.jpg",
+      "size": 33471
+    },
+    {
+      "path": "temp/ref_frames/frame_0066.jpg",
+      "size": 35852
+    },
+    {
+      "path": "temp/ref_frames/frame_0067.jpg",
+      "size": 35602
+    },
+    {
+      "path": "temp/ref_frames/frame_0068.jpg",
+      "size": 35669
+    },
+    {
+      "path": "temp/ref_frames/frame_0069.jpg",
+      "size": 32832
+    },
+    {
+      "path": "temp/ref_frames/frame_0070.jpg",
+      "size": 35759
+    },
+    {
+      "path": "temp/ref_frames/frame_0071.jpg",
+      "size": 36648
+    },
+    {
+      "path": "temp/ref_frames/frame_0072.jpg",
+      "size": 32400
+    },
+    {
+      "path": "temp/ref_frames/frame_0073.jpg",
+      "size": 36721
+    },
+    {
+      "path": "temp/ref_frames/frame_0074.jpg",
+      "size": 34753
+    },
+    {
+      "path": "temp/ref_frames/frame_0075.jpg",
+      "size": 35105
+    },
+    {
+      "path": "temp/ref_frames/frame_0076.jpg",
+      "size": 35839
+    },
+    {
+      "path": "temp/ref_frames/frame_0077.jpg",
+      "size": 35944
+    },
+    {
+      "path": "temp/ref_frames/frame_0078.jpg",
+      "size": 36902
+    },
+    {
+      "path": "temp/ref_frames/frame_0079.jpg",
+      "size": 32001
+    },
+    {
+      "path": "temp/ref_frames/frame_0080.jpg",
+      "size": 29061
+    },
+    {
+      "path": "temp/ref_frames/frame_0081.jpg",
+      "size": 32006
+    },
+    {
+      "path": "temp/ref_frames/frame_0082.jpg",
+      "size": 29755
+    },
+    {
+      "path": "temp/ref_frames/frame_0083.jpg",
+      "size": 30270
+    },
+    {
+      "path": "temp/ref_frames/frame_0084.jpg",
+      "size": 32237
+    },
+    {
+      "path": "temp/ref_frames/frame_0085.jpg",
+      "size": 30320
+    },
+    {
+      "path": "temp/ref_frames/frame_0086.jpg",
+      "size": 28989
+    },
+    {
+      "path": "temp/ref_frames/frame_0087.jpg",
+      "size": 27598
+    },
+    {
+      "path": "temp/ref_frames/frame_0088.jpg",
+      "size": 35027
+    },
+    {
+      "path": "temp/ref_frames/frame_0089.jpg",
+      "size": 36491
+    },
+    {
+      "path": "temp/ref_frames/frame_0090.jpg",
+      "size": 37679
+    },
+    {
+      "path": "temp/ref_frames/frame_0091.jpg",
+      "size": 37672
+    },
+    {
+      "path": "temp/ref_frames/frame_0092.jpg",
+      "size": 37834
+    },
+    {
+      "path": "temp/ref_frames/frame_0093.jpg",
+      "size": 34133
+    },
+    {
+      "path": "temp/ref_frames/frame_0094.jpg",
+      "size": 35123
+    },
+    {
+      "path": "temp/ref_frames/frame_0095.jpg",
+      "size": 37475
+    },
+    {
+      "path": "temp/ref_frames/frame_0096.jpg",
+      "size": 33527
+    },
+    {
+      "path": "temp/ref_frames/frame_0097.jpg",
+      "size": 28883
+    },
+    {
+      "path": "temp/ref_frames/frame_0098.jpg",
+      "size": 30827
+    },
+    {
+      "path": "temp/ref_frames/frame_0099.jpg",
+      "size": 30790
+    },
+    {
+      "path": "temp/ref_frames/frame_0100.jpg",
+      "size": 31069
+    },
+    {
+      "path": "temp/ref_frames/frame_0101.jpg",
+      "size": 30649
+    },
+    {
+      "path": "temp/ref_frames/frame_0102.jpg",
+      "size": 30645
+    },
+    {
+      "path": "temp/ref_frames/frame_0103.jpg",
+      "size": 30104
+    },
+    {
+      "path": "temp/ref_frames/frame_0104.jpg",
+      "size": 30128
+    },
+    {
+      "path": "temp/ref_frames/frame_0105.jpg",
+      "size": 29848
+    },
+    {
+      "path": "temp/ref_frames/frame_0106.jpg",
+      "size": 30200
+    },
+    {
+      "path": "temp/ref_frames/frame_0107.jpg",
+      "size": 30846
+    },
+    {
+      "path": "temp/ref_frames/frame_0108.jpg",
+      "size": 30223
+    },
+    {
+      "path": "temp/ref_frames/frame_0109.jpg",
+      "size": 30481
+    },
+    {
+      "path": "temp/ref_frames/frame_0110.jpg",
+      "size": 30599
+    },
+    {
+      "path": "temp/ref_frames/frame_0111.jpg",
+      "size": 30432
+    },
+    {
+      "path": "temp/ref_frames/frame_0112.jpg",
+      "size": 30515
+    },
+    {
+      "path": "temp/ref_frames/frame_0113.jpg",
+      "size": 17307
+    },
+    {
+      "path": "temp/ref_frames/frame_0114.jpg",
+      "size": 26570
+    },
+    {
+      "path": "temp/ref_frames/frame_0115.jpg",
+      "size": 28387
+    },
+    {
+      "path": "temp/ref_frames/frame_0116.jpg",
+      "size": 28004
+    },
+    {
+      "path": "temp/ref_frames/frame_0117.jpg",
+      "size": 27959
+    },
+    {
+      "path": "temp/ref_frames/frame_0118.jpg",
+      "size": 27929
+    },
+    {
+      "path": "temp/ref_frames/frame_0119.jpg",
+      "size": 27928
+    },
+    {
+      "path": "temp/ref_frames/frame_0120.jpg",
+      "size": 28009
+    },
+    {
+      "path": "temp/ref_frames/frame_0121.jpg",
+      "size": 27738
+    },
+    {
+      "path": "temp/ref_frames/frame_0122.jpg",
+      "size": 27766
+    },
+    {
+      "path": "temp/ref_frames/frame_0123.jpg",
+      "size": 28586
+    },
+    {
+      "path": "temp/ref_frames/frame_0124.jpg",
+      "size": 28055
+    },
+    {
+      "path": "temp/ref_frames/frame_0125.jpg",
+      "size": 28068
+    },
+    {
+      "path": "temp/ref_frames/frame_0126.jpg",
+      "size": 27997
+    },
+    {
+      "path": "temp/ref_frames/frame_0127.jpg",
+      "size": 26050
+    },
+    {
+      "path": "temp/ref_frames/frame_0128.jpg",
+      "size": 26091
+    },
+    {
+      "path": "temp/ref_frames/frame_0129.jpg",
+      "size": 27104
+    },
+    {
+      "path": "temp/ref_frames/frame_0130.jpg",
+      "size": 32693
+    },
+    {
+      "path": "temp/ref_frames/frame_0131.jpg",
+      "size": 35556
+    },
+    {
+      "path": "temp/ref_frames/frame_0132.jpg",
+      "size": 35089
+    },
+    {
+      "path": "temp/ref_frames/frame_0133.jpg",
+      "size": 35102
+    },
+    {
+      "path": "temp/ref_frames/frame_0134.jpg",
+      "size": 34453
+    },
+    {
+      "path": "temp/ref_frames/frame_0135.jpg",
+      "size": 34363
+    },
+    {
+      "path": "temp/ref_frames/frame_0136.jpg",
+      "size": 37589
+    },
+    {
+      "path": "temp/ref_frames/frame_0137.jpg",
+      "size": 35227
+    },
+    {
+      "path": "temp/ref_frames/frame_0138.jpg",
+      "size": 35137
+    },
+    {
+      "path": "temp/ref_frames/frame_0139.jpg",
+      "size": 34236
+    },
+    {
+      "path": "temp/ref_frames/frame_0140.jpg",
+      "size": 31962
+    },
+    {
+      "path": "temp/ref_frames/frame_0141.jpg",
+      "size": 32410
+    },
+    {
+      "path": "temp/ref_frames/frame_0142.jpg",
+      "size": 32994
+    },
+    {
+      "path": "temp/ref_frames/frame_0143.jpg",
+      "size": 33164
+    },
+    {
+      "path": "temp/ref_frames/frame_0144.jpg",
+      "size": 33210
+    },
+    {
+      "path": "temp/ref_frames/frame_0145.jpg",
+      "size": 34391
+    },
+    {
+      "path": "temp/ref_frames/frame_0146.jpg",
+      "size": 34941
+    },
+    {
+      "path": "temp/ref_frames/frame_0147.jpg",
+      "size": 35255
+    },
+    {
+      "path": "temp/ref_frames/frame_0148.jpg",
+      "size": 34690
+    },
+    {
+      "path": "temp/ref_frames/frame_0149.jpg",
+      "size": 34550
+    },
+    {
+      "path": "temp/ref_frames/frame_0150.jpg",
+      "size": 34750
+    },
+    {
+      "path": "temp/ref_frames/frame_0151.jpg",
+      "size": 22481
+    },
+    {
+      "path": "temp/ref_frames/frame_0152.jpg",
+      "size": 44747
+    },
+    {
+      "path": "temp/ref_frames/frame_0153.jpg",
+      "size": 44051
+    },
+    {
+      "path": "temp/ref_frames/frame_0154.jpg",
+      "size": 44367
+    },
+    {
+      "path": "temp/ref_frames/frame_0155.jpg",
+      "size": 45722
+    },
+    {
+      "path": "temp/ref_frames/frame_0156.jpg",
+      "size": 47282
+    },
+    {
+      "path": "temp/ref_frames/frame_0157.jpg",
+      "size": 47374
+    },
+    {
+      "path": "temp/ref_frames/frame_0158.jpg",
+      "size": 47102
+    },
+    {
+      "path": "temp/ref_frames/frame_0159.jpg",
+      "size": 46742
+    },
+    {
+      "path": "temp/ref_frames/frame_0160.jpg",
+      "size": 46814
+    },
+    {
+      "path": "temp/ref_frames/frame_0161.jpg",
+      "size": 43500
+    },
+    {
+      "path": "temp/ref_frames/frame_0162.jpg",
+      "size": 44707
+    },
+    {
+      "path": "temp/ref_frames/frame_0163.jpg",
+      "size": 45189
+    },
+    {
+      "path": "temp/ref_frames/frame_0164.jpg",
+      "size": 45652
+    },
+    {
+      "path": "temp/ref_frames/frame_0165.jpg",
+      "size": 46784
+    },
+    {
+      "path": "temp/ref_frames/frame_0166.jpg",
+      "size": 46600
+    },
+    {
+      "path": "temp/ref_frames/frame_0167.jpg",
+      "size": 46643
+    },
+    {
+      "path": "temp/ref_frames/frame_0168.jpg",
+      "size": 45837
+    },
+    {
+      "path": "temp/ref_frames/frame_0169.jpg",
+      "size": 36044
+    },
+    {
+      "path": "temp/ref_frames/frame_0170.jpg",
+      "size": 36515
+    },
+    {
+      "path": "temp/ref_frames/frame_0171.jpg",
+      "size": 37026
+    },
+    {
+      "path": "temp/ref_frames/frame_0172.jpg",
+      "size": 36544
+    },
+    {
+      "path": "temp/ref_frames/frame_0173.jpg",
+      "size": 36174
+    },
+    {
+      "path": "temp/ref_frames/frame_0174.jpg",
+      "size": 36230
+    },
+    {
+      "path": "temp/ref_frames/frame_0175.jpg",
+      "size": 36384
+    },
+    {
+      "path": "temp/ref_frames/frame_0176.jpg",
+      "size": 36410
+    },
+    {
+      "path": "temp/ref_frames/frame_0177.jpg",
+      "size": 36711
+    },
+    {
+      "path": "temp/ref_frames/frame_0178.jpg",
+      "size": 36510
+    },
+    {
+      "path": "temp/ref_frames/frame_0179.jpg",
+      "size": 27712
+    },
+    {
+      "path": "temp/ref_frames/frame_0180.jpg",
+      "size": 26224
+    },
+    {
+      "path": "temp/ref_frames/frame_0181.jpg",
+      "size": 26283
+    },
+    {
+      "path": "temp/ref_frames/frame_0182.jpg",
+      "size": 25998
+    },
+    {
+      "path": "temp/ref_frames/frame_0183.jpg",
+      "size": 25789
+    },
+    {
+      "path": "temp/ref_frames/frame_0184.jpg",
+      "size": 24879
+    },
+    {
+      "path": "temp/ref_frames/frame_0185.jpg",
+      "size": 36397
+    },
+    {
+      "path": "temp/ref_frames/frame_0186.jpg",
+      "size": 36836
+    },
+    {
+      "path": "temp/ref_frames/frame_0187.jpg",
+      "size": 36173
+    },
+    {
+      "path": "temp/ref_frames/frame_0188.jpg",
+      "size": 35613
+    },
+    {
+      "path": "temp/ref_frames/frame_0189.jpg",
+      "size": 35103
+    },
+    {
+      "path": "temp/ref_frames/frame_0190.jpg",
+      "size": 32970
+    },
+    {
+      "path": "temp/ref_frames/frame_0191.jpg",
+      "size": 33277
+    },
+    {
+      "path": "temp/ref_frames/frame_0192.jpg",
+      "size": 33060
+    },
+    {
+      "path": "temp/ref_frames/frame_0193.jpg",
+      "size": 32993
+    },
+    {
+      "path": "temp/ref_frames/frame_0194.jpg",
+      "size": 33076
+    },
+    {
+      "path": "temp/ref_frames/frame_0195.jpg",
+      "size": 42938
+    },
+    {
+      "path": "temp/ref_frames/frame_0196.jpg",
+      "size": 38937
+    },
+    {
+      "path": "temp/ref_frames/frame_0197.jpg",
+      "size": 41379
+    },
+    {
+      "path": "temp/ref_frames/frame_0198.jpg",
+      "size": 41801
+    },
+    {
+      "path": "temp/ref_frames/frame_0199.jpg",
+      "size": 42323
+    },
+    {
+      "path": "temp/ref_frames/frame_0200.jpg",
+      "size": 43741
+    },
+    {
+      "path": "temp/ref_frames/frame_0201.jpg",
+      "size": 42279
+    },
+    {
+      "path": "temp/ref_frames/frame_0202.jpg",
+      "size": 42323
+    },
+    {
+      "path": "temp/ref_frames/frame_0203.jpg",
+      "size": 39482
+    },
+    {
+      "path": "temp/ref_frames/frame_0204.jpg",
+      "size": 37110
+    },
+    {
+      "path": "temp/ref_frames/frame_0205.jpg",
+      "size": 39347
+    },
+    {
+      "path": "temp/ref_frames/frame_0206.jpg",
+      "size": 43182
+    },
+    {
+      "path": "temp/ref_frames/frame_0207.jpg",
+      "size": 40946
+    },
+    {
+      "path": "temp/ref_frames/frame_0208.jpg",
+      "size": 43262
+    },
+    {
+      "path": "temp/ref_frames/frame_0209.jpg",
+      "size": 42758
+    },
+    {
+      "path": "temp/ref_frames/frame_0210.jpg",
+      "size": 43592
+    },
+    {
+      "path": "temp/ref_frames/frame_0211.jpg",
+      "size": 42784
+    },
+    {
+      "path": "temp/ref_frames/frame_0212.jpg",
+      "size": 35361
+    },
+    {
+      "path": "temp/ref_frames/frame_0213.jpg",
+      "size": 33812
+    },
+    {
+      "path": "temp/ref_frames/frame_0214.jpg",
+      "size": 34558
+    },
+    {
+      "path": "temp/ref_frames/frame_0215.jpg",
+      "size": 33558
+    },
+    {
+      "path": "temp/ref_frames/frame_0216.jpg",
+      "size": 33205
+    },
+    {
+      "path": "temp/ref_frames/frame_0217.jpg",
+      "size": 36329
+    },
+    {
+      "path": "temp/ref_frames/frame_0218.jpg",
+      "size": 36500
+    },
+    {
+      "path": "temp/ref_frames/frame_0219.jpg",
+      "size": 36324
+    },
+    {
+      "path": "temp/ref_frames/frame_0220.jpg",
+      "size": 38332
+    },
+    {
+      "path": "temp/ref_frames/frame_0221.jpg",
+      "size": 37495
+    },
+    {
+      "path": "temp/ref_frames/frame_0222.jpg",
+      "size": 37194
+    },
+    {
+      "path": "temp/ref_frames/frame_0223.jpg",
+      "size": 38313
+    },
+    {
+      "path": "temp/ref_frames/frame_0224.jpg",
+      "size": 37184
+    },
+    {
+      "path": "temp/ref_frames/frame_0225.jpg",
+      "size": 37699
+    },
+    {
+      "path": "temp/ref_frames/frame_0226.jpg",
+      "size": 37144
+    },
+    {
+      "path": "temp/ref_frames/frame_0227.jpg",
+      "size": 39928
+    },
+    {
+      "path": "temp/ref_frames/frame_0228.jpg",
+      "size": 43070
+    },
+    {
+      "path": "temp/ref_frames/frame_0229.jpg",
+      "size": 40661
+    },
+    {
+      "path": "temp/ref_frames/frame_0230.jpg",
+      "size": 41673
+    },
+    {
+      "path": "temp/ref_frames/frame_0231.jpg",
+      "size": 40956
+    },
+    {
+      "path": "temp/ref_frames/frame_0232.jpg",
+      "size": 30595
+    },
+    {
+      "path": "temp/ref_frames/frame_0233.jpg",
+      "size": 29532
+    },
+    {
+      "path": "temp/ref_frames/frame_0234.jpg",
+      "size": 31729
+    },
+    {
+      "path": "temp/ref_frames/frame_0235.jpg",
+      "size": 31484
+    },
+    {
+      "path": "temp/ref_frames/frame_0236.jpg",
+      "size": 27573
+    },
+    {
+      "path": "temp/ref_frames/frame_0237.jpg",
+      "size": 34395
+    },
+    {
+      "path": "temp/ref_frames/frame_0238.jpg",
+      "size": 34963
+    },
+    {
+      "path": "temp/ref_frames/frame_0239.jpg",
+      "size": 34541
+    },
+    {
+      "path": "temp/ref_frames/frame_0240.jpg",
+      "size": 35431
+    },
+    {
+      "path": "temp/ref_frames/frame_0241.jpg",
+      "size": 35317
+    },
+    {
+      "path": "temp/ref_frames/frame_0242.jpg",
+      "size": 35075
+    },
+    {
+      "path": "temp/ref_frames/frame_0243.jpg",
+      "size": 34966
+    },
+    {
+      "path": "temp/ref_frames/frame_0244.jpg",
+      "size": 30767
+    },
+    {
+      "path": "temp/ref_frames/frame_0245.jpg",
+      "size": 24248
+    },
+    {
+      "path": "temp/ref_frames/frame_0246.jpg",
+      "size": 24871
+    },
+    {
+      "path": "temp/ref_frames/frame_0247.jpg",
+      "size": 24328
+    },
+    {
+      "path": "temp/ref_frames/frame_0248.jpg",
+      "size": 23236
+    },
+    {
+      "path": "temp/ref_frames/frame_0249.jpg",
+      "size": 43674
+    },
+    {
+      "path": "temp/ref_frames/frame_0250.jpg",
+      "size": 42887
+    },
+    {
+      "path": "temp/ref_frames/frame_0251.jpg",
+      "size": 42753
+    },
+    {
+      "path": "temp/ref_frames/frame_0252.jpg",
+      "size": 34574
+    },
+    {
+      "path": "temp/ref_frames/frame_0253.jpg",
+      "size": 33583
+    },
+    {
+      "path": "temp/ref_frames/frame_0254.jpg",
+      "size": 39042
+    },
+    {
+      "path": "temp/ref_frames/frame_0255.jpg",
+      "size": 45340
+    },
+    {
+      "path": "temp/ref_frames/frame_0256.jpg",
+      "size": 45123
+    },
+    {
+      "path": "temp/ref_frames/frame_0257.jpg",
+      "size": 44770
+    },
+    {
+      "path": "temp/ref_frames/frame_0258.jpg",
+      "size": 25775
+    },
+    {
+      "path": "temp/ref_frames/frame_0259.jpg",
+      "size": 30793
+    },
+    {
+      "path": "temp/ref_frames/frame_0260.jpg",
+      "size": 31607
+    },
+    {
+      "path": "temp/ref_frames/frame_0261.jpg",
+      "size": 31548
+    },
+    {
+      "path": "temp/ref_frames/frame_0262.jpg",
+      "size": 31992
+    },
+    {
+      "path": "temp/ref_frames/frame_0263.jpg",
+      "size": 31712
+    },
+    {
+      "path": "temp/ref_frames/frame_0264.jpg",
+      "size": 31237
+    },
+    {
+      "path": "temp/ref_frames/frame_0265.jpg",
+      "size": 32010
+    },
+    {
+      "path": "temp/ref_frames/frame_0266.jpg",
+      "size": 32298
+    },
+    {
+      "path": "temp/ref_frames/frame_0267.jpg",
+      "size": 30948
+    },
+    {
+      "path": "temp/ref_frames/frame_0268.jpg",
+      "size": 31682
+    },
+    {
+      "path": "temp/ref_frames/frame_0269.jpg",
+      "size": 28159
+    },
+    {
+      "path": "temp/ref_frames/frame_0270.jpg",
+      "size": 27443
+    },
+    {
+      "path": "temp/ref_frames/frame_0271.jpg",
+      "size": 28423
+    },
+    {
+      "path": "temp/ref_frames/frame_0272.jpg",
+      "size": 29112
+    },
+    {
+      "path": "temp/ref_frames/frame_0273.jpg",
+      "size": 28972
+    },
+    {
+      "path": "temp/ref_frames/frame_0274.jpg",
+      "size": 25471
+    },
+    {
+      "path": "temp/ref_frames/frame_0275.jpg",
+      "size": 26356
+    },
+    {
+      "path": "temp/ref_frames/frame_0276.jpg",
+      "size": 28001
+    },
+    {
+      "path": "temp/ref_frames/frame_0277.jpg",
+      "size": 27987
+    },
+    {
+      "path": "temp/ref_frames/frame_0278.jpg",
+      "size": 28375
+    },
+    {
+      "path": "temp/ref_frames/frame_0279.jpg",
+      "size": 28732
+    },
+    {
+      "path": "temp/ref_frames/frame_0280.jpg",
+      "size": 17666
+    },
+    {
+      "path": "temp/ref_frames/frame_0281.jpg",
+      "size": 37168
+    },
+    {
+      "path": "temp/ref_frames/frame_0282.jpg",
+      "size": 36971
+    },
+    {
+      "path": "temp/ref_frames/frame_0283.jpg",
+      "size": 36145
+    },
+    {
+      "path": "temp/ref_frames/frame_0284.jpg",
+      "size": 35700
+    },
+    {
+      "path": "temp/ref_frames/frame_0285.jpg",
+      "size": 35229
+    },
+    {
+      "path": "temp/ref_frames/frame_0286.jpg",
+      "size": 33365
+    },
+    {
+      "path": "temp/ref_frames/frame_0287.jpg",
+      "size": 29989
+    },
+    {
+      "path": "temp/ref_frames/frame_0288.jpg",
+      "size": 30759
+    },
+    {
+      "path": "temp/ref_frames/frame_0289.jpg",
+      "size": 29198
+    },
+    {
+      "path": "temp/ref_frames/frame_0290.jpg",
+      "size": 32792
+    },
+    {
+      "path": "temp/ref_frames/frame_0291.jpg",
+      "size": 34566
+    },
+    {
+      "path": "temp/ref_frames/frame_0292.jpg",
+      "size": 34827
+    },
+    {
+      "path": "temp/ref_frames/frame_0293.jpg",
+      "size": 39704
+    },
+    {
+      "path": "temp/ref_frames/frame_0294.jpg",
+      "size": 38335
+    },
+    {
+      "path": "temp/ref_frames/frame_0295.jpg",
+      "size": 38931
+    },
+    {
+      "path": "temp/ref_frames/frame_0296.jpg",
+      "size": 38887
+    },
+    {
+      "path": "temp/ref_frames/frame_0297.jpg",
+      "size": 38586
+    },
+    {
+      "path": "temp/ref_frames/frame_0298.jpg",
+      "size": 38140
+    },
+    {
+      "path": "temp/ref_frames/frame_0299.jpg",
+      "size": 24164
+    },
+    {
+      "path": "temp/ref_frames/frame_0300.jpg",
+      "size": 38420
+    },
+    {
+      "path": "temp/ref_frames/frame_0301.jpg",
+      "size": 38343
+    },
+    {
+      "path": "temp/ref_frames/frame_0302.jpg",
+      "size": 38171
+    },
+    {
+      "path": "temp/ref_frames/frame_0303.jpg",
+      "size": 38746
+    },
+    {
+      "path": "temp/ref_frames/frame_0304.jpg",
+      "size": 39516
+    },
+    {
+      "path": "temp/ref_frames/frame_0305.jpg",
+      "size": 39288
+    },
+    {
+      "path": "temp/ref_frames/frame_0306.jpg",
+      "size": 39420
+    },
+    {
+      "path": "temp/ref_frames/frame_0307.jpg",
+      "size": 28036
+    },
+    {
+      "path": "temp/ref_frames/frame_0308.jpg",
+      "size": 28301
+    },
+    {
+      "path": "temp/ref_frames/frame_0309.jpg",
+      "size": 28777
+    },
+    {
+      "path": "temp/ref_frames/frame_0310.jpg",
+      "size": 29018
+    },
+    {
+      "path": "temp/ref_frames/frame_0311.jpg",
+      "size": 28914
+    },
+    {
+      "path": "temp/ref_frames/frame_0312.jpg",
+      "size": 29015
+    },
+    {
+      "path": "temp/ref_frames/frame_0313.jpg",
+      "size": 29098
+    },
+    {
+      "path": "temp/ref_frames/frame_0314.jpg",
+      "size": 28589
+    },
+    {
+      "path": "temp/ref_frames/frame_0315.jpg",
+      "size": 42006
+    },
+    {
+      "path": "temp/ref_frames/frame_0316.jpg",
+      "size": 44618
+    },
+    {
+      "path": "temp/ref_frames/frame_0317.jpg",
+      "size": 45628
+    },
+    {
+      "path": "temp/ref_frames/frame_0318.jpg",
+      "size": 47739
+    },
+    {
+      "path": "temp/ref_frames/frame_0319.jpg",
+      "size": 47286
+    },
+    {
+      "path": "temp/ref_frames/frame_0320.jpg",
+      "size": 47845
+    },
+    {
+      "path": "temp/ref_frames/frame_0321.jpg",
+      "size": 46977
+    },
+    {
+      "path": "temp/ref_frames/frame_0322.jpg",
+      "size": 47407
+    },
+    {
+      "path": "temp/ref_frames/frame_0323.jpg",
+      "size": 47612
+    },
+    {
+      "path": "temp/ref_frames/frame_0324.jpg",
+      "size": 48557
+    },
+    {
+      "path": "temp/ref_frames/frame_0325.jpg",
+      "size": 48149
+    },
+    {
+      "path": "temp/ref_frames/frame_0326.jpg",
+      "size": 48770
+    },
+    {
+      "path": "temp/ref_frames/frame_0327.jpg",
+      "size": 47662
+    },
+    {
+      "path": "temp/ref_frames/frame_0328.jpg",
+      "size": 49111
+    },
+    {
+      "path": "temp/ref_frames/frame_0329.jpg",
+      "size": 47675
+    },
+    {
+      "path": "temp/ref_frames/frame_0330.jpg",
+      "size": 48214
+    },
+    {
+      "path": "temp/ref_frames/frame_0331.jpg",
+      "size": 30416
+    },
+    {
+      "path": "temp/ref_frames/frame_0332.jpg",
+      "size": 41569
+    },
+    {
+      "path": "temp/ref_frames/frame_0333.jpg",
+      "size": 41362
+    },
+    {
+      "path": "temp/ref_frames/frame_0334.jpg",
+      "size": 41657
+    },
+    {
+      "path": "temp/ref_frames/frame_0335.jpg",
+      "size": 41774
+    },
+    {
+      "path": "temp/ref_frames/frame_0336.jpg",
+      "size": 41609
+    },
+    {
+      "path": "temp/ref_frames/frame_0337.jpg",
+      "size": 41296
+    },
+    {
+      "path": "temp/ref_frames/frame_0338.jpg",
+      "size": 41690
+    },
+    {
+      "path": "temp/ref_frames/frame_0339.jpg",
+      "size": 40546
+    },
+    {
+      "path": "temp/ref_frames/frame_0340.jpg",
+      "size": 42262
+    },
+    {
+      "path": "temp/ref_frames/frame_0341.jpg",
+      "size": 40486
+    },
+    {
+      "path": "temp/ref_frames/frame_0342.jpg",
+      "size": 40490
+    },
+    {
+      "path": "temp/ref_frames/frame_0343.jpg",
+      "size": 40645
+    },
+    {
+      "path": "temp/ref_frames/frame_0344.jpg",
+      "size": 41006
+    },
+    {
+      "path": "temp/ref_frames/frame_0345.jpg",
+      "size": 40424
+    },
+    {
+      "path": "temp/ref_frames/frame_0346.jpg",
+      "size": 40726
+    },
+    {
+      "path": "temp/ref_frames/frame_0347.jpg",
+      "size": 40513
+    },
+    {
+      "path": "temp/ref_frames/frame_0348.jpg",
+      "size": 40038
+    },
+    {
+      "path": "temp/ref_frames/frame_0349.jpg",
+      "size": 40736
+    },
+    {
+      "path": "temp/ref_frames/frame_0350.jpg",
+      "size": 40458
+    },
+    {
+      "path": "temp/ref_frames/frame_0351.jpg",
+      "size": 39372
+    },
+    {
+      "path": "temp/ref_frames/frame_0352.jpg",
+      "size": 38970
+    },
+    {
+      "path": "temp/ref_frames/frame_0353.jpg",
+      "size": 35859
+    },
+    {
+      "path": "temp/ref_frames/frame_0354.jpg",
+      "size": 35836
+    },
+    {
+      "path": "temp/ref_frames/frame_0355.jpg",
+      "size": 35933
+    },
+    {
+      "path": "temp/ref_frames/frame_0356.jpg",
+      "size": 36188
+    },
+    {
+      "path": "temp/ref_frames/frame_0357.jpg",
+      "size": 22030
+    },
+    {
+      "path": "temp/ref_frames/frame_0358.jpg",
+      "size": 34511
+    },
+    {
+      "path": "temp/ref_frames/frame_0359.jpg",
+      "size": 34864
+    },
+    {
+      "path": "temp/ref_frames/frame_0360.jpg",
+      "size": 35115
+    },
+    {
+      "path": "temp/ref_frames/frame_0361.jpg",
+      "size": 36925
+    },
+    {
+      "path": "temp/ref_frames/frame_0362.jpg",
+      "size": 36794
+    },
+    {
+      "path": "temp/ref_frames/frame_0363.jpg",
+      "size": 36932
+    },
+    {
+      "path": "temp/ref_frames/frame_0364.jpg",
+      "size": 36159
+    },
+    {
+      "path": "temp/ref_frames/frame_0365.jpg",
+      "size": 36477
+    },
+    {
+      "path": "temp/ref_frames/frame_0366.jpg",
+      "size": 33833
+    },
+    {
+      "path": "temp/ref_frames/frame_0367.jpg",
+      "size": 34584
+    },
+    {
+      "path": "temp/ref_frames/frame_0368.jpg",
+      "size": 38361
+    },
+    {
+      "path": "temp/ref_frames/frame_0369.jpg",
+      "size": 39414
+    },
+    {
+      "path": "temp/ref_frames/frame_0370.jpg",
+      "size": 39530
+    },
+    {
+      "path": "temp/ref_frames/frame_0371.jpg",
+      "size": 39667
+    },
+    {
+      "path": "temp/ref_frames/frame_0372.jpg",
+      "size": 39508
+    },
+    {
+      "path": "temp/ref_frames/frame_0373.jpg",
+      "size": 38794
+    },
+    {
+      "path": "temp/ref_frames/frame_0374.jpg",
+      "size": 36875
+    },
+    {
+      "path": "temp/ref_frames/frame_0375.jpg",
+      "size": 33367
+    },
+    {
+      "path": "temp/ref_frames/frame_0376.jpg",
+      "size": 33442
+    },
+    {
+      "path": "temp/ref_frames/frame_0377.jpg",
+      "size": 32021
+    },
+    {
+      "path": "temp/ref_frames/frame_0378.jpg",
+      "size": 32377
+    },
+    {
+      "path": "temp/ref_frames/frame_0379.jpg",
+      "size": 35084
+    },
+    {
+      "path": "temp/ref_frames/frame_0380.jpg",
+      "size": 33721
+    },
+    {
+      "path": "temp/ref_frames/frame_0381.jpg",
+      "size": 34105
+    },
+    {
+      "path": "temp/ref_frames/frame_0382.jpg",
+      "size": 35290
+    },
+    {
+      "path": "temp/ref_frames/frame_0383.jpg",
+      "size": 34843
+    },
+    {
+      "path": "temp/ref_frames/frame_0384.jpg",
+      "size": 34702
+    },
+    {
+      "path": "temp/ref_frames/frame_0385.jpg",
+      "size": 35941
+    },
+    {
+      "path": "temp/ref_frames/frame_0386.jpg",
+      "size": 34765
+    },
+    {
+      "path": "temp/ref_frames/frame_0387.jpg",
+      "size": 35314
+    },
+    {
+      "path": "temp/ref_frames/frame_0388.jpg",
+      "size": 35735
+    },
+    {
+      "path": "temp/ref_frames/frame_0389.jpg",
+      "size": 39694
+    },
+    {
+      "path": "temp/ref_frames/frame_0390.jpg",
+      "size": 39824
+    },
+    {
+      "path": "temp/ref_frames/frame_0391.jpg",
+      "size": 38758
+    },
+    {
+      "path": "temp/ref_frames/frame_0392.jpg",
+      "size": 37604
+    },
+    {
+      "path": "temp/ref_frames/frame_0393.jpg",
+      "size": 37205
+    },
+    {
+      "path": "temp/ref_frames/frame_0394.jpg",
+      "size": 37103
+    },
+    {
+      "path": "temp/ref_frames/frame_0395.jpg",
+      "size": 36354
+    },
+    {
+      "path": "temp/ref_frames/frame_0396.jpg",
+      "size": 36714
+    },
+    {
+      "path": "temp/ref_frames/frame_0397.jpg",
+      "size": 37245
+    },
+    {
+      "path": "temp/ref_frames/frame_0398.jpg",
+      "size": 37664
+    },
+    {
+      "path": "temp/ref_frames/frame_0399.jpg",
+      "size": 34025
+    },
+    {
+      "path": "temp/ref_frames/frame_0400.jpg",
+      "size": 32302
+    },
+    {
+      "path": "temp/ref_frames/frame_0401.jpg",
+      "size": 31359
+    },
+    {
+      "path": "temp/ref_frames/frame_0402.jpg",
+      "size": 31390
+    },
+    {
+      "path": "temp/ref_frames/frame_0403.jpg",
+      "size": 31496
+    },
+    {
+      "path": "temp/ref_frames/frame_0404.jpg",
+      "size": 33515
+    },
+    {
+      "path": "temp/ref_frames/frame_0405.jpg",
+      "size": 31062
+    },
+    {
+      "path": "temp/ref_frames/frame_0406.jpg",
+      "size": 28997
+    },
+    {
+      "path": "temp/ref_frames/frame_0407.jpg",
+      "size": 33580
+    },
+    {
+      "path": "temp/ref_frames/frame_0408.jpg",
+      "size": 34657
+    },
+    {
+      "path": "temp/ref_frames/frame_0409.jpg",
+      "size": 34226
+    },
+    {
+      "path": "temp/ref_frames/frame_0410.jpg",
+      "size": 34130
+    },
+    {
+      "path": "temp/ref_frames/frame_0411.jpg",
+      "size": 35784
+    },
+    {
+      "path": "temp/ref_frames/frame_0412.jpg",
+      "size": 34207
+    },
+    {
+      "path": "temp/ref_frames/frame_0413.jpg",
+      "size": 33702
+    },
+    {
+      "path": "temp/ref_frames/frame_0414.jpg",
+      "size": 33011
+    },
+    {
+      "path": "temp/ref_frames/frame_0415.jpg",
+      "size": 33855
+    },
+    {
+      "path": "temp/ref_frames/frame_0416.jpg",
+      "size": 34144
+    },
+    {
+      "path": "temp/ref_frames/frame_0417.jpg",
+      "size": 33198
+    },
+    {
+      "path": "temp/ref_frames/frame_0418.jpg",
+      "size": 33473
+    },
+    {
+      "path": "temp/ref_frames/frame_0419.jpg",
+      "size": 32788
+    },
+    {
+      "path": "temp/ref_frames/frame_0420.jpg",
+      "size": 28502
+    },
+    {
+      "path": "temp/ref_frames/frame_0421.jpg",
+      "size": 28099
+    },
+    {
+      "path": "temp/ref_frames/frame_0422.jpg",
+      "size": 23423
+    },
+    {
+      "path": "temp/ref_frames/frame_0423.jpg",
+      "size": 29287
+    },
+    {
+      "path": "temp/ref_frames/frame_0424.jpg",
+      "size": 29698
+    },
+    {
+      "path": "temp/ref_frames/frame_0425.jpg",
+      "size": 30821
+    },
+    {
+      "path": "temp/ref_frames/frame_0426.jpg",
+      "size": 29625
+    },
+    {
+      "path": "temp/ref_frames/frame_0427.jpg",
+      "size": 32413
+    },
+    {
+      "path": "temp/ref_frames/frame_0428.jpg",
+      "size": 32603
+    },
+    {
+      "path": "temp/ref_frames/frame_0429.jpg",
+      "size": 32751
+    },
+    {
+      "path": "temp/ref_frames/frame_0430.jpg",
+      "size": 32744
+    },
+    {
+      "path": "temp/ref_frames/frame_0431.jpg",
+      "size": 32413
+    },
+    {
+      "path": "temp/ref_frames/frame_0432.jpg",
+      "size": 39470
+    },
+    {
+      "path": "temp/ref_frames/frame_0433.jpg",
+      "size": 40599
+    },
+    {
+      "path": "temp/ref_frames/frame_0434.jpg",
+      "size": 40228
+    },
+    {
+      "path": "temp/ref_frames/frame_0435.jpg",
+      "size": 40495
+    },
+    {
+      "path": "temp/ref_frames/frame_0436.jpg",
+      "size": 35803
+    },
+    {
+      "path": "temp/ref_frames/frame_0437.jpg",
+      "size": 42784
+    },
+    {
+      "path": "temp/ref_frames/frame_0438.jpg",
+      "size": 45592
+    },
+    {
+      "path": "temp/ref_frames/frame_0439.jpg",
+      "size": 45901
+    },
+    {
+      "path": "temp/ref_frames/frame_0440.jpg",
+      "size": 47165
+    },
+    {
+      "path": "temp/ref_frames/frame_0441.jpg",
+      "size": 46456
+    },
+    {
+      "path": "temp/ref_frames/frame_0442.jpg",
+      "size": 46612
+    },
+    {
+      "path": "temp/ref_frames/frame_0443.jpg",
+      "size": 29030
+    },
+    {
+      "path": "temp/ref_frames/frame_0444.jpg",
+      "size": 29571
+    },
+    {
+      "path": "temp/ref_frames/frame_0445.jpg",
+      "size": 29485
+    },
+    {
+      "path": "temp/ref_frames/frame_0446.jpg",
+      "size": 28972
+    },
+    {
+      "path": "temp/ref_frames/frame_0447.jpg",
+      "size": 30609
+    },
+    {
+      "path": "temp/ref_frames/frame_0448.jpg",
+      "size": 42154
+    },
+    {
+      "path": "temp/ref_frames/frame_0449.jpg",
+      "size": 41226
+    },
+    {
+      "path": "temp/ref_frames/frame_0450.jpg",
+      "size": 42217
+    },
+    {
+      "path": "temp/ref_frames/frame_0451.jpg",
+      "size": 41442
+    },
+    {
+      "path": "temp/ref_frames/frame_0452.jpg",
+      "size": 40767
+    },
+    {
+      "path": "temp/ref_frames/frame_0453.jpg",
+      "size": 42095
+    },
+    {
+      "path": "temp/ref_frames/frame_0454.jpg",
+      "size": 43357
+    },
+    {
+      "path": "temp/ref_frames/frame_0455.jpg",
+      "size": 42973
+    },
+    {
+      "path": "temp/ref_frames/frame_0456.jpg",
+      "size": 44170
+    },
+    {
+      "path": "temp/ref_frames/frame_0457.jpg",
+      "size": 42275
+    },
+    {
+      "path": "temp/ref_frames/frame_0458.jpg",
+      "size": 38029
+    },
+    {
+      "path": "temp/ref_frames/frame_0459.jpg",
+      "size": 41192
+    },
+    {
+      "path": "temp/ref_frames/frame_0460.jpg",
+      "size": 39249
+    },
+    {
+      "path": "temp/ref_frames/frame_0461.jpg",
+      "size": 38485
+    },
+    {
+      "path": "temp/ref_frames/frame_0462.jpg",
+      "size": 39068
+    },
+    {
+      "path": "temp/ref_frames/frame_0463.jpg",
+      "size": 38693
+    },
+    {
+      "path": "temp/ref_frames/frame_0464.jpg",
+      "size": 39580
+    },
+    {
+      "path": "temp/ref_frames/frame_0465.jpg",
+      "size": 41174
+    },
+    {
+      "path": "temp/ref_frames/frame_0466.jpg",
+      "size": 41351
+    },
+    {
+      "path": "temp/ref_frames/frame_0467.jpg",
+      "size": 40919
+    },
+    {
+      "path": "temp/ref_frames/frame_0468.jpg",
+      "size": 43826
+    },
+    {
+      "path": "temp/ref_frames/frame_0469.jpg",
+      "size": 40640
+    },
+    {
+      "path": "temp/ref_frames/frame_0470.jpg",
+      "size": 40568
+    },
+    {
+      "path": "temp/ref_frames/frame_0471.jpg",
+      "size": 40204
+    },
+    {
+      "path": "temp/ref_frames/frame_0472.jpg",
+      "size": 40103
+    },
+    {
+      "path": "temp/ref_frames/frame_0473.jpg",
+      "size": 39394
+    },
+    {
+      "path": "temp/ref_frames/frame_0474.jpg",
+      "size": 38960
+    },
+    {
+      "path": "temp/ref_frames/frame_0475.jpg",
+      "size": 38651
+    },
+    {
+      "path": "temp/ref_frames/frame_0476.jpg",
+      "size": 18030
+    },
+    {
+      "path": "temp/ref_frames/frame_0477.jpg",
+      "size": 28608
+    },
+    {
+      "path": "temp/ref_frames/frame_0478.jpg",
+      "size": 30043
+    },
+    {
+      "path": "temp/ref_frames/frame_0479.jpg",
+      "size": 30167
+    },
+    {
+      "path": "temp/ref_frames/frame_0480.jpg",
+      "size": 28374
+    },
+    {
+      "path": "temp/ref_frames/frame_0481.jpg",
+      "size": 22550
+    },
+    {
+      "path": "temp/ref_frames/frame_0482.jpg",
+      "size": 22178
+    },
+    {
+      "path": "temp/ref_frames/frame_0483.jpg",
+      "size": 21878
+    },
+    {
+      "path": "temp/ref_frames/frame_0484.jpg",
+      "size": 21668
+    },
+    {
+      "path": "temp/ref_frames/frame_0485.jpg",
+      "size": 21648
+    },
+    {
+      "path": "temp/ref_frames/frame_0486.jpg",
+      "size": 40240
+    },
+    {
+      "path": "temp/ref_frames/frame_0487.jpg",
+      "size": 39683
+    },
+    {
+      "path": "temp/ref_frames/frame_0488.jpg",
+      "size": 39343
+    },
+    {
+      "path": "temp/ref_frames/frame_0489.jpg",
+      "size": 39305
+    },
+    {
+      "path": "temp/ref_frames/frame_0490.jpg",
+      "size": 39274
+    },
+    {
+      "path": "temp/ref_frames/frame_0491.jpg",
+      "size": 37304
+    },
+    {
+      "path": "temp/ref_frames/frame_0492.jpg",
+      "size": 38400
+    },
+    {
+      "path": "temp/ref_frames/frame_0493.jpg",
+      "size": 38302
+    },
+    {
+      "path": "temp/ref_frames/frame_0494.jpg",
+      "size": 38510
+    },
+    {
+      "path": "temp/ref_frames/frame_0495.jpg",
+      "size": 38441
+    },
+    {
+      "path": "temp/ref_frames/frame_0496.jpg",
+      "size": 38171
+    },
+    {
+      "path": "temp/ref_frames/frame_0497.jpg",
+      "size": 38188
+    },
+    {
+      "path": "temp/ref_frames/frame_0498.jpg",
+      "size": 37863
+    },
+    {
+      "path": "temp/ref_frames/frame_0499.jpg",
+      "size": 37522
+    },
+    {
+      "path": "temp/ref_frames/frame_0500.jpg",
+      "size": 37525
+    },
+    {
+      "path": "temp/ref_frames/frame_0501.jpg",
+      "size": 36910
+    },
+    {
+      "path": "temp/ref_frames/frame_0502.jpg",
+      "size": 34520
+    },
+    {
+      "path": "temp/ref_frames/frame_0503.jpg",
+      "size": 20878
+    },
+    {
+      "path": "temp/ref_frames/frame_0504.jpg",
+      "size": 20882
+    },
+    {
+      "path": "temp/ref_frames/frame_0505.jpg",
+      "size": 20924
+    },
+    {
+      "path": "temp/ref_frames/frame_0506.jpg",
+      "size": 20897
+    },
+    {
+      "path": "temp/ref_frames/frame_0507.jpg",
+      "size": 20928
+    },
+    {
+      "path": "temp/ref_frames/frame_0508.jpg",
+      "size": 20917
+    },
+    {
+      "path": "temp/ref_frames/frame_0509.jpg",
+      "size": 20933
+    },
+    {
+      "path": "temp/ref_frames/frame_0510.jpg",
+      "size": 20972
+    },
+    {
+      "path": "temp/ref_frames/frame_0511.jpg",
+      "size": 21029
+    },
+    {
+      "path": "temp/ref_frames/frame_0512.jpg",
+      "size": 21028
+    },
+    {
+      "path": "temp/ref_frames/frame_0513.jpg",
+      "size": 21192
+    },
+    {
+      "path": "temp/ref_frames/frame_0514.jpg",
+      "size": 21049
+    },
+    {
+      "path": "temp/ref_frames/frame_0515.jpg",
+      "size": 21041
+    },
+    {
+      "path": "temp/ref_frames/frame_0516.jpg",
+      "size": 14400
+    },
+    {
+      "path": "temp/ref_frames/frame_0517.jpg",
+      "size": 36321
+    },
+    {
+      "path": "temp/ref_frames/frame_0518.jpg",
+      "size": 36091
+    },
+    {
+      "path": "temp/ref_frames/frame_0519.jpg",
+      "size": 36224
+    },
+    {
+      "path": "temp/ref_frames/frame_0520.jpg",
+      "size": 36480
+    },
+    {
+      "path": "temp/ref_frames/frame_0521.jpg",
+      "size": 37636
+    },
+    {
+      "path": "temp/ref_frames/frame_0522.jpg",
+      "size": 37936
+    },
+    {
+      "path": "temp/ref_frames/frame_0523.jpg",
+      "size": 37392
+    },
+    {
+      "path": "temp/ref_frames/frame_0524.jpg",
+      "size": 37139
+    },
+    {
+      "path": "temp/ref_frames/frame_0525.jpg",
+      "size": 37084
+    },
+    {
+      "path": "temp/ref_frames/frame_0526.jpg",
+      "size": 37380
+    },
+    {
+      "path": "temp/ref_frames/frame_0527.jpg",
+      "size": 36974
+    },
+    {
+      "path": "temp/ref_frames/frame_0528.jpg",
+      "size": 36448
+    },
+    {
+      "path": "temp/ref_frames/frame_0529.jpg",
+      "size": 36142
+    },
+    {
+      "path": "temp/ref_frames/frame_0530.jpg",
+      "size": 36705
+    },
+    {
+      "path": "temp/ref_frames/frame_0531.jpg",
+      "size": 35602
+    },
+    {
+      "path": "temp/ref_frames/frame_0532.jpg",
+      "size": 36194
+    },
+    {
+      "path": "temp/ref_frames/frame_0533.jpg",
+      "size": 36247
+    },
+    {
+      "path": "temp/ref_frames/frame_0534.jpg",
+      "size": 36650
+    },
+    {
+      "path": "temp/ref_frames/frame_0535.jpg",
+      "size": 36723
+    },
+    {
+      "path": "temp/ref_frames/frame_0536.jpg",
+      "size": 36663
+    },
+    {
+      "path": "temp/ref_frames/frame_0537.jpg",
+      "size": 36166
+    },
+    {
+      "path": "temp/ref_frames/frame_0538.jpg",
+      "size": 29047
+    },
+    {
+      "path": "temp/ref_frames/frame_0539.jpg",
+      "size": 18766
+    },
+    {
+      "path": "temp/ref_frames/frame_0540.jpg",
+      "size": 3864
+    }
+  ]
+}

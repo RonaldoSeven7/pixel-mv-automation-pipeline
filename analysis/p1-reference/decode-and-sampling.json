@@ -1,0 +1,13 @@
+{
+  "video_frames_decoded": 8096,
+  "sample_stride_frames": 15,
+  "sample_fps": 2,
+  "source_fps": 30,
+  "expected_samples": 540,
+  "actual_samples": 540,
+  "crop_before_scale": "2312:1294:86:0",
+  "sample_resolution": [
+    578,
+    324
+  ]
+}

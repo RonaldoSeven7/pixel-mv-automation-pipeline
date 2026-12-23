@@ -1,0 +1,24 @@
+{
+  "revision": "q03-r2",
+  "checks": {
+    "L07_13_text_chars": true,
+    "L07_13_time_cells": true,
+    "L17_13_time_cells": true,
+    "all239_cells": true,
+    "other23_checkmarks": true,
+    "target_rows_need_relisten": true,
+    "playback_works": true,
+    "L07_active_highlight": true,
+    "unsaved_edit_updates_header_immediately": true,
+    "unsaved_edit_hides_old_time_grid": true,
+    "unsaved_edit_shows_stale_message": true,
+    "stale_edit_disables_karaoke": true,
+    "revert_restores_header_immediately": true,
+    "revert_restores_time_grid": true,
+    "mobile_no_overflow": true,
+    "no_page_errors": true
+  },
+  "all_pass": true,
+  "errors": [],
+  "user_save_was_not_called": true
+}

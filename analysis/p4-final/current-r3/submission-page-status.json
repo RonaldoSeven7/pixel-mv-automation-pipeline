@@ -1,0 +1,8 @@
+{
+  "status": "材料与当前检查已就绪，等待你在GATE-2验收。",
+  "quality": true,
+  "opening": "render/p4-r1/cache/89b73303f6e11d82/opening/opening-gain19.mp4",
+  "sample": "render/p4-r1/cache/62972c6dd26544a0/sample/sample-gain19.mp4",
+  "gate2_approved": false,
+  "shots": 28
+}

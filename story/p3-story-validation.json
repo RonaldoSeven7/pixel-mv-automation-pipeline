@@ -1,0 +1,75 @@
+{
+  "scope": "P3 story document structure only; not image or animation quality acceptance",
+  "all_pass": true,
+  "checks": {
+    "4_directions_8_reasons_each": true,
+    "new_original_direction_selected": true,
+    "12_causal_nodes": true,
+    "8_scene_ids": true,
+    "28_contiguous_shots_full_song": true,
+    "5_shot_sizes": true,
+    "no_same_size_over3": true,
+    "all_shots_have_visual_reading_and_states": true,
+    "all_scenes_3_layers_3_motion_plans": true,
+    "no_story_approval_claim": true,
+    "all_P2_line_ids_covered": true
+  },
+  "limits": [
+    "P3交付是故事与静态美术审核提案，四个创意评分不代表用户选择；GATE-1未批准。",
+    "28镜为覆盖全曲的叙事概览，P4才制作完整分镜接触表、细化镜头与动作测试，不在本轮宣称正式渲染。",
+    "每个镜头的无字幕可读点是创作设计，不是已经进行过真人理解测试。P4需要实际图像盲看；若看不懂时间结构，应减少回忆切换，而不是补解释字卡。",
+    "环境动态、脚底稳定、表演流畅度、动作条和镜头整数运动仍为待实现／待验收。",
+    "音乐段落绑定使用已完成P2元数据，完整歌词不复制到故事文件。切镜不改变P2字幕显示时间。",
+    "不得把原图、旧角色、旧机场或固定两地结尾要求带回新版；本方向结束为共同尝试，尚待用户接受。"
+  ],
+  "files": [
+    {
+      "path": "story/archive/direction-A.md",
+      "sha256": "3f34363906472f5ea747cefa15ff1d65ce2c4ee82f0c9c3ee9faf29e2f76e743"
+    },
+    {
+      "path": "story/archive/direction-B.md",
+      "sha256": "e425d10ebfbee2658f0cc07bbe233c9f6a34d2cddcce0720ddb0c389693640eb"
+    },
+    {
+      "path": "story/archive/direction-C.md",
+      "sha256": "d01c3e41005013240f2f5e71f8d371f72834be1c6ec1e81daa7b84a54d9965c2"
+    },
+    {
+      "path": "story/archive/STATUS-before-P3.md",
+      "sha256": "ceb947248d78bfcd08805b275182ca9092ae6efbbcee4908ea8fa53ca79bfa59"
+    },
+    {
+      "path": "story/causal-chain.md",
+      "sha256": "2bbd581ce3972709f20e25c468438a6377da0d3d7dbd7ac6d20c1960c6044c28"
+    },
+    {
+      "path": "story/continuity.md",
+      "sha256": "c54b3497564be0a5d39e4750f472a3dfce6da476b131917c36a090c3b52f7e8b"
+    },
+    {
+      "path": "story/shot-list.md",
+      "sha256": "3d4f7c1c994b00d953dd90676cf13e0f420e181257cbe932ba75dc0a4a412adf"
+    },
+    {
+      "path": "story/STATUS.md",
+      "sha256": "9b3bf6241cdce9fbfcb2b0ed286a93d22dcba6e8ea3756c2f12641d437fa1a5e"
+    },
+    {
+      "path": "story/story-data.json",
+      "sha256": "260e93ab49948b141264aa1cc340d5f3dfb2e8e5e77b9ac7a79b1ddc47c09320"
+    },
+    {
+      "path": "story/story.md",
+      "sha256": "8b4e1734710cfec192f7e29a3e42fb69809f9a5629c6b33e6a630b075b021cee"
+    },
+    {
+      "path": "story/storyboard.md",
+      "sha256": "f3a06821d7bd2d12a95f2cdbbcb35b8a5c1d0aba66830e4ce358db4282c53e02"
+    },
+    {
+      "path": "story/transition-plan.md",
+      "sha256": "d09dab6d9e58cfc8f1ebf10dfa575adcf00b4f42eabec93be0bb3bb913a1b947"
+    }
+  ]
+}

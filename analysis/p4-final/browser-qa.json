@@ -1,0 +1,27 @@
+{
+  "checks": {
+    "sample_duration23_633": true,
+    "opening_duration8_933": true,
+    "storyboard28": true,
+    "action14_options": true,
+    "sample_real_playback": true,
+    "level_switch_preserves_position": true,
+    "opening_real_playback": true,
+    "all28_action_strips_videos_accessible": true,
+    "all_current_images_load": true,
+    "contact_sheet_large_view_opens": true,
+    "large_view_closes": true,
+    "sample_range206": true,
+    "traversal_rejected": true,
+    "write_rejected405": true,
+    "mobile_no_horizontal_overflow": true,
+    "P4_Gate2_boundary_explicit": true,
+    "no_javascript_errors": true,
+    "no_unexpected_http_failures": true
+  },
+  "all_pass": true,
+  "errors": [],
+  "http_failures": [],
+  "no_user_review_write": true,
+  "scope": "P4 read-only review presentation and actual media playback, not artistic gate acceptance"
+}

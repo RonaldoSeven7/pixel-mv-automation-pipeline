@@ -1,0 +1,9 @@
+{
+  "revision": "current-r3",
+  "scope": "P4 GATE-2 submission; historical files in parent directory remain historical",
+  "validation": "analysis/p4-final/current-r3/validation.json",
+  "media": "analysis/p4-final/current-r3/media-motion-validation.json",
+  "browser": "analysis/p4-final/current-r3/browser-qa.json",
+  "native_equivalence": "analysis/p4-final/current-r3/current-engine-equivalence.json",
+  "visual": "analysis/p4-final/visual-review.md"
+}

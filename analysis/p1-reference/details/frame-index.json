@@ -1,0 +1,1069 @@
+{
+  "sampling": "Exact source frame numbers at 30fps, cropped before nearest resize to 1156x648; no interpolation in time.",
+  "frames": [
+    {
+      "frame": 0,
+      "time_s": 0.0,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0001.png"
+    },
+    {
+      "frame": 3,
+      "time_s": 0.1,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0002.png"
+    },
+    {
+      "frame": 6,
+      "time_s": 0.2,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0003.png"
+    },
+    {
+      "frame": 9,
+      "time_s": 0.3,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0004.png"
+    },
+    {
+      "frame": 12,
+      "time_s": 0.4,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0005.png"
+    },
+    {
+      "frame": 15,
+      "time_s": 0.5,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0006.png"
+    },
+    {
+      "frame": 18,
+      "time_s": 0.6,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0007.png"
+    },
+    {
+      "frame": 21,
+      "time_s": 0.7,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0008.png"
+    },
+    {
+      "frame": 24,
+      "time_s": 0.8,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0009.png"
+    },
+    {
+      "frame": 27,
+      "time_s": 0.9,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0010.png"
+    },
+    {
+      "frame": 30,
+      "time_s": 1.0,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0011.png"
+    },
+    {
+      "frame": 480,
+      "time_s": 16.0,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0012.png"
+    },
+    {
+      "frame": 483,
+      "time_s": 16.1,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0013.png"
+    },
+    {
+      "frame": 486,
+      "time_s": 16.2,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0014.png"
+    },
+    {
+      "frame": 489,
+      "time_s": 16.3,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0015.png"
+    },
+    {
+      "frame": 492,
+      "time_s": 16.4,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0016.png"
+    },
+    {
+      "frame": 495,
+      "time_s": 16.5,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0017.png"
+    },
+    {
+      "frame": 498,
+      "time_s": 16.6,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0018.png"
+    },
+    {
+      "frame": 501,
+      "time_s": 16.7,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0019.png"
+    },
+    {
+      "frame": 504,
+      "time_s": 16.8,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0020.png"
+    },
+    {
+      "frame": 507,
+      "time_s": 16.9,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0021.png"
+    },
+    {
+      "frame": 510,
+      "time_s": 17.0,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0022.png"
+    },
+    {
+      "frame": 636,
+      "time_s": 21.2,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0023.png"
+    },
+    {
+      "frame": 641,
+      "time_s": 21.366666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0024.png"
+    },
+    {
+      "frame": 646,
+      "time_s": 21.533333333333335,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0025.png"
+    },
+    {
+      "frame": 1175,
+      "time_s": 39.166666666666664,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0026.png"
+    },
+    {
+      "frame": 1180,
+      "time_s": 39.333333333333336,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0027.png"
+    },
+    {
+      "frame": 1185,
+      "time_s": 39.5,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0028.png"
+    },
+    {
+      "frame": 1282,
+      "time_s": 42.733333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0029.png"
+    },
+    {
+      "frame": 1287,
+      "time_s": 42.9,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0030.png"
+    },
+    {
+      "frame": 1292,
+      "time_s": 43.06666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0031.png"
+    },
+    {
+      "frame": 1379,
+      "time_s": 45.96666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0032.png"
+    },
+    {
+      "frame": 1384,
+      "time_s": 46.13333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0033.png"
+    },
+    {
+      "frame": 1389,
+      "time_s": 46.3,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0034.png"
+    },
+    {
+      "frame": 1681,
+      "time_s": 56.03333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0035.png"
+    },
+    {
+      "frame": 1686,
+      "time_s": 56.2,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0036.png"
+    },
+    {
+      "frame": 1691,
+      "time_s": 56.36666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0037.png"
+    },
+    {
+      "frame": 1889,
+      "time_s": 62.96666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0038.png"
+    },
+    {
+      "frame": 1894,
+      "time_s": 63.13333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0039.png"
+    },
+    {
+      "frame": 1899,
+      "time_s": 63.3,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0040.png"
+    },
+    {
+      "frame": 2253,
+      "time_s": 75.1,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0041.png"
+    },
+    {
+      "frame": 2258,
+      "time_s": 75.26666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0042.png"
+    },
+    {
+      "frame": 2263,
+      "time_s": 75.43333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0043.png"
+    },
+    {
+      "frame": 2402,
+      "time_s": 80.06666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0044.png"
+    },
+    {
+      "frame": 2407,
+      "time_s": 80.23333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0045.png"
+    },
+    {
+      "frame": 2412,
+      "time_s": 80.4,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0046.png"
+    },
+    {
+      "frame": 2667,
+      "time_s": 88.9,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0047.png"
+    },
+    {
+      "frame": 2672,
+      "time_s": 89.06666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0048.png"
+    },
+    {
+      "frame": 2677,
+      "time_s": 89.23333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0049.png"
+    },
+    {
+      "frame": 2741,
+      "time_s": 91.36666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0050.png"
+    },
+    {
+      "frame": 2746,
+      "time_s": 91.53333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0051.png"
+    },
+    {
+      "frame": 2751,
+      "time_s": 91.7,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0052.png"
+    },
+    {
+      "frame": 3384,
+      "time_s": 112.8,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0053.png"
+    },
+    {
+      "frame": 3389,
+      "time_s": 112.96666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0054.png"
+    },
+    {
+      "frame": 3394,
+      "time_s": 113.13333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0055.png"
+    },
+    {
+      "frame": 3515,
+      "time_s": 117.16666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0056.png"
+    },
+    {
+      "frame": 3520,
+      "time_s": 117.33333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0057.png"
+    },
+    {
+      "frame": 3525,
+      "time_s": 117.5,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0058.png"
+    },
+    {
+      "frame": 3539,
+      "time_s": 117.96666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0059.png"
+    },
+    {
+      "frame": 3544,
+      "time_s": 118.13333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0000-0060.png"
+    },
+    {
+      "frame": 3549,
+      "time_s": 118.3,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0001.png"
+    },
+    {
+      "frame": 3716,
+      "time_s": 123.86666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0002.png"
+    },
+    {
+      "frame": 3721,
+      "time_s": 124.03333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0003.png"
+    },
+    {
+      "frame": 3726,
+      "time_s": 124.2,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0004.png"
+    },
+    {
+      "frame": 3760,
+      "time_s": 125.33333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0005.png"
+    },
+    {
+      "frame": 3765,
+      "time_s": 125.5,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0006.png"
+    },
+    {
+      "frame": 3770,
+      "time_s": 125.66666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0007.png"
+    },
+    {
+      "frame": 4050,
+      "time_s": 135.0,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0008.png"
+    },
+    {
+      "frame": 4051,
+      "time_s": 135.03333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0009.png"
+    },
+    {
+      "frame": 4052,
+      "time_s": 135.06666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0010.png"
+    },
+    {
+      "frame": 4053,
+      "time_s": 135.1,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0011.png"
+    },
+    {
+      "frame": 4054,
+      "time_s": 135.13333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0012.png"
+    },
+    {
+      "frame": 4055,
+      "time_s": 135.16666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0013.png"
+    },
+    {
+      "frame": 4056,
+      "time_s": 135.2,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0014.png"
+    },
+    {
+      "frame": 4057,
+      "time_s": 135.23333333333332,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0015.png"
+    },
+    {
+      "frame": 4058,
+      "time_s": 135.26666666666668,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0016.png"
+    },
+    {
+      "frame": 4059,
+      "time_s": 135.3,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0017.png"
+    },
+    {
+      "frame": 4060,
+      "time_s": 135.33333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0018.png"
+    },
+    {
+      "frame": 4061,
+      "time_s": 135.36666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0019.png"
+    },
+    {
+      "frame": 4062,
+      "time_s": 135.4,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0020.png"
+    },
+    {
+      "frame": 4063,
+      "time_s": 135.43333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0021.png"
+    },
+    {
+      "frame": 4064,
+      "time_s": 135.46666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0022.png"
+    },
+    {
+      "frame": 4065,
+      "time_s": 135.5,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0023.png"
+    },
+    {
+      "frame": 4066,
+      "time_s": 135.53333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0024.png"
+    },
+    {
+      "frame": 4067,
+      "time_s": 135.56666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0025.png"
+    },
+    {
+      "frame": 4068,
+      "time_s": 135.6,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0026.png"
+    },
+    {
+      "frame": 4069,
+      "time_s": 135.63333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0027.png"
+    },
+    {
+      "frame": 4070,
+      "time_s": 135.66666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0028.png"
+    },
+    {
+      "frame": 4071,
+      "time_s": 135.7,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0029.png"
+    },
+    {
+      "frame": 4072,
+      "time_s": 135.73333333333332,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0030.png"
+    },
+    {
+      "frame": 4073,
+      "time_s": 135.76666666666668,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0031.png"
+    },
+    {
+      "frame": 4190,
+      "time_s": 139.66666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0032.png"
+    },
+    {
+      "frame": 4195,
+      "time_s": 139.83333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0033.png"
+    },
+    {
+      "frame": 4200,
+      "time_s": 140.0,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0034.png"
+    },
+    {
+      "frame": 4282,
+      "time_s": 142.73333333333332,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0035.png"
+    },
+    {
+      "frame": 4287,
+      "time_s": 142.9,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0036.png"
+    },
+    {
+      "frame": 4292,
+      "time_s": 143.06666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0037.png"
+    },
+    {
+      "frame": 4470,
+      "time_s": 149.0,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0038.png"
+    },
+    {
+      "frame": 4475,
+      "time_s": 149.16666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0039.png"
+    },
+    {
+      "frame": 4480,
+      "time_s": 149.33333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0040.png"
+    },
+    {
+      "frame": 4589,
+      "time_s": 152.96666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0041.png"
+    },
+    {
+      "frame": 4594,
+      "time_s": 153.13333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0042.png"
+    },
+    {
+      "frame": 4599,
+      "time_s": 153.3,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0043.png"
+    },
+    {
+      "frame": 4753,
+      "time_s": 158.43333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0044.png"
+    },
+    {
+      "frame": 4758,
+      "time_s": 158.6,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0045.png"
+    },
+    {
+      "frame": 4763,
+      "time_s": 158.76666666666668,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0046.png"
+    },
+    {
+      "frame": 4770,
+      "time_s": 159.0,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0047.png"
+    },
+    {
+      "frame": 4773,
+      "time_s": 159.1,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0048.png"
+    },
+    {
+      "frame": 4776,
+      "time_s": 159.2,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0049.png"
+    },
+    {
+      "frame": 4779,
+      "time_s": 159.3,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0050.png"
+    },
+    {
+      "frame": 4782,
+      "time_s": 159.4,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0051.png"
+    },
+    {
+      "frame": 4785,
+      "time_s": 159.5,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0052.png"
+    },
+    {
+      "frame": 4788,
+      "time_s": 159.6,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0053.png"
+    },
+    {
+      "frame": 4791,
+      "time_s": 159.7,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0054.png"
+    },
+    {
+      "frame": 4794,
+      "time_s": 159.8,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0055.png"
+    },
+    {
+      "frame": 4797,
+      "time_s": 159.9,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0056.png"
+    },
+    {
+      "frame": 4800,
+      "time_s": 160.0,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0057.png"
+    },
+    {
+      "frame": 4834,
+      "time_s": 161.13333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0058.png"
+    },
+    {
+      "frame": 4839,
+      "time_s": 161.3,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0059.png"
+    },
+    {
+      "frame": 4844,
+      "time_s": 161.46666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0060-0060.png"
+    },
+    {
+      "frame": 4951,
+      "time_s": 165.03333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0001.png"
+    },
+    {
+      "frame": 4956,
+      "time_s": 165.2,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0002.png"
+    },
+    {
+      "frame": 4961,
+      "time_s": 165.36666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0003.png"
+    },
+    {
+      "frame": 5347,
+      "time_s": 178.23333333333332,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0004.png"
+    },
+    {
+      "frame": 5352,
+      "time_s": 178.4,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0005.png"
+    },
+    {
+      "frame": 5357,
+      "time_s": 178.56666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0006.png"
+    },
+    {
+      "frame": 5397,
+      "time_s": 179.9,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0007.png"
+    },
+    {
+      "frame": 5402,
+      "time_s": 180.06666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0008.png"
+    },
+    {
+      "frame": 5407,
+      "time_s": 180.23333333333332,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0009.png"
+    },
+    {
+      "frame": 5812,
+      "time_s": 193.73333333333332,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0010.png"
+    },
+    {
+      "frame": 5817,
+      "time_s": 193.9,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0011.png"
+    },
+    {
+      "frame": 5822,
+      "time_s": 194.06666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0012.png"
+    },
+    {
+      "frame": 5975,
+      "time_s": 199.16666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0013.png"
+    },
+    {
+      "frame": 5980,
+      "time_s": 199.33333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0014.png"
+    },
+    {
+      "frame": 5985,
+      "time_s": 199.5,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0015.png"
+    },
+    {
+      "frame": 6148,
+      "time_s": 204.93333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0016.png"
+    },
+    {
+      "frame": 6153,
+      "time_s": 205.1,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0017.png"
+    },
+    {
+      "frame": 6158,
+      "time_s": 205.26666666666668,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0018.png"
+    },
+    {
+      "frame": 6325,
+      "time_s": 210.83333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0019.png"
+    },
+    {
+      "frame": 6330,
+      "time_s": 211.0,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0020.png"
+    },
+    {
+      "frame": 6335,
+      "time_s": 211.16666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0021.png"
+    },
+    {
+      "frame": 6385,
+      "time_s": 212.83333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0022.png"
+    },
+    {
+      "frame": 6390,
+      "time_s": 213.0,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0023.png"
+    },
+    {
+      "frame": 6395,
+      "time_s": 213.16666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0024.png"
+    },
+    {
+      "frame": 6856,
+      "time_s": 228.53333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0025.png"
+    },
+    {
+      "frame": 6861,
+      "time_s": 228.7,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0026.png"
+    },
+    {
+      "frame": 6866,
+      "time_s": 228.86666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0027.png"
+    },
+    {
+      "frame": 7126,
+      "time_s": 237.53333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0028.png"
+    },
+    {
+      "frame": 7131,
+      "time_s": 237.7,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0029.png"
+    },
+    {
+      "frame": 7136,
+      "time_s": 237.86666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0030.png"
+    },
+    {
+      "frame": 7190,
+      "time_s": 239.66666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0031.png"
+    },
+    {
+      "frame": 7195,
+      "time_s": 239.83333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0032.png"
+    },
+    {
+      "frame": 7200,
+      "time_s": 240.0,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0033.png"
+    },
+    {
+      "frame": 7268,
+      "time_s": 242.26666666666668,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0034.png"
+    },
+    {
+      "frame": 7273,
+      "time_s": 242.43333333333334,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0035.png"
+    },
+    {
+      "frame": 7278,
+      "time_s": 242.6,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0036.png"
+    },
+    {
+      "frame": 7522,
+      "time_s": 250.73333333333332,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0037.png"
+    },
+    {
+      "frame": 7527,
+      "time_s": 250.9,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0038.png"
+    },
+    {
+      "frame": 7532,
+      "time_s": 251.06666666666666,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0039.png"
+    },
+    {
+      "frame": 7725,
+      "time_s": 257.5,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0040.png"
+    },
+    {
+      "frame": 7730,
+      "time_s": 257.6666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0041.png"
+    },
+    {
+      "frame": 7735,
+      "time_s": 257.8333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0042.png"
+    },
+    {
+      "frame": 7914,
+      "time_s": 263.8,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0043.png"
+    },
+    {
+      "frame": 7920,
+      "time_s": 264.0,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0044.png"
+    },
+    {
+      "frame": 7926,
+      "time_s": 264.2,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0045.png"
+    },
+    {
+      "frame": 7932,
+      "time_s": 264.4,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0046.png"
+    },
+    {
+      "frame": 7938,
+      "time_s": 264.6,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0047.png"
+    },
+    {
+      "frame": 7944,
+      "time_s": 264.8,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0048.png"
+    },
+    {
+      "frame": 7950,
+      "time_s": 265.0,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0049.png"
+    },
+    {
+      "frame": 7956,
+      "time_s": 265.2,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0050.png"
+    },
+    {
+      "frame": 7962,
+      "time_s": 265.4,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0051.png"
+    },
+    {
+      "frame": 7968,
+      "time_s": 265.6,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0052.png"
+    },
+    {
+      "frame": 8076,
+      "time_s": 269.2,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0053.png"
+    },
+    {
+      "frame": 8090,
+      "time_s": 269.6666666666667,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0054.png"
+    },
+    {
+      "frame": 8095,
+      "time_s": 269.8333333333333,
+      "file": "analysis\\p1-reference\\details\\frames\\b0120-0055.png"
+    }
+  ],
+  "groups": {
+    "opening": [
+      0,
+      3,
+      6,
+      9,
+      12,
+      15,
+      18,
+      21,
+      24,
+      27,
+      30
+    ],
+    "iris": [
+      480,
+      483,
+      486,
+      489,
+      492,
+      495,
+      498,
+      501,
+      504,
+      507,
+      510
+    ],
+    "walk": [
+      4050,
+      4051,
+      4052,
+      4053,
+      4054,
+      4055,
+      4056,
+      4057,
+      4058,
+      4059,
+      4060,
+      4061,
+      4062,
+      4063,
+      4064,
+      4065,
+      4066,
+      4067,
+      4068,
+      4069,
+      4070,
+      4071,
+      4072,
+      4073
+    ],
+    "gesture": [
+      4770,
+      4773,
+      4776,
+      4779,
+      4782,
+      4785,
+      4788,
+      4791,
+      4794,
+      4797,
+      4800
+    ],
+    "ending": [
+      7914,
+      7920,
+      7926,
+      7932,
+      7938,
+      7944,
+      7950,
+      7956,
+      7962,
+      7968,
+      8076,
+      8090,
+      8095
+    ],
+    "transitions": [
+      636,
+      641,
+      646,
+      1175,
+      1180,
+      1185,
+      1282,
+      1287,
+      1292,
+      1379,
+      1384,
+      1389,
+      1681,
+      1686,
+      1691,
+      1889,
+      1894,
+      1899,
+      2253,
+      2258,
+      2263,
+      2402,
+      2407,
+      2412,
+      2667,
+      2672,
+      2677,
+      2741,
+      2746,
+      2751,
+      3384,
+      3389,
+      3394,
+      3515,
+      3520,
+      3525,
+      3539,
+      3544,
+      3549,
+      3716,
+      3721,
+      3726,
+      3760,
+      3765,
+      3770,
+      4190,
+      4195,
+      4200,
+      4282,
+      4287,
+      4292,
+      4470,
+      4475,
+      4480,
+      4589,
+      4594,
+      4599,
+      4753,
+      4758,
+      4763,
+      4834,
+      4839,
+      4844,
+      4951,
+      4956,
+      4961,
+      5347,
+      5352,
+      5357,
+      5397,
+      5402,
+      5407,
+      5812,
+      5817,
+      5822,
+      5975,
+      5980,
+      5985,
+      6148,
+      6153,
+      6158,
+      6325,
+      6330,
+      6335,
+      6385,
+      6390,
+      6395,
+      6856,
+      6861,
+      6866,
+      7126,
+      7131,
+      7136,
+      7190,
+      7195,
+      7200,
+      7268,
+      7273,
+      7278,
+      7522,
+      7527,
+      7532,
+      7725,
+      7730,
+      7735
+    ]
+  }
+}

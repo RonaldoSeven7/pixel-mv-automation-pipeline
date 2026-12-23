@@ -1,0 +1,11 @@
+{
+  "lines": 25,
+  "chars": 239,
+  "unique_char_ids": 239,
+  "all_beats_on_quarter_grid": true,
+  "all_positive_durations": true,
+  "bounded_acoustic_corrections": 77,
+  "retained_score_chars": 162,
+  "all_pending": true,
+  "revision": "q03-r2"
+}

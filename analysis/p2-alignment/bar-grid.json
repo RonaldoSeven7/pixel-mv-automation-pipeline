@@ -1,0 +1,1916 @@
+{
+  "status": "pending_GATE-L",
+  "text_is_in": "analysis/lyrics.txt only",
+  "bars": [
+    {
+      "bar": 1,
+      "score_row": 1,
+      "start": 5.3,
+      "end": 8.9364,
+      "nonlexical_la": false,
+      "syllables_starting_here": []
+    },
+    {
+      "bar": 2,
+      "score_row": 1,
+      "start": 8.9364,
+      "end": 12.5728,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L01",
+          "char_index": 0,
+          "beat": 1,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L01",
+          "char_index": 1,
+          "beat": 1.25,
+          "duration_beats": 0.75
+        },
+        {
+          "line_id": "L01",
+          "char_index": 2,
+          "beat": 2,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L01",
+          "char_index": 3,
+          "beat": 2.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L01",
+          "char_index": 4,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L01",
+          "char_index": 5,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L01",
+          "char_index": 6,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L01",
+          "char_index": 7,
+          "beat": 4.5,
+          "duration_beats": 0.5
+        }
+      ]
+    },
+    {
+      "bar": 3,
+      "score_row": 1,
+      "start": 12.5728,
+      "end": 16.2092,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L01",
+          "char_index": 8,
+          "beat": 1,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L01",
+          "char_index": 9,
+          "beat": 2,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L01",
+          "char_index": 10,
+          "beat": 2.5,
+          "duration_beats": 1
+        }
+      ]
+    },
+    {
+      "bar": 4,
+      "score_row": 1,
+      "start": 16.2092,
+      "end": 19.8456,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L02",
+          "char_index": 0,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L02",
+          "char_index": 1,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L02",
+          "char_index": 2,
+          "beat": 2.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L02",
+          "char_index": 3,
+          "beat": 2.75,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L02",
+          "char_index": 4,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L02",
+          "char_index": 5,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L03",
+          "char_index": 0,
+          "beat": 4.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L03",
+          "char_index": 1,
+          "beat": 4.75,
+          "duration_beats": 0.25
+        }
+      ]
+    },
+    {
+      "bar": 5,
+      "score_row": 2,
+      "start": 19.8456,
+      "end": 23.482,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L03",
+          "char_index": 2,
+          "beat": 1,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L03",
+          "char_index": 3,
+          "beat": 2,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L03",
+          "char_index": 4,
+          "beat": 2.25,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L03",
+          "char_index": 5,
+          "beat": 2.75,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L03",
+          "char_index": 6,
+          "beat": 3,
+          "duration_beats": 1
+        }
+      ]
+    },
+    {
+      "bar": 6,
+      "score_row": 2,
+      "start": 23.482,
+      "end": 27.1184,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L04",
+          "char_index": 0,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L04",
+          "char_index": 1,
+          "beat": 2,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L04",
+          "char_index": 2,
+          "beat": 2.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L04",
+          "char_index": 3,
+          "beat": 2.75,
+          "duration_beats": 0.75
+        },
+        {
+          "line_id": "L04",
+          "char_index": 4,
+          "beat": 4,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L04",
+          "char_index": 5,
+          "beat": 4.25,
+          "duration_beats": 0.75
+        }
+      ]
+    },
+    {
+      "bar": 7,
+      "score_row": 2,
+      "start": 27.1184,
+      "end": 30.7548,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L04",
+          "char_index": 6,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L04",
+          "char_index": 7,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L04",
+          "char_index": 8,
+          "beat": 2,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L04",
+          "char_index": 9,
+          "beat": 2.25,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L04",
+          "char_index": 10,
+          "beat": 2.75,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L04",
+          "char_index": 11,
+          "beat": 3.25,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L04",
+          "char_index": 12,
+          "beat": 3.5,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L04",
+          "char_index": 13,
+          "beat": 4.5,
+          "duration_beats": 0.5
+        }
+      ]
+    },
+    {
+      "bar": 8,
+      "score_row": 2,
+      "start": 30.7548,
+      "end": 34.3912,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L05",
+          "char_index": 0,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L05",
+          "char_index": 1,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L05",
+          "char_index": 2,
+          "beat": 2.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L05",
+          "char_index": 3,
+          "beat": 2.75,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L05",
+          "char_index": 4,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L05",
+          "char_index": 5,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L05",
+          "char_index": 6,
+          "beat": 4.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L05",
+          "char_index": 7,
+          "beat": 4.75,
+          "duration_beats": 0.25
+        }
+      ]
+    },
+    {
+      "bar": 9,
+      "score_row": 3,
+      "start": 34.3912,
+      "end": 38.0276,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L05",
+          "char_index": 8,
+          "beat": 1,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L05",
+          "char_index": 9,
+          "beat": 2,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L05",
+          "char_index": 10,
+          "beat": 2.5,
+          "duration_beats": 2
+        }
+      ]
+    },
+    {
+      "bar": 10,
+      "score_row": 3,
+      "start": 38.0276,
+      "end": 41.664,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L06",
+          "char_index": 0,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L06",
+          "char_index": 1,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L06",
+          "char_index": 2,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L06",
+          "char_index": 3,
+          "beat": 4.5,
+          "duration_beats": 0.5
+        }
+      ]
+    },
+    {
+      "bar": 11,
+      "score_row": 3,
+      "start": 41.664,
+      "end": 45.3004,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L06",
+          "char_index": 4,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L06",
+          "char_index": 5,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L06",
+          "char_index": 6,
+          "beat": 2,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L06",
+          "char_index": 7,
+          "beat": 2.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L06",
+          "char_index": 8,
+          "beat": 3,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L06",
+          "char_index": 9,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L06",
+          "char_index": 10,
+          "beat": 4.5,
+          "duration_beats": 1.5
+        }
+      ]
+    },
+    {
+      "bar": 12,
+      "score_row": 3,
+      "start": 45.3004,
+      "end": 48.9368,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L07",
+          "char_index": 0,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L07",
+          "char_index": 1,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L07",
+          "char_index": 2,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L07",
+          "char_index": 3,
+          "beat": 4.5,
+          "duration_beats": 0.5
+        }
+      ]
+    },
+    {
+      "bar": 13,
+      "score_row": 4,
+      "start": 48.9368,
+      "end": 52.5732,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L07",
+          "char_index": 4,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L07",
+          "char_index": 5,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L07",
+          "char_index": 6,
+          "beat": 2.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L07",
+          "char_index": 7,
+          "beat": 2.75,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L07",
+          "char_index": 8,
+          "beat": 3,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L07",
+          "char_index": 9,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L07",
+          "char_index": 10,
+          "beat": 4.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L07",
+          "char_index": 11,
+          "beat": 4.75,
+          "duration_beats": 0.5
+        }
+      ]
+    },
+    {
+      "bar": 14,
+      "score_row": 4,
+      "start": 52.5732,
+      "end": 56.2096,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L07",
+          "char_index": 12,
+          "beat": 1.25,
+          "duration_beats": 0.75
+        },
+        {
+          "line_id": "L08",
+          "char_index": 0,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L08",
+          "char_index": 1,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L08",
+          "char_index": 2,
+          "beat": 4.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L08",
+          "char_index": 3,
+          "beat": 4.75,
+          "duration_beats": 0.75
+        }
+      ]
+    },
+    {
+      "bar": 15,
+      "score_row": 4,
+      "start": 56.2096,
+      "end": 59.846,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L09",
+          "char_index": 0,
+          "beat": 2,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L09",
+          "char_index": 1,
+          "beat": 2.25,
+          "duration_beats": 0.75
+        },
+        {
+          "line_id": "L09",
+          "char_index": 2,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L09",
+          "char_index": 3,
+          "beat": 3.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L09",
+          "char_index": 4,
+          "beat": 3.75,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L09",
+          "char_index": 5,
+          "beat": 4.25,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L09",
+          "char_index": 6,
+          "beat": 4.5,
+          "duration_beats": 0.75
+        }
+      ]
+    },
+    {
+      "bar": 16,
+      "score_row": 4,
+      "start": 59.846,
+      "end": 63.4824,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L09",
+          "char_index": 7,
+          "beat": 1.25,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L09",
+          "char_index": 8,
+          "beat": 1.5,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L09",
+          "char_index": 9,
+          "beat": 2.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L10",
+          "char_index": 0,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L10",
+          "char_index": 1,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L10",
+          "char_index": 2,
+          "beat": 4.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L10",
+          "char_index": 3,
+          "beat": 4.75,
+          "duration_beats": 0.25
+        }
+      ]
+    },
+    {
+      "bar": 17,
+      "score_row": 5,
+      "start": 63.4824,
+      "end": 67.1188,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L10",
+          "char_index": 4,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L10",
+          "char_index": 5,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L10",
+          "char_index": 6,
+          "beat": 2.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L10",
+          "char_index": 7,
+          "beat": 2.75,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L10",
+          "char_index": 8,
+          "beat": 3,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L10",
+          "char_index": 9,
+          "beat": 4,
+          "duration_beats": 1
+        }
+      ]
+    },
+    {
+      "bar": 18,
+      "score_row": 5,
+      "start": 67.1188,
+      "end": 70.7552,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L10",
+          "char_index": 10,
+          "beat": 1,
+          "duration_beats": 1.5
+        },
+        {
+          "line_id": "L11",
+          "char_index": 0,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L11",
+          "char_index": 1,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L11",
+          "char_index": 2,
+          "beat": 4.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L11",
+          "char_index": 3,
+          "beat": 4.75,
+          "duration_beats": 0.75
+        }
+      ]
+    },
+    {
+      "bar": 19,
+      "score_row": 5,
+      "start": 70.7552,
+      "end": 74.3916,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L12",
+          "char_index": 0,
+          "beat": 3.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L12",
+          "char_index": 1,
+          "beat": 3.75,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L12",
+          "char_index": 2,
+          "beat": 4,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L12",
+          "char_index": 3,
+          "beat": 4.25,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L12",
+          "char_index": 4,
+          "beat": 4.75,
+          "duration_beats": 0.5
+        }
+      ]
+    },
+    {
+      "bar": 20,
+      "score_row": 5,
+      "start": 74.3916,
+      "end": 78.028,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L12",
+          "char_index": 5,
+          "beat": 1.25,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L12",
+          "char_index": 6,
+          "beat": 1.75,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L12",
+          "char_index": 7,
+          "beat": 2,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L12",
+          "char_index": 8,
+          "beat": 2.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L13",
+          "char_index": 0,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L13",
+          "char_index": 1,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L13",
+          "char_index": 2,
+          "beat": 4.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L13",
+          "char_index": 3,
+          "beat": 4.75,
+          "duration_beats": 0.25
+        }
+      ]
+    },
+    {
+      "bar": 21,
+      "score_row": 6,
+      "start": 78.028,
+      "end": 81.6644,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L13",
+          "char_index": 4,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L13",
+          "char_index": 5,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L13",
+          "char_index": 6,
+          "beat": 2.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L13",
+          "char_index": 7,
+          "beat": 2.75,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L13",
+          "char_index": 8,
+          "beat": 3,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L13",
+          "char_index": 9,
+          "beat": 4,
+          "duration_beats": 1
+        }
+      ]
+    },
+    {
+      "bar": 22,
+      "score_row": 6,
+      "start": 81.6644,
+      "end": 85.3008,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L13",
+          "char_index": 10,
+          "beat": 1,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L14",
+          "char_index": 0,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L14",
+          "char_index": 1,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L14",
+          "char_index": 2,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L14",
+          "char_index": 3,
+          "beat": 4.5,
+          "duration_beats": 0.5
+        }
+      ]
+    },
+    {
+      "bar": 23,
+      "score_row": 6,
+      "start": 85.3008,
+      "end": 88.9372,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L14",
+          "char_index": 4,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L14",
+          "char_index": 5,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L14",
+          "char_index": 6,
+          "beat": 2,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L14",
+          "char_index": 7,
+          "beat": 2.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L14",
+          "char_index": 8,
+          "beat": 3,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L14",
+          "char_index": 9,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L14",
+          "char_index": 10,
+          "beat": 4.5,
+          "duration_beats": 1.75
+        }
+      ]
+    },
+    {
+      "bar": 24,
+      "score_row": 6,
+      "start": 88.9372,
+      "end": 92.5736,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L15",
+          "char_index": 0,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L15",
+          "char_index": 1,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L15",
+          "char_index": 2,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L15",
+          "char_index": 3,
+          "beat": 4.5,
+          "duration_beats": 0.5
+        }
+      ]
+    },
+    {
+      "bar": 25,
+      "score_row": 7,
+      "start": 92.5736,
+      "end": 96.21,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L15",
+          "char_index": 4,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L15",
+          "char_index": 5,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L15",
+          "char_index": 6,
+          "beat": 2,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L15",
+          "char_index": 7,
+          "beat": 2.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L15",
+          "char_index": 8,
+          "beat": 3,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L15",
+          "char_index": 9,
+          "beat": 4,
+          "duration_beats": 1
+        }
+      ]
+    },
+    {
+      "bar": 26,
+      "score_row": 7,
+      "start": 96.21,
+      "end": 99.8464,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L15",
+          "char_index": 10,
+          "beat": 1,
+          "duration_beats": 1.5
+        }
+      ]
+    },
+    {
+      "bar": 27,
+      "score_row": 7,
+      "start": 99.8464,
+      "end": 103.4828,
+      "nonlexical_la": false,
+      "syllables_starting_here": []
+    },
+    {
+      "bar": 28,
+      "score_row": 7,
+      "start": 103.4828,
+      "end": 107.1192,
+      "nonlexical_la": false,
+      "syllables_starting_here": []
+    },
+    {
+      "bar": 29,
+      "score_row": 8,
+      "start": 107.1192,
+      "end": 110.7556,
+      "nonlexical_la": false,
+      "syllables_starting_here": []
+    },
+    {
+      "bar": 30,
+      "score_row": 8,
+      "start": 110.7556,
+      "end": 114.392,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L16",
+          "char_index": 0,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L16",
+          "char_index": 1,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L16",
+          "char_index": 2,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L16",
+          "char_index": 3,
+          "beat": 4.5,
+          "duration_beats": 0.5
+        }
+      ]
+    },
+    {
+      "bar": 31,
+      "score_row": 8,
+      "start": 114.392,
+      "end": 118.0284,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L16",
+          "char_index": 4,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L16",
+          "char_index": 5,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L16",
+          "char_index": 6,
+          "beat": 2,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L16",
+          "char_index": 7,
+          "beat": 2.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L16",
+          "char_index": 8,
+          "beat": 3,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L16",
+          "char_index": 9,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L16",
+          "char_index": 10,
+          "beat": 4.5,
+          "duration_beats": 1.5
+        }
+      ]
+    },
+    {
+      "bar": 32,
+      "score_row": 8,
+      "start": 118.0284,
+      "end": 121.6648,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L17",
+          "char_index": 0,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L17",
+          "char_index": 1,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L17",
+          "char_index": 2,
+          "beat": 4.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L17",
+          "char_index": 3,
+          "beat": 4.75,
+          "duration_beats": 0.25
+        }
+      ]
+    },
+    {
+      "bar": 33,
+      "score_row": 9,
+      "start": 121.6648,
+      "end": 125.3012,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L17",
+          "char_index": 4,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L17",
+          "char_index": 5,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L17",
+          "char_index": 6,
+          "beat": 2.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L17",
+          "char_index": 7,
+          "beat": 2.75,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L17",
+          "char_index": 8,
+          "beat": 3,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L17",
+          "char_index": 9,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L17",
+          "char_index": 10,
+          "beat": 4.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L17",
+          "char_index": 11,
+          "beat": 4.75,
+          "duration_beats": 0.25
+        }
+      ]
+    },
+    {
+      "bar": 34,
+      "score_row": 9,
+      "start": 125.3012,
+      "end": 128.9376,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L17",
+          "char_index": 12,
+          "beat": 1,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L18",
+          "char_index": 0,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L18",
+          "char_index": 1,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L18",
+          "char_index": 2,
+          "beat": 4.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L18",
+          "char_index": 3,
+          "beat": 4.75,
+          "duration_beats": 0.75
+        }
+      ]
+    },
+    {
+      "bar": 35,
+      "score_row": 9,
+      "start": 128.9376,
+      "end": 132.574,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L19",
+          "char_index": 0,
+          "beat": 2,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L19",
+          "char_index": 1,
+          "beat": 2.25,
+          "duration_beats": 0.75
+        },
+        {
+          "line_id": "L19",
+          "char_index": 2,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L19",
+          "char_index": 3,
+          "beat": 3.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L19",
+          "char_index": 4,
+          "beat": 3.75,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L19",
+          "char_index": 5,
+          "beat": 4.25,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L19",
+          "char_index": 6,
+          "beat": 4.5,
+          "duration_beats": 0.75
+        }
+      ]
+    },
+    {
+      "bar": 36,
+      "score_row": 9,
+      "start": 132.574,
+      "end": 136.2104,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L19",
+          "char_index": 7,
+          "beat": 1.25,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L19",
+          "char_index": 8,
+          "beat": 1.5,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L19",
+          "char_index": 9,
+          "beat": 2.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L20",
+          "char_index": 0,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L20",
+          "char_index": 1,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L20",
+          "char_index": 2,
+          "beat": 4.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L20",
+          "char_index": 3,
+          "beat": 4.75,
+          "duration_beats": 0.25
+        }
+      ]
+    },
+    {
+      "bar": 37,
+      "score_row": 10,
+      "start": 136.2104,
+      "end": 139.8468,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L20",
+          "char_index": 4,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L20",
+          "char_index": 5,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L20",
+          "char_index": 6,
+          "beat": 2.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L20",
+          "char_index": 7,
+          "beat": 2.75,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L20",
+          "char_index": 8,
+          "beat": 3,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L20",
+          "char_index": 9,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L20",
+          "char_index": 10,
+          "beat": 4.5,
+          "duration_beats": 2
+        }
+      ]
+    },
+    {
+      "bar": 38,
+      "score_row": 10,
+      "start": 139.8468,
+      "end": 143.4832,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L21",
+          "char_index": 0,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L21",
+          "char_index": 1,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L21",
+          "char_index": 2,
+          "beat": 4.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L21",
+          "char_index": 3,
+          "beat": 4.75,
+          "duration_beats": 0.75
+        }
+      ]
+    },
+    {
+      "bar": 39,
+      "score_row": 10,
+      "start": 143.4832,
+      "end": 147.1196,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L22",
+          "char_index": 0,
+          "beat": 3.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L22",
+          "char_index": 1,
+          "beat": 3.75,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L22",
+          "char_index": 2,
+          "beat": 4,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L22",
+          "char_index": 3,
+          "beat": 4.25,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L22",
+          "char_index": 4,
+          "beat": 4.75,
+          "duration_beats": 0.5
+        }
+      ]
+    },
+    {
+      "bar": 40,
+      "score_row": 10,
+      "start": 147.1196,
+      "end": 150.756,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L22",
+          "char_index": 5,
+          "beat": 1.25,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L22",
+          "char_index": 6,
+          "beat": 1.75,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L22",
+          "char_index": 7,
+          "beat": 2,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L22",
+          "char_index": 8,
+          "beat": 2.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L23",
+          "char_index": 0,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L23",
+          "char_index": 1,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L23",
+          "char_index": 2,
+          "beat": 4.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L23",
+          "char_index": 3,
+          "beat": 4.75,
+          "duration_beats": 0.25
+        }
+      ]
+    },
+    {
+      "bar": 41,
+      "score_row": 11,
+      "start": 150.756,
+      "end": 154.3924,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L23",
+          "char_index": 4,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L23",
+          "char_index": 5,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L23",
+          "char_index": 6,
+          "beat": 2.5,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L23",
+          "char_index": 7,
+          "beat": 2.75,
+          "duration_beats": 0.25
+        },
+        {
+          "line_id": "L23",
+          "char_index": 8,
+          "beat": 3,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L23",
+          "char_index": 9,
+          "beat": 4,
+          "duration_beats": 2
+        }
+      ]
+    },
+    {
+      "bar": 42,
+      "score_row": 11,
+      "start": 154.3924,
+      "end": 158.0288,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L23",
+          "char_index": 10,
+          "beat": 2,
+          "duration_beats": 1
+        }
+      ]
+    },
+    {
+      "bar": 43,
+      "score_row": 11,
+      "start": 158.0288,
+      "end": 161.6652,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L24",
+          "char_index": 0,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L24",
+          "char_index": 1,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L24",
+          "char_index": 2,
+          "beat": 2,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L24",
+          "char_index": 3,
+          "beat": 2.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L24",
+          "char_index": 4,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L24",
+          "char_index": 5,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L24",
+          "char_index": 6,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L24",
+          "char_index": 7,
+          "beat": 4.5,
+          "duration_beats": 0.5
+        }
+      ]
+    },
+    {
+      "bar": 44,
+      "score_row": 11,
+      "start": 161.6652,
+      "end": 165.3016,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L24",
+          "char_index": 8,
+          "beat": 1,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L24",
+          "char_index": 9,
+          "beat": 2,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L24",
+          "char_index": 10,
+          "beat": 2.5,
+          "duration_beats": 1.75
+        }
+      ]
+    },
+    {
+      "bar": 45,
+      "score_row": 12,
+      "start": 165.3016,
+      "end": 168.938,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L25",
+          "char_index": 0,
+          "beat": 1,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L25",
+          "char_index": 1,
+          "beat": 1.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L25",
+          "char_index": 2,
+          "beat": 2,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L25",
+          "char_index": 3,
+          "beat": 2.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L25",
+          "char_index": 4,
+          "beat": 3,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L25",
+          "char_index": 5,
+          "beat": 3.5,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L25",
+          "char_index": 6,
+          "beat": 4,
+          "duration_beats": 0.5
+        },
+        {
+          "line_id": "L25",
+          "char_index": 7,
+          "beat": 4.5,
+          "duration_beats": 0.5
+        }
+      ]
+    },
+    {
+      "bar": 46,
+      "score_row": 12,
+      "start": 168.938,
+      "end": 172.5744,
+      "nonlexical_la": false,
+      "syllables_starting_here": [
+        {
+          "line_id": "L25",
+          "char_index": 8,
+          "beat": 1,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L25",
+          "char_index": 9,
+          "beat": 2,
+          "duration_beats": 1
+        },
+        {
+          "line_id": "L25",
+          "char_index": 10,
+          "beat": 3,
+          "duration_beats": 1.5
+        }
+      ]
+    },
+    {
+      "bar": 47,
+      "score_row": 12,
+      "start": 172.5744,
+      "end": 176.2108,
+      "nonlexical_la": true,
+      "syllables_starting_here": []
+    },
+    {
+      "bar": 48,
+      "score_row": 12,
+      "start": 176.2108,
+      "end": 179.8472,
+      "nonlexical_la": true,
+      "syllables_starting_here": []
+    },
+    {
+      "bar": 49,
+      "score_row": 13,
+      "start": 179.8472,
+      "end": 183.4836,
+      "nonlexical_la": true,
+      "syllables_starting_here": []
+    },
+    {
+      "bar": 50,
+      "score_row": 13,
+      "start": 183.4836,
+      "end": 187.12,
+      "nonlexical_la": true,
+      "syllables_starting_here": []
+    },
+    {
+      "bar": 51,
+      "score_row": 13,
+      "start": 187.12,
+      "end": 190.7564,
+      "nonlexical_la": false,
+      "syllables_starting_here": []
+    },
+    {
+      "bar": 52,
+      "score_row": 13,
+      "start": 190.7564,
+      "end": 194.3928,
+      "nonlexical_la": false,
+      "syllables_starting_here": []
+    },
+    {
+      "bar": 53,
+      "score_row": 14,
+      "start": 194.3928,
+      "end": 198.0292,
+      "nonlexical_la": false,
+      "syllables_starting_here": []
+    },
+    {
+      "bar": 54,
+      "score_row": 14,
+      "start": 198.0292,
+      "end": 201.6656,
+      "nonlexical_la": false,
+      "syllables_starting_here": []
+    }
+  ],
+  "limits": "Lexical syllable grid, not full pitch-note MIDI transcription. Melisma notes linked to same syllable are represented by total duration.",
+  "revision": "q03-r2"
+}

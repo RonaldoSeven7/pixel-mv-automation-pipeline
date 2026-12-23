@@ -1,0 +1,18 @@
+{
+  "purpose": "P1 source readability only; no song timing/lyric analysis",
+  "command": [
+    "D:\\codex\\runtimes\\media-tools\\gyan-essentials-60f467265b1e\\ffmpeg-9.0.2-essentials_build\\bin\\ffmpeg.exe",
+    "-v",
+    "error",
+    "-xerror",
+    "-i",
+    "D:\\桌面文件\\新建文件夹 (2)\\song.mp3",
+    "-map",
+    "0:a:0",
+    "-f",
+    "null",
+    "-"
+  ],
+  "exit_code": 0,
+  "stderr": ""
+}

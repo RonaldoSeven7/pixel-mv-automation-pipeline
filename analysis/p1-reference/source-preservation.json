@@ -1,0 +1,25 @@
+{
+  "sources": [
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\song.mp3",
+      "sha256_before_p0": "8c367351da736ce4037ce81053903ba564c1f299190d69d0dafd929906db98a1",
+      "sha256_now": "8c367351da736ce4037ce81053903ba564c1f299190d69d0dafd929906db98a1",
+      "same": true
+    },
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\cankao.mp4",
+      "sha256_before_p0": "038373b4279774e0b86731f6b118e51572e558bd97992c95c97612feb7ef6729",
+      "sha256_now": "038373b4279774e0b86731f6b118e51572e558bd97992c95c97612feb7ef6729",
+      "same": true
+    },
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\lyrics_sheet.png",
+      "sha256_before_p0": "019970e9fe3fc556f0b1706defc9ba14ec4eaee276f70a7f011fb42787094578",
+      "sha256_now": "019970e9fe3fc556f0b1706defc9ba14ec4eaee276f70a7f011fb42787094578",
+      "same": true
+    }
+  ],
+  "old_files": 883,
+  "old_project_all_sha256_same": true,
+  "limits": "Content and path set equality. Access times are not a preservation criterion."
+}

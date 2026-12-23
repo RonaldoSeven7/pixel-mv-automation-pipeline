@@ -1,0 +1,37 @@
+{
+  "local_root": "D:\\codex\\skills\\codex\\music-mv",
+  "git_revision": null,
+  "git_stderr": "fatal: not a git repository (or any of the parent directories): .git\n",
+  "used_in_this_P0": [
+    "scripts/video_rhythm.py",
+    "scripts/contact_sheet.py",
+    "scripts/_common.py"
+  ],
+  "execution_result": "Actual fresh-qa outputs/logs establish these local scripts execute. This is not a claim that remote HEAD has been checked.",
+  "files": [
+    {
+      "path": "D:\\codex\\skills\\codex\\music-mv\\SKILL.md",
+      "sha256": "7c28af51d8abfd72053b35c157ab492808016cf8709e52fa41e49457f602f201"
+    },
+    {
+      "path": "D:\\codex\\skills\\codex\\music-mv\\scripts\\video_rhythm.py",
+      "sha256": "dd9c35acb66032ac32b74ab73d90e7fc807ebe519845c2ee0efd392d1236e111"
+    },
+    {
+      "path": "D:\\codex\\skills\\codex\\music-mv\\scripts\\contact_sheet.py",
+      "sha256": "33ff16a7458b21960e9a343fdec39a3f58208c10aa90eac14e86e62081bb2d2b"
+    },
+    {
+      "path": "D:\\codex\\skills\\codex\\music-mv\\scripts\\_common.py",
+      "sha256": "b944895a731d14b92271608f82add1e26319814573623db5b7c647b0f3e21db5"
+    },
+    {
+      "path": "D:\\codex\\skills\\codex\\music-mv\\scripts\\analyze_song.py",
+      "sha256": "000c69bb829b20d3ac2428d9f09bdeba17d13615a775902da7d10a38693b20e4"
+    },
+    {
+      "path": "D:\\codex\\skills\\codex\\music-mv\\scripts\\finalize_audio.py",
+      "sha256": "1372101c8ad5c2bdf6949b5b73402aea3d6d55d0992e9620487e45880b796098"
+    }
+  ]
+}

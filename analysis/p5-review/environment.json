@@ -1,0 +1,484 @@
+{
+  "all_pass": true,
+  "checks": {
+    "eight_scenes_actual": true,
+    "each_has_three_measured_environment_motions": true,
+    "24_nonempty_indexed_binary_layers": true,
+    "all_scene_layers_recompose_exactly": true
+  },
+  "scope": "Runtime background and original scene-layer rasters, not an artistic depth/readability verdict",
+  "scenes": [
+    {
+      "scene": "front",
+      "motions": [
+        {
+          "process": "awning edge wind",
+          "region": [
+            43,
+            62,
+            320,
+            68
+          ],
+          "distinct_actual_crops": 3,
+          "changes_observed": true
+        },
+        {
+          "process": "puddle ripples",
+          "region": [
+            43,
+            174,
+            322,
+            195
+          ],
+          "distinct_actual_crops": 7,
+          "changes_observed": true
+        },
+        {
+          "process": "plant sway",
+          "region": [
+            15,
+            101,
+            44,
+            129
+          ],
+          "distinct_actual_crops": 3,
+          "changes_observed": true
+        }
+      ],
+      "layers": [
+        {
+          "layer": "far",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 37248
+        },
+        {
+          "layer": "interaction",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 28416
+        },
+        {
+          "layer": "foreground",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 17280
+        }
+      ],
+      "layers_recompose_native_scene_exactly": true
+    },
+    {
+      "scene": "studio",
+      "motions": [
+        {
+          "process": "curtain folds",
+          "region": [
+            276,
+            33,
+            355,
+            120
+          ],
+          "distinct_actual_crops": 3,
+          "changes_observed": true
+        },
+        {
+          "process": "plant sway",
+          "region": [
+            23,
+            42,
+            42,
+            84
+          ],
+          "distinct_actual_crops": 2,
+          "changes_observed": true
+        },
+        {
+          "process": "window highlight steps",
+          "region": [
+            334,
+            133,
+            384,
+            193
+          ],
+          "distinct_actual_crops": 3,
+          "changes_observed": true
+        }
+      ],
+      "layers": [
+        {
+          "layer": "far",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 37248
+        },
+        {
+          "layer": "interaction",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 28416
+        },
+        {
+          "layer": "foreground",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 17280
+        }
+      ],
+      "layers_recompose_native_scene_exactly": true
+    },
+    {
+      "scene": "darkroom",
+      "motions": [
+        {
+          "process": "tray ripples",
+          "region": [
+            185,
+            114,
+            258,
+            124
+          ],
+          "distinct_actual_crops": 6,
+          "changes_observed": true
+        },
+        {
+          "process": "vent blades",
+          "region": [
+            45,
+            37,
+            54,
+            49
+          ],
+          "distinct_actual_crops": 2,
+          "changes_observed": true
+        },
+        {
+          "process": "drying-paper clip glint",
+          "region": [
+            112,
+            46,
+            124,
+            51
+          ],
+          "distinct_actual_crops": 2,
+          "changes_observed": true
+        }
+      ],
+      "layers": [
+        {
+          "layer": "far",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 37248
+        },
+        {
+          "layer": "interaction",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 28416
+        },
+        {
+          "layer": "foreground",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 17280
+        }
+      ],
+      "layers_recompose_native_scene_exactly": true
+    },
+    {
+      "scene": "shelter",
+      "motions": [
+        {
+          "process": "outer rain",
+          "region": [
+            4,
+            58,
+            50,
+            161
+          ],
+          "distinct_actual_crops": 9,
+          "changes_observed": true
+        },
+        {
+          "process": "puddle rings",
+          "region": [
+            6,
+            178,
+            302,
+            195
+          ],
+          "distinct_actual_crops": 6,
+          "changes_observed": true
+        },
+        {
+          "process": "far traffic",
+          "region": [
+            0,
+            102,
+            384,
+            113
+          ],
+          "distinct_actual_crops": 9,
+          "changes_observed": true
+        }
+      ],
+      "layers": [
+        {
+          "layer": "far",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 37248
+        },
+        {
+          "layer": "interaction",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 28416
+        },
+        {
+          "layer": "foreground",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 17280
+        }
+      ],
+      "layers_recompose_native_scene_exactly": true
+    },
+    {
+      "scene": "stairwell",
+      "motions": [
+        {
+          "process": "window leaf shadow",
+          "region": [
+            13,
+            48,
+            80,
+            140
+          ],
+          "distinct_actual_crops": 3,
+          "changes_observed": true
+        },
+        {
+          "process": "lower plant sway",
+          "region": [
+            0,
+            157,
+            62,
+            208
+          ],
+          "distinct_actual_crops": 3,
+          "changes_observed": true
+        },
+        {
+          "process": "hanging strap",
+          "region": [
+            110,
+            95,
+            122,
+            124
+          ],
+          "distinct_actual_crops": 3,
+          "changes_observed": true
+        }
+      ],
+      "layers": [
+        {
+          "layer": "far",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 37248
+        },
+        {
+          "layer": "interaction",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 28416
+        },
+        {
+          "layer": "foreground",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 17280
+        }
+      ],
+      "layers_recompose_native_scene_exactly": true
+    },
+    {
+      "scene": "riverside",
+      "motions": [
+        {
+          "process": "river currents",
+          "region": [
+            77,
+            87,
+            285,
+            139
+          ],
+          "distinct_actual_crops": 8,
+          "changes_observed": true
+        },
+        {
+          "process": "grass sway",
+          "region": [
+            290,
+            113,
+            347,
+            122
+          ],
+          "distinct_actual_crops": 2,
+          "changes_observed": true
+        },
+        {
+          "process": "bank foliage",
+          "region": [
+            328,
+            160,
+            384,
+            210
+          ],
+          "distinct_actual_crops": 3,
+          "changes_observed": true
+        }
+      ],
+      "layers": [
+        {
+          "layer": "far",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 37248
+        },
+        {
+          "layer": "interaction",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 28416
+        },
+        {
+          "layer": "foreground",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 17280
+        }
+      ],
+      "layers_recompose_native_scene_exactly": true
+    },
+    {
+      "scene": "bridge",
+      "motions": [
+        {
+          "process": "river reflections",
+          "region": [
+            67,
+            110,
+            292,
+            127
+          ],
+          "distinct_actual_crops": 8,
+          "changes_observed": true
+        },
+        {
+          "process": "far-bank traffic",
+          "region": [
+            120,
+            74,
+            233,
+            83
+          ],
+          "distinct_actual_crops": 8,
+          "changes_observed": true
+        },
+        {
+          "process": "wind foliage",
+          "region": [
+            302,
+            65,
+            384,
+            99
+          ],
+          "distinct_actual_crops": 3,
+          "changes_observed": true
+        }
+      ],
+      "layers": [
+        {
+          "layer": "far",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 37248
+        },
+        {
+          "layer": "interaction",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 28416
+        },
+        {
+          "layer": "foreground",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 17280
+        }
+      ],
+      "layers_recompose_native_scene_exactly": true
+    },
+    {
+      "scene": "roof",
+      "motions": [
+        {
+          "process": "plant sway",
+          "region": [
+            3,
+            139,
+            75,
+            195
+          ],
+          "distinct_actual_crops": 3,
+          "changes_observed": true
+        },
+        {
+          "process": "drying line wind",
+          "region": [
+            103,
+            111,
+            285,
+            121
+          ],
+          "distinct_actual_crops": 3,
+          "changes_observed": true
+        },
+        {
+          "process": "tank/sky light glint",
+          "region": [
+            290,
+            64,
+            300,
+            74
+          ],
+          "distinct_actual_crops": 3,
+          "changes_observed": true
+        }
+      ],
+      "layers": [
+        {
+          "layer": "far",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 37248
+        },
+        {
+          "layer": "interaction",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 28416
+        },
+        {
+          "layer": "foreground",
+          "indexed": true,
+          "binary_alpha": true,
+          "opaque_pixels": 17280
+        }
+      ],
+      "layers_recompose_native_scene_exactly": true
+    }
+  ]
+}

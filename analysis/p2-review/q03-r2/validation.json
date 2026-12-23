@@ -1,0 +1,169 @@
+{
+  "created_utc": "2026-11-03T12:34:12.567659+00:00",
+  "revision": "q03-r2",
+  "scope": "L07 text/timing and L17 timing correction, UI stale-grid protection, preservation; not human listening acceptance",
+  "all_pass": true,
+  "checks": {
+    "25_lines_239_unique_char_events": true,
+    "L07_13_chars_13_cells_and_L17_13": true,
+    "canonical_matches_all_saved_proposals": true,
+    "old_L07_text_retained_only_in_TXT": true,
+    "other23_event_rows_exactly_unchanged": true,
+    "all_caption_windows_unchanged": true,
+    "other23_user_checkmarks_retained": true,
+    "original_saved_time_and_changed_line_record_retained": true,
+    "user_notes_section_still_present": true,
+    "lyrics_not_mutated_by_browser_test": true,
+    "independent_audio_windows_and_provenance": true,
+    "joint_rule_reproduces_target_acceptance": true,
+    "old_L17_two_compressions_reproduced": true,
+    "new_L17_two_gaps_about_227ms": true,
+    "target_joint_intervals_satisfy_guard": true,
+    "positive_durations_monotonic_no_overlap": true,
+    "bounded_acoustic_onsets_only": true,
+    "77_acoustic_162_base_events": true,
+    "TXT_score_events_match": true,
+    "bar_grid_239_events": true,
+    "SRT25_current_text_and_same_windows": true,
+    "SRT_no_overlap_and_covers_candidates": true,
+    "server_current_239_events_and_saved_marks": true,
+    "browser16_checks_pass_no_save": true,
+    "future_overrides_preserve_target_events": true,
+    "builder_user_data_guard_retained": true,
+    "all_candidates_and_gates_unapproved": true,
+    "stage_remains_P2_relisten_two_targets": true,
+    "remaining8_risk_lines_explicit": true,
+    "protected_inputs_unchanged": true,
+    "old_project_all_files_unchanged": true,
+    "no_new_story_or_final_film": true,
+    "no_full_lyric_lines_in_reports_metadata_scripts": true
+  },
+  "lyric_storage_leaks": [],
+  "protected_inputs": [
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\song.mp3",
+      "sha256": "8c367351da736ce4037ce81053903ba564c1f299190d69d0dafd929906db98a1",
+      "matches_P0": true
+    },
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\cankao.mp4",
+      "sha256": "038373b4279774e0b86731f6b118e51572e558bd97992c95c97612feb7ef6729",
+      "matches_P0": true
+    },
+    {
+      "path": "D:\\桌面文件\\新建文件夹 (2)\\lyrics_sheet.png",
+      "sha256": "019970e9fe3fc556f0b1706defc9ba14ec4eaee276f70a7f011fb42787094578",
+      "matches_P0": true
+    }
+  ],
+  "old_files": 883,
+  "old_L17_gaps_s": [
+    0.05154999999999177,
+    0.07335000000000491
+  ],
+  "new_L17_gaps_s": [
+    0.2272699999999901,
+    0.22728000000000748
+  ],
+  "known_remaining_risk_pairs_outside_scope": 8,
+  "notes_preservation_limit": "Original notes were retained in place by scoped section replacement; no separate plaintext note archive was created.",
+  "artifacts": [
+    {
+      "path": "PROJECT_STATUS.md",
+      "sha256": "95d1ab7a98ad6470da65f5a1755fe29615fe4ca96ccdffb78bb5179dd9d56c29",
+      "bytes": 3914
+    },
+    {
+      "path": "HANDOFF.md",
+      "sha256": "6adb0cf9fbe2757167e4888cf51803e6c1129297c220b3199e95223aeadd0e46",
+      "bytes": 9574
+    },
+    {
+      "path": "QUALITY_REPORT.md",
+      "sha256": "62c770043073e63c57271e3f3e0fc013f9dc1b68924c180bcce5279387ab73cb",
+      "bytes": 7487
+    },
+    {
+      "path": "README.md",
+      "sha256": "760814643e6b7c88c0306055595f98b1ad32810aa9cc6b140f65b4a8ce4f6fbb",
+      "bytes": 2786
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "1a931a3bb6869b11c229edd0025420c2afedfd1bcb4095e6070bd6a2cb994867",
+      "bytes": 3768
+    },
+    {
+      "path": "ART_DIRECTION.md",
+      "sha256": "9acae762227ff730463035d1b7117aa7f9dd3d8c4487990280b104827d5427bd",
+      "bytes": 4285
+    },
+    {
+      "path": "analysis/lyrics.txt",
+      "sha256": "a50c45f0009c09a340010977027a50936c40356771b9326c3cd0c1073838d2b2",
+      "bytes": 14830
+    },
+    {
+      "path": "analysis/lyrics.srt",
+      "sha256": "2c68216a3f94e0a5d2827a654895690a7dd5c191f998d9d45fd0a93d1c9dc15b",
+      "bytes": 1683
+    },
+    {
+      "path": "analysis/word-timing.json",
+      "sha256": "fc5744a39ff14cf24a5d31507a93f6e897ca61b58524a12d7113f1aa86e65eaf",
+      "bytes": 150799
+    },
+    {
+      "path": "analysis/song.md",
+      "sha256": "947eda6436d448d9b8d6ad6c9b4b7dc06420a65d4ecff0755fc3bcea81fffb39",
+      "bytes": 8620
+    },
+    {
+      "path": "analysis/song-analysis.json",
+      "sha256": "62ab4b0cf3c4164de6fa12ad033756bc827b4e3c608793a15fd9e7ed1fe578fa",
+      "bytes": 11103
+    },
+    {
+      "path": "analysis/lyrics-review.md",
+      "sha256": "f21182b37a7f380823de5a01c9327a671c254012f321861a998b21d792b3a4a1",
+      "bytes": 2855
+    },
+    {
+      "path": "analysis/p2-review/index.html",
+      "sha256": "5991d8e3ace714af7bc4d7be0eafe7c30075814afd22fc4efd88a8a44e7e6611",
+      "bytes": 9745
+    },
+    {
+      "path": "analysis/p2-review/user-review.json",
+      "sha256": "0b95789e0e5bd772ac75ced06778bb37b48331fba05e8340389d0a291cb672b7",
+      "bytes": 832
+    },
+    {
+      "path": "analysis/p2-review/q03-r2/README.md",
+      "sha256": "012b2fa2e8c444cab1cf73ae93643fa096044f0ec6f584c510dc2716ec69d338",
+      "bytes": 3042
+    },
+    {
+      "path": "analysis/p2-review/q03-r2/browser-qa-r2.json",
+      "sha256": "2734c6ee3df858dbc5c77c0173796b8baa1a0676c5a87009dfbe2b7185ca6cc4",
+      "bytes": 702
+    },
+    {
+      "path": "analysis/p2-alignment/review-overrides.json",
+      "sha256": "d18fed59a4589a8693804c50b279be02b1f82b2afcea0872c657cd079d7b61f5",
+      "bytes": 21954
+    },
+    {
+      "path": "docs/stage-state.json",
+      "sha256": "f01cce8b66230aee517bb78e27e3604a5462f7e01ab935cb9ffb079d42ac955d",
+      "bytes": 1423
+    },
+    {
+      "path": "docs/p2-gate-l-submission.json",
+      "sha256": "25d91ce993bdcb8bc2e0047e9173af4db7501c144187300288224df9c378eea1",
+      "bytes": 491
+    }
+  ],
+  "gate_approved": false,
+  "review_url": "http://127.0.0.1:8775/"
+}

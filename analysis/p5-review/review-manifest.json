@@ -1,0 +1,232 @@
+{
+  "shots": [
+    {
+      "id": "S01",
+      "title": "水面退去的反光",
+      "time": 6.266666666666667,
+      "index": 188,
+      "file": "render/p5-r1/shot-cache/S01/20fba68aea9f38d8/native/000188.png",
+      "reading": "一段被搁置的共同生活正在重新被看见；开场不是聊天界面。"
+    },
+    {
+      "id": "S02",
+      "title": "一起撑起的门面",
+      "time": 13.066666666666666,
+      "index": 392,
+      "file": "render/p5-r1/shot-cache/S02/4d86dbfa3165f478/native/000392.png",
+      "reading": "他们曾是愿意分担事情的一对，而非仅在相片里摆拍的陌生人。"
+    },
+    {
+      "id": "S03",
+      "title": "留着的空位",
+      "time": 20.866666666666667,
+      "index": 626,
+      "file": "render/p5-r1/shot-cache/S03/543fe0b5dbbf3f46/native/000626.png",
+      "reading": "她为一次共同拍摄作了准备，另一人没有出现。"
+    },
+    {
+      "id": "S04",
+      "title": "先护住了什么",
+      "time": 26.6,
+      "index": 798,
+      "file": "render/p5-r1/shot-cache/S04/a0a95b05694e21c0/native/000798.png",
+      "reading": "关系受伤不是一句误会：他在压力下反复选择器材，忽略她伸出的手。"
+    },
+    {
+      "id": "S05",
+      "title": "退还与离开",
+      "time": 36.666666666666664,
+      "index": 1100,
+      "file": "render/p5-r1/shot-cache/S05/8d1c8f28bb79dda8/native/001100.png",
+      "reading": "她结束共同空间中的位置；男主看见选择的后果。"
+    },
+    {
+      "id": "S06",
+      "title": "用好照片遮住空位",
+      "time": 44.733333333333334,
+      "index": 1342,
+      "file": "render/p5-r1/shot-cache/S06/ae6705ad323e0e4a/native/001342.png",
+      "reading": "他仍在用好看的图像代替真实回应，物件无法填满空位。"
+    },
+    {
+      "id": "S07",
+      "title": "越裁越空",
+      "time": 51.6,
+      "index": 1548,
+      "file": "render/p5-r1/shot-cache/S07/688d9c726451ba7e/native/001548.png",
+      "reading": "把画面裁得完整并不能消除两人之间的缺席。"
+    },
+    {
+      "id": "S08",
+      "title": "迟到的来路",
+      "time": 58.93333333333333,
+      "index": 1768,
+      "file": "render/p5-r1/shot-cache/S08/6a9a6e3d396efbd8/native/001768.png",
+      "reading": "他开始理解她失望的原因；这次没有人等他。"
+    },
+    {
+      "id": "S09",
+      "title": "把原件带出去",
+      "time": 65.36666666666666,
+      "index": 1961,
+      "file": "render/p5-r1/shot-cache/S09/caf9cd039f17bcb2/native/001961.png",
+      "reading": "他首次停止遮掩旧痕，想面对曾共同站过的位置。"
+    },
+    {
+      "id": "S10",
+      "title": "独自上行",
+      "time": 73.76666666666667,
+      "index": 2213,
+      "file": "render/p5-r1/shot-cache/S10/3b977805418572a8/native/002213.png",
+      "reading": "这段路是他主动面对记忆的代价，而非无目的散步。"
+    },
+    {
+      "id": "S11",
+      "title": "照片之外的空位",
+      "time": 81.0,
+      "index": 2430,
+      "file": "render/p5-r1/shot-cache/S11/123f4541a3eeb11e/native/002430.png",
+      "reading": "他想把过去复原，但现实没有可以替补的人。"
+    },
+    {
+      "id": "S12",
+      "title": "一个人无法重拍",
+      "time": 87.46666666666667,
+      "index": 2624,
+      "file": "render/p5-r1/shot-cache/S12/6b4df626552f144b/native/002624.png",
+      "reading": "在同一地点摆回姿势，并不能把另一个人带回来。"
+    },
+    {
+      "id": "S13",
+      "title": "承认那道水痕",
+      "time": 96.4,
+      "index": 2892,
+      "file": "render/p5-r1/shot-cache/S13/1fa6558e587e10d7/native/002892.png",
+      "reading": "他承认失去，开始停止用“修好东西”掩盖发生过的事。"
+    },
+    {
+      "id": "S14",
+      "title": "最后一卷留下的人",
+      "time": 104.23333333333333,
+      "index": 3127,
+      "file": "render/p5-r1/shot-cache/S14/48c78314b2286fb8/native/003127.png",
+      "reading": "他看见她要的不是更多好看的单人照，而是真实的共同生活。"
+    },
+    {
+      "id": "S15",
+      "title": "修框而不抹掉过去",
+      "time": 110.4,
+      "index": 3312,
+      "file": "render/p5-r1/shot-cache/S15/9164927fe9a85cf8/native/003312.png",
+      "reading": "他开始尊重留下的痕迹；她看见的改变是一件具体完成的事。"
+    },
+    {
+      "id": "S16",
+      "title": "她曾为两个人准备",
+      "time": 117.23333333333333,
+      "index": 3517,
+      "file": "render/p5-r1/shot-cache/S16/7acfba934878c9eb/native/003517.png",
+      "reading": "她曾主动安排共同的画面，不是被动等待别人拍她。"
+    },
+    {
+      "id": "S17",
+      "title": "镜中原本有两人",
+      "time": 124.7,
+      "index": 3741,
+      "file": "render/p5-r1/shot-cache/S17/39fb1c337055ee42/native/003741.png",
+      "reading": "她想要的共同生活早有具体表达，只是他没有认真看见。"
+    },
+    {
+      "id": "S18",
+      "title": "把等待改成邀请",
+      "time": 131.8,
+      "index": 3954,
+      "file": "render/p5-r1/shot-cache/S18/d8c217979f11e259/native/003954.png",
+      "reading": "这一次她不再等他猜到，而是拿出一个可以共同完成的邀请。"
+    },
+    {
+      "id": "S19",
+      "title": "不是取回一件东西",
+      "time": 138.83333333333334,
+      "index": 4165,
+      "file": "render/p5-r1/shot-cache/S19/0d005d37fdd02926/native/004165.png",
+      "reading": "她不是只来取走回忆，而是提出两个人现在可以做的事；他必须选择回应。"
+    },
+    {
+      "id": "S20",
+      "title": "给这一次留时间",
+      "time": 145.36666666666667,
+      "index": 4361,
+      "file": "render/p5-r1/shot-cache/S20/d29d428f4ca8e77b/native/004361.png",
+      "reading": "他第一次主动为共同的时间暂停工作，而非让她再次等待。"
+    },
+    {
+      "id": "S21",
+      "title": "这次让对方跟上",
+      "time": 154.76666666666668,
+      "index": 4643,
+      "file": "render/p5-r1/shot-cache/S21/017cb53a33d59dfb/native/004643.png",
+      "reading": "同一段路上，他们开始真正照顾彼此的速度。"
+    },
+    {
+      "id": "S22",
+      "title": "把相机放稳",
+      "time": 162.4,
+      "index": 4872,
+      "file": "render/p5-r1/shot-cache/S22/e7ab857206825878/native/004872.png",
+      "reading": "他们不再分别承担等待和控制，而是共同完成准备。"
+    },
+    {
+      "id": "S23",
+      "title": "走进同一个画面",
+      "time": 170.03333333333333,
+      "index": 5101,
+      "file": "render/p5-r1/shot-cache/S23/c4cb0d0ea1ebe69c/native/005101.png",
+      "reading": "关系改变发生在他走进生活，而非她摆出更好的姿势。"
+    },
+    {
+      "id": "S24",
+      "title": "不再只看镜头",
+      "time": 177.0,
+      "index": 5310,
+      "file": "render/p5-r1/shot-cache/S24/0fa5323430ee7ef3/native/005310.png",
+      "reading": "拍照之后仍然愿意注意对方，新的行为不是为快门表演。"
+    },
+    {
+      "id": "S25",
+      "title": "一起收回它",
+      "time": 184.06666666666666,
+      "index": 5522,
+      "file": "render/p5-r1/shot-cache/S25/a7815659013586f0/native/005522.png",
+      "reading": "共同完成的不只是拍摄，也包括把事情收尾。"
+    },
+    {
+      "id": "S26",
+      "title": "两张照片都留下",
+      "time": 191.63333333333333,
+      "index": 5749,
+      "file": "render/p5-r1/shot-cache/S26/573cd1db1833e696/native/005749.png",
+      "reading": "新的共同经历可以出现，旧的痕迹也有位置。"
+    },
+    {
+      "id": "S27",
+      "title": "不必擦掉的那一角",
+      "time": 198.76666666666668,
+      "index": 5963,
+      "file": "render/p5-r1/shot-cache/S27/7f13cf12686c2dc8/native/005963.png",
+      "reading": "修复是愿意共同照料，而不是把过去变成没发生。"
+    },
+    {
+      "id": "S28",
+      "title": "给往后留下空白",
+      "time": 203.26666666666668,
+      "index": 6098,
+      "file": "render/p5-r1/shot-cache/S28/3d305edb179e3d02/native/006098.png",
+      "reading": "他们没有再把彼此留在画面外；未来仍有未填满的空间。"
+    }
+  ],
+  "silent_story": "analysis/p5-review/silent-story.png",
+  "metrics_plot": "analysis/p5-review/metrics-plot.png",
+  "actual_storyboard": "analysis/p5-review/actual-storyboard.png",
+  "notes": "Actual current native animation frames; encoded contacts available separately; artistic GATE-3 remains unapproved"
+}
