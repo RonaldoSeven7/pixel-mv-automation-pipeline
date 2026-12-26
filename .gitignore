@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+final/
+render/
+temp/
+assets/
+art/
+*.mp4
+*.wav
+*.flac
+*.mp3
+*.png
+*.jpg
