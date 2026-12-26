@@ -34,7 +34,7 @@ P4早期continuity.md有旧坐标，不用于重布角色；以批准JSON、实�
 
 ## 运行与恢复
 
-Python：<LOCAL_RUNTIME>，加-B -X utf8。Node：<LOCAL_RUNTIME>。Playwright在该runtime的dependencies/node/node_modules/playwright；Chrome使用现有C:/Users/Seven/AppData/Local/Google/Chrome/Application/chrome.exe。FFmpeg位于<LOCAL_RUNTIME>。
+Python：<LOCAL_RUNTIME>，加-B -X utf8。Node：<LOCAL_RUNTIME>。Playwright在该runtime的dependencies/node/node_modules/playwright；Chrome使用现有<LOCAL_CHROME>。FFmpeg位于<LOCAL_RUNTIME>。
 
 从工程根目录运行：p5_render.py --base --workers 2，或加--shots S22仅重做指定原生段；全部基底确认后--base全表仅校验缓存并刷新索引。然后--compose --finalize，只编码变化镜头，统一合成音频。保留旧cache／versions，源或排版变化后再跑相关检查，不无理由重新渲全片。
 
