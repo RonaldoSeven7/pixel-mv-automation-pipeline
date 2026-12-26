@@ -10,7 +10,7 @@
 
 ## 授权和目录
 
-工程D:/桌面文件/新建文件夹 (2)/泪桥_像素MV_重制版。旧工程同级泪桥_像素MV和song.mp3／cankao.mp4／lyrics_sheet.png只读。GATE-L／1／2凭据分别为docs/gate-l-approval-20261103.json、gate1-approval-20261104.json、gate2-approval-20261105.json。GATE-2原话“认可本版，通过 GATE-2，进入 P5”，只授权P5初版与质检；GATE-3未批准。
+工程<PROJECT_ROOT> (2)/泪桥_像素MV_重制版。旧工程同级泪桥_像素MV和song.mp3／cankao.mp4／lyrics_sheet.png只读。GATE-L／1／2凭据分别为docs/gate-l-approval-20261103.json、gate1-approval-20261104.json、gate2-approval-20261105.json。GATE-2原话“认可本版，通过 GATE-2，进入 P5”，只授权P5初版与质检；GATE-3未批准。
 
 当前增益片render/p5-r1/versions/0acb6b5e69558a17/mv-r1-gain19.mp4；原电平render/p5-r1/versions/0acb6b5e69558a17/mv-r1-original-level.mp4。使用render/p5-r1/current.json查路径，不猜最新文件夹。目录名p5-r1为初版创作批次，media-r2是抽帧报告恢复后的检查批次，不是用户第二版成片。final/没有新版MP4。
 
@@ -34,7 +34,7 @@ P4早期continuity.md有旧坐标，不用于重布角色；以批准JSON、实�
 
 ## 运行与恢复
 
-Python：D:/codex/runtimes/python-envs/music-mv/Scripts/python.exe，加-B -X utf8。Node：D:/codex/runtimes/codex-primary-runtime/dependencies/node/bin/node.exe。Playwright在该runtime的dependencies/node/node_modules/playwright；Chrome使用现有C:/Users/Seven/AppData/Local/Google/Chrome/Application/chrome.exe。FFmpeg位于D:/codex/runtimes/media-tools/gyan-essentials-60f467265b1e/ffmpeg-9.0.2-essentials_build/bin/。
+Python：<LOCAL_RUNTIME>，加-B -X utf8。Node：<LOCAL_RUNTIME>。Playwright在该runtime的dependencies/node/node_modules/playwright；Chrome使用现有C:/Users/Seven/AppData/Local/Google/Chrome/Application/chrome.exe。FFmpeg位于<LOCAL_RUNTIME>。
 
 从工程根目录运行：p5_render.py --base --workers 2，或加--shots S22仅重做指定原生段；全部基底确认后--base全表仅校验缓存并刷新索引。然后--compose --finalize，只编码变化镜头，统一合成音频。保留旧cache／versions，源或排版变化后再跑相关检查，不无理由重新渲全片。
 
